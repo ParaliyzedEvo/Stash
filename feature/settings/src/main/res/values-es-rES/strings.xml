@@ -204,14 +204,14 @@
     <string name="settings_start_tab_search">Buscar</string>
     <string name="settings_home_layout_section">Diseño de Inicio</string>
     <string name="settings_home_layout_desc">Arrastra las secciones de Inicio al orden que prefieras u oculta las que no uses.</string>
-    <string name="settings_home_section_community_desc">Playlists y canciones que les gustan a otros oyentes de Stash. Tus publicaciones muestran tu nombre.</string>
+    <string name="settings_home_section_community_desc">Listas de reproducción y canciones que les gustan a otros oyentes de Stash. Tus publicaciones muestran tu nombre.</string>
     <string name="settings_home_section_listening_desc">Reproducidos recientemente y tu Historial. Aparece después de tu primera escucha.</string>
     <string name="settings_home_show_liked_title">Mostrar canciones que te gustan en Inicio</string>
-    <string name="settings_home_show_liked_subtitle">Tus Me gusta de Stash, Spotify y YouTube como una sola tarjeta en tus playlists</string>
+    <string name="settings_home_show_liked_subtitle">Tus Me gusta de Stash, Spotify y YouTube como una sola tarjeta en tus listas de reproducción</string>
     <string name="settings_home_section_discover">Daily Discover y tus mixes</string>
-    <string name="settings_home_section_your_playlists">Tus playlists</string>
+    <string name="settings_home_section_your_playlists">Tus listas de reproducción</string>
     <string name="settings_home_section_new_releases">Novedades</string>
-    <string name="settings_home_section_qobuz_playlists">Playlists de Qobuz</string>
+    <string name="settings_home_section_qobuz_playlists">Listas de reproducción de Qobuz</string>
     <string name="settings_home_section_top_albums">Álbumes destacados</string>
     <string name="settings_home_section_made_for_you">Hecho para ti</string>
     <string name="settings_home_section_radios">Radios</string>
@@ -394,14 +394,14 @@
     <string name="settings_backup_export_scope_everything_label">Todo</string>
     <string name="settings_backup_export_scope_everything_desc">Biblioteca y ajustes. Los datos de inicio de sesión tampoco se pueden restaurar.</string>
     <string name="settings_backup_export_scope_library_only_label">Solo biblioteca</string>
-    <string name="settings_backup_export_scope_library_only_desc">Canciones, playlists e historial. Se excluyen los ajustes.</string>
+    <string name="settings_backup_export_scope_library_only_desc">Canciones, listas de reproducción e historial. Se excluyen los ajustes.</string>
     <string name="settings_backup_export_scope_settings_only_label">Solo ajustes</string>
     <string name="settings_backup_export_scope_settings_only_desc">Ajustes sin biblioteca asociada.</string>
     <string name="settings_backup_export_choose_file_button">Elegir archivo</string>
     <string name="settings_backup_import_dialog_title">Importar copia de seguridad</string>
     <string name="settings_backup_import_dialog_subtitle">Elige qué debe restaurar esta copia de seguridad:</string>
     <string name="settings_backup_import_scope_merge_label">Combinar con la biblioteca</string>
-    <string name="settings_backup_import_scope_merge_desc">Añade a la biblioteca las canciones y playlists que faltan a partir de la copia de seguridad. No se borra ni se reemplaza nada; los ajustes no se modifican.</string>
+    <string name="settings_backup_import_scope_merge_desc">Añade a la biblioteca las canciones y listas de reproducción que faltan a partir de la copia de seguridad. No se borra ni se reemplaza nada; los ajustes no se modifican.</string>
     <string name="settings_backup_import_scope_merge_confirm">Combinar</string>
     <string name="settings_backup_import_scope_replace_library_label">Reemplazar solo la biblioteca</string>
     <string name="settings_backup_import_scope_replace_library_desc">Restaura la biblioteca de la copia de seguridad. Tus ajustes actuales se mantienen.</string>
@@ -437,8 +437,8 @@
     <string name="settings_storage_layout_artist_album_desc">Carpetas anidadas: una por artista y, dentro, una por álbum.</string>
     <string name="settings_storage_layout_single_folder_label">Carpeta única</string>
     <string name="settings_storage_layout_single_folder_desc">Todas las pistas en una sola carpeta, con nombre artista - título.</string>
-    <string name="settings_storage_layout_playlist_label">Por playlist</string>
-    <string name="settings_storage_layout_playlist_desc">Una carpeta por playlist; las pistas sin playlist usan Artista / Álbum.</string>
+    <string name="settings_storage_layout_playlist_label">Por lista de reproducción</string>
+    <string name="settings_storage_layout_playlist_desc">Una carpeta por lista de reproducción; las pistas sin lista de reproducción usan Artista / Álbum.</string>
     <!-- Settings > Library & Storage > Move Library -->
     <string name="settings_storage_move_library_title">Biblioteca existente</string>
     <plurals name="settings_storage_move_library_has_external_desc">
@@ -603,7 +603,7 @@
         <item quantity="other">Descargar %d nuevamente</item>
     </plurals>
     <string name="settings_library_health_section_verify_library">Verificar biblioteca</string>
-    <string name="settings_library_health_verify_idle_desc">Conciliar la cola de descargas con tu biblioteca y reconstruir las estadísticas de pistas y almacenamiento que se muestran en la pestaña Sincronización. No toca las playlists ni activa ninguna sincronización en red.</string>
+    <string name="settings_library_health_verify_idle_desc">Verificar la cola de descargas con tu biblioteca y reconstruir las estadísticas de pistas y almacenamiento que se muestran en la pestaña Sincronización. No toca las listas de reproducción ni activa ninguna sincronización en red.</string>
     <string name="settings_library_health_verify_button">Verificar</string>
     <string name="settings_library_health_checking_library_progress">Comprobando biblioteca… %1$d / %2$d</string>
     <plurals name="settings_library_health_verified_missing_files">
@@ -718,7 +718,7 @@
     <string name="settings_mirror_dir_to_phone">Web → dispositivo</string>
     <string name="settings_mirror_section_desc">Si está desactivado, cada dispositivo conserva una biblioteca independiente. Los datos que se sincronizan están cifrados de extremo a extremo.</string>
     <string name="settings_mirror_likes_title">Me gusta</string>
-    <string name="settings_mirror_playlists_title">Playlists</string>
+    <string name="settings_mirror_playlists_title">Listas de reproducción</string>
     <plurals name="settings_mirror_playlist_songs">
         <item quantity="one">1 canción</item>
         <item quantity="many">%d canciones</item>
@@ -772,7 +772,7 @@
     <string name="settings_home_section_new_from_artists_desc">Los álbumes y sencillos más recientes de los artistas que más reproduces.</string>
     <string name="settings_home_section_because_you_like">Porque te gustan…</string>
     <string name="settings_mirror_playlist_shared_mix">" · Mix compartido"</string>
-    <string name="settings_picker_choose_playlists_desc">Elige playlists</string>
+    <string name="settings_picker_choose_playlists_desc">Elige listas de reproducción</string>
     <string name="settings_spotify_others_add_signin_title">Añadir una cuenta de Spotify</string>
     <string name="settings_spotify_others_again_hint">Inicia sesión como %1$s, con el mismo correo o cuenta de Google de antes.</string>
     <string name="settings_spotify_others_already_connected_body">Esa es %1$s, la cuenta de Spotify que Stash ya tiene conectada. Para añadir otra, inicia sesión con una cuenta distinta. Si «Continuar con Google» te volvió a iniciar sesión, usa el correo de la otra cuenta.</string>
@@ -802,7 +802,7 @@
     <string name="settings_addons_sheet_never_label">Nunca recibe</string>
     <string name="settings_addons_sheet_never">Tus cuentas, tus contraseñas o nada de tus otros complementos.</string>
     <string name="settings_addons_sheet_trust">Añade solo complementos de personas en las que confíes.</string>
-    <string name="settings_duplicates_desc">Pares de filas que podrían ser la misma canción. Al combinar, se conserva la que marques, con las playlists, las reproducciones y los Me gusta de ambas filas. «No es un duplicado» oculta el par para siempre.</string>
+    <string name="settings_duplicates_desc">Pares de filas que podrían ser la misma canción. Al combinar, se conserva la que marques, con las listas de reproducción, las reproducciones y los Me gusta de ambas filas. «No es un duplicado» oculta el par para siempre.</string>
     <string name="settings_duplicates_kind_two_uploads">Dos subidas o entradas de la misma canción</string>
     <string name="settings_duplicates_kind_two_files">La misma canción, dos veces en tu dispositivo</string>
     <string name="settings_duplicates_kind_version_words">Mismo título y duración, con otras palabras de versión</string>
@@ -810,7 +810,7 @@
     <string name="settings_duplicates_confirm_text">Ambos están en tu dispositivo. Al combinar, se conserva «%1$s» y se elimina el otro archivo (%2$s).</string>
     <string name="settings_duplicates_confirm_yes">Combinar y eliminar</string>
     <string name="settings_web_link_send_library_title">Enviar mi biblioteca a un navegador</string>
-    <string name="settings_web_link_send_library_subtitle">Elige qué se envía: Me gusta, reproducciones, cada playlist.</string>
+    <string name="settings_web_link_send_library_subtitle">Elige qué se envía: Me gusta, reproducciones, cada lista de reproducción.</string>
     <string name="settings_web_link_section_waiting_for_you">Esperándote</string>
     <string name="settings_web_link_sent_problem_discard">%s Descártalo.</string>
     <string name="settings_web_link_section_unlink">Desvincular</string>
@@ -830,11 +830,11 @@
         <item quantity="many">" · %d elegidas"</item>
         <item quantity="other">" · %d elegidas"</item>
     </plurals>
-    <string name="settings_mirror_choose_playlists_title">Elegir playlists</string>
-    <string name="settings_mirror_choose_playlists_subtitle">Las playlists de Spotify y YouTube Music van solo a la web, donde se leen sin permiso de cambios.</string>
+    <string name="settings_mirror_choose_playlists_title">Elegir listas de reproducción</string>
+    <string name="settings_mirror_choose_playlists_subtitle">Las listas de reproducción de Spotify y YouTube Music van solo a la web, donde se leen sin permiso de cambios.</string>
     <string name="settings_mirror_plays_title">Reproducciones</string>
     <string name="settings_mirror_send_unlikes">Enviar los no-me-gusta</string>
-    <string name="settings_mirror_new_playlists_too">Reflejar también las playlists nuevas</string>
+    <string name="settings_mirror_new_playlists_too">Reflejar también las listas de reproducción nuevas</string>
     <string name="settings_mirror_merge_turn_on">Activar</string>
     <string name="settings_picker_likes">Me gusta</string>
     <string name="settings_picker_playlists_none">ninguna</string>
@@ -943,7 +943,7 @@
     <string name="settings_title_button_lyrics">Letras</string>
     <string name="settings_title_button_radio">Radio</string>
     <string name="settings_title_button_speed">Velocidad de reproducción</string>
-    <string name="settings_title_button_save">Guardar en playlist</string>
+    <string name="settings_title_button_save">Guardar en lista de reproducción</string>
     <string name="settings_title_button_share">Compartir</string>
     <string name="settings_full_art_blend_subtitle">En lo que se difumina la portada bajo los controles</string>
     <string name="settings_full_art_zoom_title">Zoom de portada completa</string>
@@ -1047,14 +1047,14 @@
     <string name="settings_addons_sheet_sees_label">Su servidor verá</string>
     <string name="settings_addons_sees_play_next_save">El nombre, el artista, el álbum, la duración y el código de grabación de cada canción que reproduces, de la siguiente de tu cola y de cada una que guardas, y tu dirección IP.</string>
     <plurals name="web_library_import_playlists_updated">
-        <item quantity="one">canciones nuevas en %,d playlist que ya tenías</item>
-        <item quantity="many">canciones nuevas en %,d playlists que ya tenías</item>
-        <item quantity="other">canciones nuevas en %,d playlists que ya tenías</item>
+        <item quantity="one">canciones nuevas en %,d lista de reproducción que ya tenías</item>
+        <item quantity="many">canciones nuevas en %,d listas de reproducciones que ya tenías</item>
+        <item quantity="other">canciones nuevas en %,d listas de reproducciones que ya tenías</item>
     </plurals>
     <plurals name="web_library_import_playlists">
-        <item quantity="one">%,d playlist</item>
-        <item quantity="many">%,d playlists</item>
-        <item quantity="other">%,d playlists</item>
+        <item quantity="one">%,d lista de reproducción</item>
+        <item quantity="many">%,d listas de reproducción</item>
+        <item quantity="other">%,d listas de reproducción</item>
     </plurals>
     <string name="settings_web_link_waiting_computer">"Esperando a tu equipo… · "</string>
     <string name="settings_addons_blocked_broken">Stash desactivó este complemento. Se informó de que no funciona.</string>
@@ -1177,7 +1177,7 @@
     <string name="settings_your_record_section">Tu disco</string>
     <string name="settings_your_record_remove">Eliminar historial importado</string>
     <string name="settings_your_record_remove_subtitle">Tu disco vuelve a tus reproducciones en Stash.</string>
-    <string name="settings_your_record_remove_body">Todo lo importado para tu disco, desde Spotify y Last.fm, se elimina de este dispositivo. Tus reproducciones en Stash se quedan. Las playlists y canciones que te gustan que importaste se quedan en tu biblioteca.</string>
+    <string name="settings_your_record_remove_body">Todo lo importado para tu disco, desde Spotify y Last.fm, se elimina de este dispositivo. Tus reproducciones en Stash se quedan. Las listas de reproducción y canciones que te gustan que importaste se quedan en tu biblioteca.</string>
     <string name="settings_your_record_cancel">Cancelar</string>
     <string name="settings_your_record_shown">«Presiona tu disco» ha vuelto a Inicio</string>
     <string name="soundcloud_public_profile">O usa un perfil público</string>
@@ -1190,13 +1190,13 @@
     </plurals>
     <string name="settings_spotify_others_open">Abre sus ajustes</string>
     <string name="settings_spotify_others_add_title">Añadir otra cuenta de Spotify</string>
-    <string name="settings_spotify_others_add_subtitle">Stash lee sus playlists y las canciones con Me gusta. Los corazones siguen yendo a %1$s.</string>
-    <string name="settings_spotify_others_sync_now_body">Trae ahora las playlists y las canciones con Me gusta de %1$s, o con la próxima sincronización.</string>
+    <string name="settings_spotify_others_add_subtitle">Stash lee sus listas de reproducción y las canciones con Me gusta. Los corazones siguen yendo a %1$s.</string>
+    <string name="settings_spotify_others_sync_now_body">Trae ahora las listas de reproducción y las canciones con Me gusta de %1$s, o con la próxima sincronización.</string>
     <string name="settings_spotify_others_read_only">Solo lectura: los corazones van a %1$s</string>
     <string name="settings_spotify_other_account_body">Stash está conectado a Spotify como %1$s, pero acabas de iniciar sesión como %2$s. Para reconectar %1$s, vuelve a iniciar sesión con el correo o la cuenta de Google de %1$s. Para cambiar a %2$s, toca primero Desconectar en la tarjeta de Spotify.</string>
     <string name="settings_spotify_other_account_body_unnamed">Stash está conectado a Spotify como %1$s, pero acabas de iniciar sesión con otra cuenta. Para reconectar %1$s, vuelve a iniciar sesión con el correo o la cuenta de Google de %1$s. Para cambiar de cuenta, toca primero Desconectar en la tarjeta de Spotify.</string>
     <string name="settings_spotify_others_signed_out">Sesión cerrada. Vuelve a iniciar sesión para seguir sincronizando.</string>
-    <string name="settings_spotify_others_add_subtitle_unnamed">Stash lee sus playlists y las canciones con Me gusta.</string>
+    <string name="settings_spotify_others_add_subtitle_unnamed">Stash lee sus listas de reproducción y las canciones con Me gusta.</string>
     <string name="settings_spotify_others_google_hint">Usa «Continuar con Google» solo si la otra cuenta de Spotify usa una cuenta de Google distinta, o inicia sesión con el correo.</string>
     <string name="settings_spotify_others_error_invalid">Ese inicio de sesión no funcionó. Inténtalo de nuevo.</string>
     <string name="settings_spotify_others_error_not_saved">No se pudo terminar en este dispositivo. Inténtalo de nuevo.</string>
@@ -1208,17 +1208,17 @@
     <string name="settings_spotify_others_sync_later">Más tarde</string>
     <string name="settings_spotify_others_name_row">Nombre</string>
     <string name="settings_spotify_others_sync_label">Sincronizar desde esta cuenta</string>
-    <string name="settings_spotify_others_playlists_title">Playlists</string>
-    <string name="settings_spotify_others_playlists_subtitle">Sus propias playlists y las que sigue</string>
+    <string name="settings_spotify_others_playlists_title">Listas de reproducción</string>
+    <string name="settings_spotify_others_playlists_subtitle">Sus propias listas de reproducción y las que sigue</string>
     <string name="settings_spotify_others_liked_title">Canciones que te gustan</string>
     <string name="settings_spotify_others_mixes_subtitle">Daily Mix, Discover Weekly y compañía. Desactivado, Inicio no muestra dos de cada.</string>
     <string name="settings_spotify_others_remove">Eliminar %1$s</string>
     <string name="settings_spotify_others_remove_title">¿Eliminar %1$s?</string>
-    <string name="settings_spotify_others_remove_body">Stash cierra la sesión de %1$s en este dispositivo y saca de tu biblioteca sus playlists, sus álbumes y sus canciones con Me gusta. Las canciones que has descargado se quedan en este dispositivo.\n\nAñade %1$s otra vez cuando quieras para recuperar sus playlists.</string>
+    <string name="settings_spotify_others_remove_body">Stash cierra la sesión de %1$s en este dispositivo y saca de tu biblioteca sus listas de reproducción, sus álbumes y sus canciones con Me gusta. Las canciones que has descargado se quedan en este dispositivo.\n\nAñade %1$s otra vez cuando quieras para recuperar sus listas de reproducción.</string>
     <string name="settings_spotify_others_removed">%1$s eliminada. Sus canciones descargadas se quedan en este dispositivo.</string>
-    <string name="settings_spotify_disconnect_all_body">Stash cierra la sesión de todas tus cuentas de Spotify en este dispositivo (%1$s) y deja de sincronizarlas. Las playlists de tus otras cuentas salen de tu biblioteca, y las canciones de Spotify que aún estaban esperando descargarse se quitan de la cola.\n\nLas canciones que ya habías descargado se quedan en este dispositivo.</string>
+    <string name="settings_spotify_disconnect_all_body">Stash cierra la sesión de todas tus cuentas de Spotify en este dispositivo (%1$s) y deja de sincronizarlas. Las listas de reproducción de tus otras cuentas salen de tu biblioteca, y las canciones de Spotify que aún estaban esperando descargarse se quitan de la cola.\n\nLas canciones que ya habías descargado se quedan en este dispositivo.</string>
     <string name="settings_spotify_already_other_body">%1$s ya es una de tus otras cuentas de Spotify. Para conectarla aquí, elimina primero %1$s y luego vuelve a conectarla.</string>
-    <string name="settings_disconnect_spotify_refresh_note">Spotify se sincroniza en modo Actualizar: si conectas otra cuenta, su primera sincronización saca de Stash las playlists de esta cuenta. «Deshacer última sincronización» en el historial las devuelve, hasta la siguiente sincronización.</string>
+    <string name="settings_disconnect_spotify_refresh_note">Spotify se sincroniza en modo Actualizar: si conectas otra cuenta, su primera sincronización saca de Stash las listas de reproducción de esta cuenta. «Deshacer última sincronización» en el historial las devuelve, hasta la siguiente sincronización.</string>
     <string name="settings_spotify_others_liked_subtitle">Se muestra junto con tus otras canciones con Me gusta de Spotify</string>
     <string name="settings_spotify_others_name_skip">Omitir</string>
     <string name="settings_spotify_disconnect_stopped_title">Spotify sigue conectado</string>
@@ -1423,7 +1423,7 @@
     <string name="settings_full_art_section">Portada completa</string>
     <string name="settings_picker_plays">Reproducciones</string>
     <string name="settings_spotify_others_full_title">No cabe otra cuenta</string>
-    <string name="settings_picker_playlists">Playlists</string>
+    <string name="settings_picker_playlists">Listas de reproducción</string>
     <string name="settings_library_health_section_duplicates">Duplicados</string>
     <string name="settings_addons_page_sees_address_only">Stash ahora no le pide canciones a este complemento. Aun así lo consulta de vez en cuando, así que su servidor ve tu dirección IP y nada más.</string>
     <string name="settings_addons_replace">Sustituir</string>
@@ -1476,4 +1476,26 @@
     <string name="settings_addons_link_check">Leer el enlace</string>
     <string name="settings_addons_link_checking">Leyendo el complemento…</string>
     <string name="settings_addons_clipboard_empty">No hay nada que pegar. Copia antes el enlace del complemento.</string>
+    <string name="settings_qobuz_use_token">Usa un token en su lugar</string>
+    <string name="settings_qobuz_token_hint">De play.qobuz.com o open.qobuz.com (user_auth_token)</string>
+    <string name="source_state_paused">En pausa</string>
+    <string name="settings_your_stash_posture">Tu Stash son tus dispositivos. Sin cuenta, sin correo. Lo que tu dispositivo y tus navegadores comparten entre ellos va cifrado antes de salir de ellos.</string>
+    <string name="settings_your_stash_coming_passkey_desc">Si pierdes el dispositivo, una clave de acceso devuelve tu Stash. Sin correo, sin contraseña.</string>
+    <string name="source_state_ready">Listo</string>
+    <string name="settings_web_link_link_another_browser">Enlazar otro navegador u ordenador</string>
+    <string name="settings_sources_checking">Comprobando…</string>
+    <string name="source_state_off">Desactivado</string>
+    <string name="settings_sources_check_again">Comprobar de nuevo</string>
+    <string name="source_state_not_answering">No responde</string>
+    <string name="source_state_limit_reached">Límite alcanzado</string>
+    <string name="settings_send_computer_preparing">Preparando las canciones…</string>
+    <string name="settings_send_computer_copying_keeps">Copiándolas a un lugar donde tu ordenador pueda acceder a ellas. Continúa aunque salgas de esta pantalla o la pantalla se apague.</string>
+    <string name="settings_send_computer_cancelling">Cancelando…</string>
+    <string name="settings_send_computer_cancelling_desc">Quitando las copias. Tus descargas se quedan.</string>
+    <string name="settings_web_link_not_linked_instructions">Abre play.stashfm.app, o Stash en tu ordenador, › Ajustes › Tu teléfono</string>
+    <string name="settings_web_link_confirm_body_after_code_computer">. Entonces este teléfono puede ser su mando: mientras Stash suena allí, lo ves aquí y lo que tocas suena allí.</string>
+    <string name="settings_web_link_linked_desc_computer">Enlazado. Abre Stash allí y reproduce algo: este teléfono se convierte en su mando. «Reproducir en › Ordenadores» mueve tu música allí.</string>
+    <string name="settings_qobuz_token_label">Token de autenticación de usuario</string>
+    <string name="settings_web_link_unlink_everything_desc">Todos los navegadores y ordenadores enlazados se desconectan a la vez. No se borra nada de ninguna biblioteca.</string>
+    <string name="settings_web_link_section_link_browser">Enlazar un navegador u ordenador</string>
 </resources>

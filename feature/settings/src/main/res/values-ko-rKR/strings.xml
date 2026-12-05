@@ -1166,4 +1166,6 @@
     </plurals>
     <string name="settings_support_thanks_line">후원자이십니다: Tidal 및 Qobuz 무제한 이용 가능합니다.</string>
     <string name="settings_support_donate_again">다시 후원</string>
+    <string name="settings_your_stash_coming_passkey_desc">휴대폰을 분실하더라도 패스키를 사용하면 내 Stash를 복구할 수 있습니다. 이메일도 비밀번호도 필요하지 않습니다.</string>
+    <string name="settings_your_stash_posture">내 Stash는 기기 자체가 계정입니다. 별도의 계정이나 이메일이 필요하지 않습니다. 휴대폰과 브라우저 간에 공유되는 모든 데이터는 기기 밖으로 전송되기 전에 암호화됩니다.</string>
 </resources>
