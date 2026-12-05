@@ -546,8 +546,9 @@
     <!-- Settings > Library & Storage > Reorganize Library -->
     <string name="settings_storage_reorganize_title">Réorganiser les titres existants</string>
     <plurals name="settings_storage_reorganize_desc">
-        <item quantity="one">%1$d titre téléchargé ne respecte pas encore la structure « %2$s ». Le déplacer maintenant ? Les nouveaux téléchargements l’utilisent déjà.</item>
-        <item quantity="other">%1$d titres téléchargés ne respectent pas encore la structure « %2$s ». Les déplacer maintenant ? Les nouveaux téléchargements l’utilisent déjà.</item>
+        <item quantity="one">%1$d titre téléchargé ne suit pas encore la structure « %2$s ». Le déplacer maintenant ? Les nouveaux téléchargements l\'utilisent déjà.</item>
+        <item quantity="many">%1$d titres téléchargés ne suivent pas encore la structure « %2$s ». Les déplacer maintenant ? Les nouveaux téléchargements l\'utilisent déjà.</item>
+        <item quantity="other">%1$d titres téléchargés ne suivent pas encore la structure « %2$s ». Les déplacer maintenant ? Les nouveaux téléchargements l\'utilisent déjà.</item>
     </plurals>
     <plurals name="settings_storage_reorganize_button">
         <item quantity="one">Déplacer %1$d titre dans « %2$s »</item>
@@ -656,7 +657,8 @@
     <string name="settings_library_health_scan_files">Analyser les fichiers</string>
     <string name="settings_library_health_scanning_progress">Analyse… %1$d / %2$d</string>
     <plurals name="settings_library_health_scan_complete">
-        <item quantity="one">Analyse terminée. Titres mis à jour : %1$d sur %2$d.</item>
+        <item quantity="one">Analyse terminée. Titre mis à jour : %1$d sur %2$d.</item>
+        <item quantity="many">Analyse terminée. Titres mis à jour : %1$d sur %2$d.</item>
         <item quantity="other">Analyse terminée. Titres mis à jour : %1$d sur %2$d.</item>
     </plurals>
     <plurals name="settings_library_health_scan_unreadable">
@@ -726,8 +728,9 @@
     <string name="settings_library_health_fetching_lyrics_progress">Récupération des paroles… %1$d / %2$d</string>
     <string name="settings_library_health_fetching_lyrics">Récupération des paroles…</string>
     <plurals name="settings_library_health_lyrics_done_updated">
-        <item quantity="one">Terminé : %d titre mis à jour.</item>
-        <item quantity="other">Terminé : %d titres mis à jour.</item>
+        <item quantity="one">Terminé : %d titre mis à jour.</item>
+        <item quantity="many">Terminé : %d titres mis à jour.</item>
+        <item quantity="other">Terminé : %d titres mis à jour.</item>
     </plurals>
     <string name="settings_library_health_lyrics_done_nothing">Terminé : aucune mise à jour nécessaire.</string>
     <plurals name="settings_library_health_lyrics_not_found">
@@ -770,11 +773,11 @@
     <string name="settings_web_link_unlink_everything_title">Tout dissocier ?</string>
     <string name="settings_web_link_unlink_everything_desc">Tous les navigateurs associés sont désassociés d\'un seul coup. Rien n\'est supprimé des bibliothèques.</string>
     <string name="settings_web_link_action_unlink_everything">Supprimer tous les liens</string>
-    <string name="settings_web_link_section_link_browser">Associer un navigateur</string>
-    <string name="settings_web_link_not_linked_instructions">Ouvrez play.stashfm.app › Paramètres › Votre téléphone</string>
+    <string name="settings_web_link_section_link_browser">Associer un navigateur ou un ordinateur</string>
+    <string name="settings_web_link_not_linked_instructions">Ouvrez play.stashfm.app, ou Stash sur votre ordinateur, › Paramètres › Votre téléphone</string>
     <string name="settings_web_link_scan_code_button">Scanner le code</string>
     <string name="settings_web_link_section_linked_devices">Appareils connectés</string>
-    <string name="settings_web_link_link_another_browser">Associer un autre navigateur</string>
+    <string name="settings_web_link_link_another_browser">Associer un autre navigateur ou un ordinateur</string>
     <string name="settings_web_link_up_to_four">Jusqu’à 4</string>
     <string name="settings_web_link_section_handoff">Handoff</string>
     <string name="settings_web_link_handoff_title">Reprenez là où vous en étiez</string>
@@ -834,8 +837,9 @@
     <string name="settings_mirror_plays_title">Lecture</string>
     <string name="settings_mirror_plays_subtitle_note">" · Les titres écoutés depuis le site web apparaissent dans l’historique, mais jamais dans vos « Stash Mixes »"</string>
     <plurals name="settings_mirror_held_unlikes">
-        <item quantity="one">La synchronisation affiche %1$d, ce qui diffère de ce téléphone. Voulez-vous l\'envoyer à %2$s ou conserver cette valeur ?</item>
-        <item quantity="other">La synchronisation contient %1$d « Je n\'aime pas » provenant de ce téléphone. Souhaitez-vous les envoyer vers %2$s ou conserver ces « J\'aime » ?</item>
+        <item quantity="one">La mise en miroir retient %1$d retrait de j\'aime depuis ce téléphone. L\'envoyer vers %2$s ou conserver ce j\'aime ?</item>
+        <item quantity="many">La mise en miroir retient %1$d retraits de j\'aime depuis ce téléphone. Les envoyer vers %2$s ou conserver ces j\'aime ?</item>
+        <item quantity="other">La mise en miroir retient %1$d retraits de j\'aime depuis ce téléphone. Les envoyer vers %2$s ou conserver ces j\'aime ?</item>
     </plurals>
     <string name="settings_mirror_keep_likes">Garder les « J’aime »</string>
     <string name="settings_mirror_send_unlikes">Envoyer les « Je n’aime pas »</string>
@@ -882,8 +886,8 @@
     <string name="settings_picker_none">Aucun</string>
     <plurals name="settings_picker_songs_count">
         <item quantity="one">%d titre</item>
-        <item quantity="many">%d titres</item>
-        <item quantity="other">%d titres</item>
+        <item quantity="many">%,d titres</item>
+        <item quantity="other">%,d titres</item>
     </plurals>
     <string name="settings_picker_shared_mix">" · Mix partagé"</string>
     <!-- Settings > Link Stash on the Web > InboxPrompt -->
@@ -1477,4 +1481,22 @@
     <string name="settings_addons_sheet_replace">Remplacer quand même</string>
     <string name="settings_cloud_gdrive_add_account_title">Ajouter un autre compte Google</string>
     <string name="settings_tuning_preset_baroque">%1$s · Baroque</string>
+    <string name="settings_send_computer_copying_keeps">Copie vers un emplacement accessible depuis votre ordinateur. Elle se poursuit si vous quittez cet écran ou si l\'écran s\'éteint.</string>
+    <string name="settings_your_stash_posture">Votre Stash, ce sont vos appareils. Ni compte, ni e-mail. Ce que votre téléphone et vos navigateurs partagent entre eux est chiffré avant de les quitter.</string>
+    <string name="settings_your_stash_coming_passkey_desc">Si vous perdez votre téléphone, une clé d’accès ramène votre Stash. Toujours sans e-mail, sans mot de passe.</string>
+    <string name="settings_sources_checking">Vérification en cours</string>
+    <string name="source_state_ready">Prêt</string>
+    <string name="settings_send_computer_preparing">Préparation des morceaux…</string>
+    <string name="settings_sources_check_again">Vérifier à nouveau</string>
+    <string name="source_state_off">Désactivé</string>
+    <string name="source_state_not_answering">Ne répond pas</string>
+    <string name="source_state_paused">En pause</string>
+    <string name="source_state_limit_reached">Limite atteinte</string>
+    <string name="settings_send_computer_cancelling">Arrêt en cours…</string>
+    <string name="settings_send_computer_cancelling_desc">Suppression des copies. Vos téléchargements sont conservés.</string>
+    <string name="settings_web_link_confirm_body_after_code_computer">. Ce téléphone pourra alors servir de télécommande : pendant que Stash joue là-bas, vous le voyez ici, et ce sur quoi vous appuyez est lu là-bas.</string>
+    <string name="settings_qobuz_use_token">Utiliser un jeton à la place</string>
+    <string name="settings_qobuz_token_label">Jeton d\'authentification utilisateur</string>
+    <string name="settings_qobuz_token_hint">Depuis play.qobuz.com ou open.qobuz.com (user_auth_token)</string>
+    <string name="settings_web_link_linked_desc_computer">Associé. Ouvrez Stash là-bas et lancez un titre : ce téléphone devient sa télécommande. Lire sur › Ordinateurs y transfère votre musique.</string>
 </resources>
