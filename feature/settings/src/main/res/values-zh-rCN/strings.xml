@@ -1343,4 +1343,7 @@
     <string name="settings_reset">重置</string>
     <string name="settings_hires_value_match_rate">匹配 DAC</string>
     <string name="soundcloud_public_profile">或使用公开主页</string>
+    <string name="settings_sources_checking">正在检查…</string>
+    <string name="settings_your_stash_posture">你的 Stash 就是你的设备。无需账号，无需邮箱。你的手机和浏览器之间共享的内容在离开设备之前就已加密。</string>
+    <string name="settings_your_stash_coming_passkey_desc">手机丢了，通行密钥能把“你的 Stash”带回来。依旧无需邮箱，无需密码。</string>
 </resources>
