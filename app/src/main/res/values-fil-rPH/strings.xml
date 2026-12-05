@@ -3,4 +3,17 @@
     <string name="like_mirror_signed_out">Hindi makarating sa %1$s ang mga like mo. Mag-sign in ulit dito sa Settings.</string>
     <string name="resume_playback_short">Resume</string>
     <string name="app_name">Stash</string>
+    <string name="resume_playback_long"></string>
+    <string name="cast_connect_failed"></string>
+    <string name="widget_now_playing_label"></string>
+    <string name="widget_now_playing_square_label"></string>
+    <string name="widget_now_playing_description"></string>
+    <string name="widget_now_playing_square_description"></string>
+    <string name="widget_nothing_playing"></string>
+    <string name="widget_open_stash"></string>
+    <string name="widget_play"></string>
+    <string name="widget_pause"></string>
+    <string name="widget_next"></string>
+    <string name="widget_preview_title"></string>
+    <string name="widget_preview_artist"></string>
 </resources>
