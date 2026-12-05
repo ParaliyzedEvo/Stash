@@ -1,2 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="notification_action_like"></string>
+    <string name="notification_action_unlike"></string>
+    <string name="notification_action_repeat_off"></string>
+    <string name="notification_action_repeat_all"></string>
+    <string name="notification_action_repeat_one"></string>
+    <string name="notification_action_shuffle_on"></string>
+    <string name="notification_action_shuffle_off"></string>
+    <string name="shuffle_play"></string>
+    <string name="resuming_channel_name"></string>
+    <string name="resuming_notification_title"></string>
+    <string name="cast_no_wifi"></string>
+    <string name="radio_start_artist"></string>
+    <string name="radio_failed_player_not_ready"></string>
+    <string name="radio_failed_no_station"></string>
+    <string name="radio_failed_download_mode"></string>
+    <string name="lt_added_next"></string>
+    <string name="lt_added_queue"></string>
+    <string name="lt_suggested_to"></string>
+    <string name="lt_suggested"></string>
+    <string name="lt_queue_full"></string>
+    <string name="lt_suggestions_full"></string>
+    <string name="lt_add_waiting"></string>
+    <string name="lt_your_song_skipped_by"></string>
+    <string name="lt_your_song_skipped"></string>
+    <string name="lt_stopped_cant_play"></string>
+    <string name="lt_stopped_cant_play_more"></string>
+    <string name="lt_only_host_changes_song"></string>
+    <string name="cast_on_browser_line"></string>
+    <string name="session_update_needed"></string>
+    <string name="session_couldnt_join"></string>
+    <string name="session_removed"></string>
+    <string name="session_end_private_first"></string>
+    <string name="session_leave_first"></string>
+    <string name="session_live_off"></string>
+    <string name="session_your_station_off_air"></string>
+    <string name="session_not_your_station"></string>
+    <string name="session_live_blocked"></string>
+    <string name="session_slow_down"></string>
+    <string name="session_live_failed"></string>
+    <string name="session_live_offline"></string>
+    <string name="session_only_host_changes_song"></string>
+</resources>
