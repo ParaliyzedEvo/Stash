@@ -1411,4 +1411,6 @@
     </plurals>
     <string name="diagnostics_copy_button">Kopieren</string>
     <string name="diagnostics_open_issue_button">Ein GitHub-Issue öffnen</string>
+    <string name="settings_your_stash_posture">Dein Stash besteht aus deinen Geräten. Ohne Konto, ohne E-Mail-Adresse. Alles, was dein Handy und deine Browser miteinander teilen, ist verschlüsselt, bevor es sie verlässt.</string>
+    <string name="settings_your_stash_coming_passkey_desc">Verlierst du dein Handy, bringt ein Passkey deinen Stash zurück. Weiterhin ohne E-Mail, ohne Passwort.</string>
 </resources>
