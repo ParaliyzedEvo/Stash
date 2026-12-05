@@ -1125,4 +1125,7 @@
     <string name="settings_spotify_others_playlists_title">Playlist</string>
     <string name="settings_tuning_preset_standard">%1$s · Predefinito</string>
     <string name="settings_web_link_section_waiting_for_you">In attesa di te</string>
+    <string name="settings_summary_opus">Opus · %1$s</string>
+    <string name="settings_addons_row_tidal">Tidal</string>
+    <string name="settings_addons_use_lossless">Lossless</string>
 </resources>
