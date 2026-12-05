@@ -50,7 +50,7 @@
     <string name="record_ready_review">Revisar</string>
     <string name="record_import_intro">Cada año que has escuchado, en un solo lugar. Tus reproducciones en Stash ya están aquí: empieza con Spotify o Last.fm, y añade el otro cuando quieras.</string>
     <string name="record_import_ask_title">Pide tus datos a Spotify</string>
-    <string name="record_import_ask_body">En la página de privacidad de Spotify, marca las dos: %1$s (unos 5 días: playlists, Me gusta y tu último año) y %2$s (hasta 30 días: todo, desde tu primera canción).</string>
+    <string name="record_import_ask_body">En la página de privacidad de Spotify, marca las dos: %1$s (unos 5 días: listas de reproducción, Me gusta y tu último año) y %2$s (hasta 30 días: todo, desde tu primera canción).</string>
     <string name="record_import_account_data">Datos de la cuenta</string>
     <string name="record_import_extended_history">Historial de reproducción ampliado</string>
     <string name="record_import_ask_button">Abrir la página de privacidad de Spotify</string>
@@ -69,8 +69,8 @@
     <string name="record_import_reading">Leyendo tus archivos: %1$d de %2$d</string>
     <string name="record_import_saving">Guardando tus reproducciones: %1$s de %2$s</string>
     <string name="record_import_saving_start">Guardando…</string>
-    <string name="record_import_library">Añadiendo tus playlists y Me gusta: %1$s de %2$s canciones</string>
-    <string name="record_import_library_start">Añadiendo tus playlists y Me gusta…</string>
+    <string name="record_import_library">Añadiendo tus listas de reproducción y Me gusta: %1$s de %2$s canciones</string>
+    <string name="record_import_library_start">Añadiendo tus listas de reproducción y Me gusta…</string>
     <string name="record_import_year">Leyendo %1$d</string>
     <string name="record_import_channel">Tu disco</string>
     <string name="record_preview_title">Aquí está tu Spotify</string>
@@ -114,8 +114,8 @@
         <item quantity="other">Las %1$s reproducciones de estos archivos ya están aquí.</item>
     </plurals>
     <string name="record_preview_no_plays">No hay reproducciones en este archivo.</string>
-    <string name="record_preview_still">Tus playlists y Me gusta pueden llegar igualmente.</string>
-    <string name="record_preview_playlists">Playlists</string>
+    <string name="record_preview_still">Tus listas de reproducción y Me gusta pueden llegar igualmente.</string>
+    <string name="record_preview_playlists">Listas de reproducción</string>
     <string name="record_preview_picked">%1$d de %2$d</string>
     <string name="record_preview_already">Ya está en tu biblioteca</string>
     <plurals name="record_preview_liked_added">
@@ -164,9 +164,9 @@
         <item quantity="other">%1$s reproducciones</item>
     </plurals>
     <plurals name="record_done_playlists">
-        <item quantity="one">%1$s playlist</item>
-        <item quantity="many">%1$s playlists</item>
-        <item quantity="other">%1$s playlists</item>
+        <item quantity="one">%1$s lista de reproducción</item>
+        <item quantity="many">%1$s listas de reproducción</item>
+        <item quantity="other">%1$s listas de reproducción</item>
     </plurals>
     <plurals name="record_done_likes">
         <item quantity="one">%1$s canción que te gusta</item>
@@ -174,7 +174,7 @@
         <item quantity="other">%1$s canciones que te gustan</item>
     </plurals>
     <string name="record_done_nothing">Tu disco está al día</string>
-    <string name="record_way_spotify_what">Todo tu historial, playlists y Me gusta. Sin iniciar sesión.</string>
+    <string name="record_way_spotify_what">Todo tu historial, listas de reproducción y Me gusta. Sin iniciar sesión.</string>
     <string name="record_way_spotify_time">Spotify te lo envía por correo en unos días</string>
     <string name="record_way_spotify_waiting">Esperando a Spotify · solicitado el %1$s</string>
     <string name="record_way_lastfm_what">Todos tus scrobbles.</string>
@@ -330,10 +330,10 @@
     <string name="record_mix_eyebrow">Mix de tu disco</string>
     <string name="record_mix_play">Reproducir</string>
     <string name="record_mix_shuffle">[\'Aleatorio\']</string>
-    <string name="record_mix_save">Guardar como playlist</string>
+    <string name="record_mix_save">Guardar como lista de reproducción</string>
     <string name="record_mix_saving">Guardando…</string>
     <string name="record_mix_open_saved">Abrir «%1$s»</string>
-    <string name="record_mix_saved">«%1$s» guardada en tus playlists</string>
+    <string name="record_mix_saved">«%1$s» guardada en tus listas de reproducción</string>
     <string name="record_mix_save_failed">No se ha podido guardar ahora. Inténtalo de nuevo.</string>
     <string name="record_mix_gone">Ese mix ya no está en tu disco: los mixes cambian según lo que escuchas.</string>
     <string name="record_mix_gone_back">Volver a tu disco</string>
@@ -370,7 +370,7 @@
     <string name="record_song_added_to_queue">Añadida a la cola</string>
     <string name="record_song_queue_failed">No se pudo añadir a la cola</string>
     <string name="record_song_added_to_playlist">Añadida a %1$s</string>
-    <string name="record_song_playlist_failed">No se pudo añadir a la playlist</string>
+    <string name="record_song_playlist_failed">No se pudo añadir a la lista de reproducción</string>
     <string name="record_song_radio_failed">No se pudo crear una radio a partir de esta canción. Inténtalo de nuevo en un momento.</string>
     <string name="record_song_blocked">No se puede añadir una canción bloqueada</string>
     <string name="record_card_hidden_keep_mixes">Tarjeta oculta. Tus mixes siguen en Inicio. Ajustes › Apariencia › Disposición de Inicio la vuelve a mostrar.</string>
