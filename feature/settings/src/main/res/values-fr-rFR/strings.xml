@@ -1484,7 +1484,7 @@
     <string name="settings_send_computer_copying_keeps">Copie vers un emplacement accessible depuis votre ordinateur. Elle se poursuit si vous quittez cet écran ou si l\'écran s\'éteint.</string>
     <string name="settings_your_stash_posture">Votre Stash, ce sont vos appareils. Ni compte, ni e-mail. Ce que votre téléphone et vos navigateurs partagent entre eux est chiffré avant de les quitter.</string>
     <string name="settings_your_stash_coming_passkey_desc">Si vous perdez votre téléphone, une clé d’accès ramène votre Stash. Toujours sans e-mail, sans mot de passe.</string>
-    <string name="settings_sources_checking">Vérification en cours</string>
+    <string name="settings_sources_checking">Vérification en cours…</string>
     <string name="source_state_ready">Prêt</string>
     <string name="settings_send_computer_preparing">Préparation des morceaux…</string>
     <string name="settings_sources_check_again">Vérifier à nouveau</string>
