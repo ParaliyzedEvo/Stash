@@ -912,4 +912,7 @@
     <string name="web_library_export_recent_plays">Riproduzioni recenti</string>
     <string name="blocked_songs_empty_desc">I brani che blocchi con \"Elimina e blocca\" vengono visualizzati qui. Tocca \"Sblocca\" per consentirne nuovamente l\'utilizzo alla prossima sincronizzazione.</string>
     <string name="settings_library_health_section_backfill">Completa metadati mancanti</string>
+    <string name="settings_equalizer_preset_rock">Rock</string>
+    <string name="settings_equalizer_preset_pop">Pop</string>
+    <string name="settings_equalizer_preset_jazz">Jazz</string>
 </resources>
