@@ -1099,9 +1099,9 @@
     <string name="settings_tuning_cents_higher">%1$s cents más agudo</string>
     <string name="settings_tuning_cents_standard">Tono estándar, tal como se grabó</string>
     <plurals name="settings_send_computer_desc">
-        <item quantity="one">Pone tu %1$d descarga (%2$s) en tu ordenador. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca Enviar al ordenador.</item>
-        <item quantity="many">Pone tus %1$d descargas (%2$s) en tu ordenador. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca Enviar al ordenador.</item>
-        <item quantity="other">Pone tus %1$d descargas (%2$s) en tu ordenador. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca Enviar al ordenador.</item>
+        <item quantity="one">Pon tu %1$d descarga (%2$s) en tu ordenador. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca «Enviar al ordenador».</item>
+        <item quantity="many">Pon tu %1$d descarga (%2$s) en tu ordenador. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca «Enviar al ordenador».</item>
+        <item quantity="other">Pon tu %1$d descarga (%2$s) en tu ordenador. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca «Enviar al ordenador».</item>
     </plurals>
     <string name="settings_send_computer_usb_unplugged">Aún no lo has conectado a un ordenador.</string>
     <string name="settings_send_computer_usb_ready">Conectado a un ordenador, con «Transferencia de archivos» activada.</string>
@@ -1476,4 +1476,5 @@
     <string name="settings_addons_link_check">Leer el enlace</string>
     <string name="settings_addons_link_checking">Leyendo el complemento…</string>
     <string name="settings_addons_clipboard_empty">No hay nada que pegar. Copia antes el enlace del complemento.</string>
+    <string name="account_password_good">Listo</string>
 </resources>
