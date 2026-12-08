@@ -45,4 +45,20 @@
     <string name="session_live_offline">Hindi makapag-live. Suriin ang iyong koneksyon at subukang muli.</string>
     <string name="session_only_host_changes_song">Tanging ang host lang ang maaaring magpalit ng kanta. Hilingin na lang.</string>
     <string name="radio_failed_download_mode">Mga stream ng radyo. Lumipat sa Online para magsimula ng isa.</string>
+    <string name="session_requests_full"></string>
+    <string name="session_request_passed"></string>
+    <string name="session_request_passed_unnamed"></string>
+    <string name="session_ended_named"></string>
+    <string name="session_ended"></string>
+    <string name="session_off_air"></string>
+    <string name="session_deck_out"></string>
+    <string name="auto_live_channel"></string>
+    <string name="auto_live_notice_title"></string>
+    <string name="auto_live_notice_text"></string>
+    <string name="auto_live_notice_end"></string>
+    <string name="away_requests_text"></string>
+    <string name="session_cohosts_full"></string>
+    <string name="session_request_no_room"></string>
+    <string name="session_host_reconnecting"></string>
+    <string name="session_host_reconnecting_unnamed"></string>
 </resources>
