@@ -1766,4 +1766,62 @@
     <string name="settings_qobuz_token_hint">De play.qobuz.com o open.qobuz.com (user_auth_token)</string>
     <string name="settings_web_link_unlink_everything_desc">Todos los navegadores y ordenadores enlazados se desconectan a la vez. No se borra nada de ninguna biblioteca.</string>
     <string name="settings_web_link_section_link_browser">Enlazar un navegador u ordenador</string>
+    <string name="settings_radio_engine_stash_desc">Un mapa de similitudes de Last.fm. Funciona sin una cuenta de YouTube Music.</string>
+    <plurals name="settings_send_computer_desc_new">
+        <item quantity="one">Pon en el ordenador la descarga %1$d que tu ordenador todavía no tiene (%2$s). Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca «Enviar al ordenador».</item>
+        <item quantity="many">Pon en el ordenador las %1$d descargas que tu ordenador todavía no tiene (%2$s). Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca «Enviar al ordenador».</item>
+        <item quantity="other">Pon en el ordenador las %1$d descargas que tu ordenador todavía no tiene (%2$s). Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el ordenador y toca «Enviar al ordenador».</item>
+    </plurals>
+    <plurals name="settings_send_computer_there">
+        <item quantity="one">%1$d canción ya está en tu ordenador, así que no se vuelve a copiar.</item>
+        <item quantity="many">%1$d canciones ya están en tu ordenador, así que no se vuelven a copiar.</item>
+        <item quantity="other">%1$d canciones ya están en tu ordenador, así que no se vuelven a copiar.</item>
+    </plurals>
+    <plurals name="settings_send_computer_full">
+        <item quantity="one">El dispositivo se ha quedado sin espacio. %1$d canción está lista para tu ordenador. Las demás necesitan %2$s más aunque las tenga: libera espacio y vuelve a tocar «Enviar al ordenador».</item>
+        <item quantity="many">El dispositivo se ha quedado sin espacio. %1$d canciones están listas para tu ordenador. Las demás necesitan %2$s más aunque las tengas: libera espacio y vuelve a tocar «Enviar al ordenador».</item>
+        <item quantity="other">El dispositivo se ha quedado sin espacio. %1$d canciones están listas para tu ordenador. Las demás necesitan %2$s más aunque las tengas: libera espacio y vuelve a tocar «Enviar al ordenador».</item>
+    </plurals>
+    <plurals name="settings_send_computer_full_room">
+        <item quantity="one">El dispositivo se ha quedado sin espacio. %1$d canción está lista para tu ordenador: cuando las tenga, toca «Enviar al ordenador» otra vez para las demás.</item>
+        <item quantity="many">El dispositivo se ha quedado sin espacio. %1$d canciones están listas para tu ordenador: cuando las tengas, toca «Enviar al ordenador» otra vez para las demás.</item>
+        <item quantity="other">El dispositivo se ha quedado sin espacio. %1$d canciones están listas para tu ordenador: cuando las tengas, toca «Enviar al ordenador» otra vez para las demás.</item>
+    </plurals>
+    <string name="settings_send_computer_no_answer">El almacenamiento de tu dispositivo no ha respondido. Toca «Enviar al ordenador» de nuevo.</string>
+    <plurals name="settings_send_computer_finished_rest_full">
+        <item quantity="one">No se ha copiado %1$d más porque el dispositivo se quedó sin espacio: toca «Enviar al ordenador» otra vez para enviarlo.</item>
+        <item quantity="many">No se han copiado %1$d más porque el dispositivo se quedó sin espacio: toca «Enviar al ordenador» otra vez para enviarlas.</item>
+        <item quantity="other">No se han copiado %1$d más porque el dispositivo se quedó sin espacio: toca «Enviar al ordenador» otra vez para enviarlas.</item>
+    </plurals>
+    <plurals name="settings_send_computer_finished_rest_free">
+        <item quantity="one">No se ha copiado %1$d más porque el dispositivo se quedó sin espacio: libera %2$s y vuelve a tocar «Enviar al ordenador».</item>
+        <item quantity="many">No se han copiado %1$d más porque el dispositivo se quedó sin espacio: libera %2$s y vuelve a tocar «Enviar al ordenador».</item>
+        <item quantity="other">No se han copiado %1$d más porque el dispositivo se quedó sin espacio: libera %2$s y vuelve a tocar «Enviar al ordenador».</item>
+    </plurals>
+    <string name="settings_send_computer_chosen_desc">Dejó fuera las demás, como elegiste allí. Puedes desconectar el dispositivo. Todas tus descargas se quedan en él.</string>
+    <string name="settings_web_link_not_linked_instructions">Abre play.stashfm.app, o Stash en tu ordenador, › Ajustes › Tu dispositivo</string>
+    <string name="settings_web_link_confirm_body_after_code_computer">. Entonces este dispositivo puede ser su mando: mientras Stash suena allí, lo ves aquí y lo que tocas suena allí.</string>
+    <string name="settings_web_link_linked_desc_computer">Enlazado. Abre Stash allí y reproduce algo: este dispositivo se convierte en su mando. Reproducir en › Ordenadores mueve tu música allí.</string>
+    <string name="settings_your_stash_posture">Tu Stash son tus dispositivos. Una cuenta es opcional; y si no la tienes, no cambia nada. Lo que tu dispositivo y tus navegadores comparten entre ellos va cifrado antes de salir de ellos.</string>
+    <string name="settings_your_stash_coming_passkey_desc">Si pierdes el dispositivo, una clave de acceso devuelve tu Stash. Sin correo.</string>
+    <string name="settings_addons_tidal_check_body">El Tidal de Stash pronto pedirá a cada dispositivo que supere una comprobación rápida. Hazla ahora para que Tidal siga funcionando. Tarda unos segundos y solo se pide una vez.</string>
+    <string name="settings_addons_mornye_subtitle">Instala, inicia sesión y configura extensiones que se ejecutan en este dispositivo</string>
+    <string name="settings_addons_page_extension_settings">Ajustes de la extensión</string>
+    <string name="settings_addons_page_extension_ran">Se ejecuta en este dispositivo y se comunica con los sitios que indique. Stash no registra ni guarda lo que envía.</string>
+    <string name="settings_mornye_title">Extensiones de Mornye</string>
+    <string name="settings_mornye_unavailable">Las extensiones no están disponibles en esta versión de Stash.</string>
+    <string name="settings_mornye_installed">Instalada</string>
+    <string name="settings_mornye_available">Disponible</string>
+    <string name="settings_mornye_advanced">Avanzado</string>
+    <string name="settings_qobuz_use_token">Usar un token en su lugar</string>
+    <string name="account_welcome_lead">Inicia sesión una vez. Tus canciones que te gustan, tus listas de reproducción y tu historial te acompañan a tu dispositivo, navegador y ordenador.</string>
+    <plurals name="account_password_more">
+        <item quantity="one">Falta %1$d</item>
+        <item quantity="many">Faltan %1$d</item>
+        <item quantity="other">Faltan %1$d</item>
+    </plurals>
+    <string name="account_sign_in_use_password">Usar mi contraseña en su lugar</string>
+    <string name="account_sign_in_create_instead">Crear tu Stash en su lugar</string>
+    <string name="account_sign_out_phone_body">Deja de sincronizarse con tus demás dispositivos. No se borra nada de este dispositivo.</string>
+    <string name="account_member_old_key_body">Esa clave es de antes de tu cierre de sesión en todos los dispositivos. Inicia sesión aquí para seguir sincronizando y cambiar la contraseña.</string>
 </resources>
