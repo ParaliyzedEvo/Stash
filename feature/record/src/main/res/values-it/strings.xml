@@ -374,4 +374,9 @@
     </plurals>
     <string name="record_mix_mid">Medio %1$d</string>
     <string name="record_eyebrow">Il tuo disco</string>
+    <string name="record_error_storage_title">Spazio insufficiente sul telefono</string>
+    <string name="record_lastfm_reconnect_title">Last.fm ha disconnesso Stash</string>
+    <string name="record_import_channel">Il tuo disco</string>
+    <string name="record_mix_card_share">%1$d%% di quello che hai riprodotto</string>
+    <string name="record_mix_locale">it</string>
 </resources>
