@@ -1824,4 +1824,5 @@
     <string name="account_sign_in_create_instead">Crear tu Stash en su lugar</string>
     <string name="account_sign_out_phone_body">Deja de sincronizarse con tus demás dispositivos. No se borra nada de este dispositivo.</string>
     <string name="account_member_old_key_body">Esa clave es de antes de tu cierre de sesión en todos los dispositivos. Inicia sesión aquí para seguir sincronizando y cambiar la contraseña.</string>
+    <string name="account_problem_has_account">Los de este dispositivo ya pertenecen a una cuenta de Stash. Inicia sesión en ella.</string>
 </resources>
