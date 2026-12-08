@@ -76,4 +76,5 @@
         <item quantity="other">%d peticións agardando</item>
     </plurals>
     <string name="auto_live_notice_end">Fin da sesión</string>
+    <string name="auto_live_notice_text">A túa estación púxose en directo por sí soa. A xente pode sintoniza-lo que ti reproduces.</string>
 </resources>
