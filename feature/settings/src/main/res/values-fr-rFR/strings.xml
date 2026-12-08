@@ -770,11 +770,11 @@
     <string name="settings_web_link_unlink_everything_title">Tout dissocier ?</string>
     <string name="settings_web_link_unlink_everything_desc">Tous les navigateurs associés sont désassociés d\'un seul coup. Rien n\'est supprimé des bibliothèques.</string>
     <string name="settings_web_link_action_unlink_everything">Supprimer tous les liens</string>
-    <string name="settings_web_link_section_link_browser">Associer un navigateur</string>
-    <string name="settings_web_link_not_linked_instructions">Ouvrez play.stashfm.app › Paramètres › Votre téléphone</string>
+    <string name="settings_web_link_section_link_browser">Associer un navigateur ou un ordinateur</string>
+    <string name="settings_web_link_not_linked_instructions">Ouvrez play.stashfm.app, ou Stash sur votre ordinateur, › Paramètres › Votre téléphone</string>
     <string name="settings_web_link_scan_code_button">Scanner le code</string>
     <string name="settings_web_link_section_linked_devices">Appareils connectés</string>
-    <string name="settings_web_link_link_another_browser">Associer un autre navigateur</string>
+    <string name="settings_web_link_link_another_browser">Associer un autre navigateur ou un ordinateur</string>
     <string name="settings_web_link_up_to_four">Jusqu’à 4</string>
     <string name="settings_web_link_section_handoff">Handoff</string>
     <string name="settings_web_link_handoff_title">Reprenez là où vous en étiez</string>
@@ -882,8 +882,8 @@
     <string name="settings_picker_none">Aucun</string>
     <plurals name="settings_picker_songs_count">
         <item quantity="one">%d titre</item>
-        <item quantity="many">%d titres</item>
-        <item quantity="other">%d titres</item>
+        <item quantity="many">%,d titres</item>
+        <item quantity="other">%,d titres</item>
     </plurals>
     <string name="settings_picker_shared_mix">" · Mix partagé"</string>
     <!-- Settings > Link Stash on the Web > InboxPrompt -->
@@ -1477,4 +1477,17 @@
     <string name="settings_addons_sheet_replace">Remplacer quand même</string>
     <string name="settings_cloud_gdrive_add_account_title">Ajouter un autre compte Google</string>
     <string name="settings_tuning_preset_baroque">%1$s · Baroque</string>
+    <string name="settings_sources_check_again">Vérifier à nouveau</string>
+    <string name="source_state_ready">Prêt</string>
+    <string name="source_state_off">Désactivé</string>
+    <string name="source_state_not_answering">Ne répond pas</string>
+    <string name="source_state_paused">En pause</string>
+    <string name="source_state_limit_reached">Limite atteinte</string>
+    <string name="settings_send_computer_preparing">Préparation des morceaux…</string>
+    <string name="settings_send_computer_copying_keeps">Copie vers un emplacement accessible depuis votre ordinateur. Elle se poursuit si vous quittez cet écran ou si l\'écran s\'éteint.</string>
+    <string name="settings_send_computer_cancelling">Arrêt en cours…</string>
+    <string name="settings_send_computer_cancelling_desc">Suppression des copies. Vos téléchargements sont conservés.</string>
+    <string name="settings_qobuz_use_token">Utiliser un jeton à la place</string>
+    <string name="settings_qobuz_token_label">Jeton d\'authentification utilisateur</string>
+    <string name="settings_qobuz_token_hint">Depuis play.qobuz.com ou open.qobuz.com (user_auth_token)</string>
 </resources>
