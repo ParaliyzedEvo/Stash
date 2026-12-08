@@ -1490,4 +1490,5 @@
     <string name="settings_qobuz_use_token">Utiliser un jeton à la place</string>
     <string name="settings_qobuz_token_label">Jeton d\'authentification utilisateur</string>
     <string name="settings_qobuz_token_hint">Depuis play.qobuz.com ou open.qobuz.com (user_auth_token)</string>
+    <string name="settings_sources_checking">Vérification en cours…</string>
 </resources>
