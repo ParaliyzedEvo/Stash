@@ -24,4 +24,10 @@
     <string name="widget_now_playing_square_description">A portada da canción que está a soar, con reproducir/pausa e seguinte</string>
     <string name="resume_playback_short">Reanudar</string>
     <string name="widget_nothing_playing">Nada reproducindo</string>
+    <string name="cast_speaker_failing"></string>
+    <string name="nav_home"></string>
+    <string name="nav_library"></string>
+    <string name="nav_search"></string>
+    <string name="nav_sync"></string>
+    <string name="nav_settings"></string>
 </resources>
