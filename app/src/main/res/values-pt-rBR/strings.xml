@@ -26,4 +26,10 @@
     <string name="widget_now_playing_label">Tocando agora</string>
     <string name="widget_preview_artist">Artista</string>
     <string name="widget_open_stash">Abrir o Stash</string>
+    <string name="cast_speaker_failing">A caixa de som não conseguiu tocar estas músicas. Verifique se ela e este celular estão na mesma rede Wi-Fi e tente de novo.</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_sync">Sincronizar</string>
+    <string name="nav_settings">Configurações</string>
 </resources>
