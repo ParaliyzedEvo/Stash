@@ -81,4 +81,5 @@
     <string name="session_request_no_room">La file d\'attente est pleine. Cette demande reste en attente.</string>
     <string name="session_host_reconnecting">%1$s est en cours de reconnexion. Réessayez dans un instant.</string>
     <string name="session_host_reconnecting_unnamed">L\'hôte est en cours de reconnexion. Réessayez dans un instant.</string>
+    <string name="session_deck_out">Vous avez manqué deux tours : vous n\'êtes plus aux platines</string>
 </resources>
