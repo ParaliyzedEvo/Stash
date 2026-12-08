@@ -1495,4 +1495,12 @@
     <string name="settings_qobuz_use_token">Use um token em vez disso</string>
     <string name="settings_qobuz_token_label">Token de autenticação do usuário</string>
     <string name="settings_qobuz_token_hint">De play.qobuz.com ou open.qobuz.com (user_auth_token)</string>
+    <plurals name="account_password_more">
+        <item quantity="one">Faltam %1$d</item>
+        <item quantity="many">Faltam %1$d</item>
+        <item quantity="other">Faltam %1$d</item>
+    </plurals>
+    <string name="account_not_now">Agora não</string>
+    <string name="account_recovery_skip">Agora não</string>
+    <string name="account_try_again">Tentar de novo</string>
 </resources>
