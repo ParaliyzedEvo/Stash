@@ -63,4 +63,17 @@
     <string name="notification_action_unlike">Eliminar de Cancións que che gustan</string>
     <string name="notification_action_repeat_off">Repetir Apagado</string>
     <string name="notification_action_repeat_all">Repetir Todo</string>
+    <string name="session_deck_out">Perdiches dous turnos, así que estás fora das pletinas</string>
+    <string name="session_cohosts_full">A sesión pode ter 3 co-anfitrións</string>
+    <string name="session_request_no_room">A cola está chea. Esa petición ainda está en espera.</string>
+    <string name="session_host_reconnecting_unnamed">O anfitrión está reconectando. Téntao de novo nun chisco.</string>
+    <string name="auto_live_channel">A túa estación</string>
+    <string name="auto_live_notice_title">%1$s está en directo</string>
+    <string name="away_requests_text">Abre Stash para reproducilas ou pasar.</string>
+    <string name="session_host_reconnecting">%1$s está reconectando. Téntao de novo nun chisco.</string>
+    <plurals name="away_requests_title">
+        <item quantity="one">%d petición agardando</item>
+        <item quantity="other">%d peticións agardando</item>
+    </plurals>
+    <string name="auto_live_notice_end">Fin da sesión</string>
 </resources>
