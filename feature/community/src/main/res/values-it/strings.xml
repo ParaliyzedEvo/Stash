@@ -1,3 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="community_kind_playlist">Playlist</string>
+    <string name="community_kind_mix">Mix</string>
+    <plurals name="community_age_hours">
+        <item quantity="one">%d ora fa</item>
+        <item quantity="many">%d ore fa</item>
+        <item quantity="other">%d ore fa</item>
+    </plurals>
+    <string name="community_retry">Riprova</string>
 </resources>
