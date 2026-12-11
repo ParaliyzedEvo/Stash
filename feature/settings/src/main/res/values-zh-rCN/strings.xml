@@ -188,7 +188,7 @@
     <plurals name="settings_send_computer_waiting">
         <item quantity="other">%1$d 首已就绪，正在等待你的电脑…</item>
     </plurals>
-    <string name="settings_send_computer_waiting_desc">在电脑上打开 Stash：它会自己开始接收这些歌曲。</string>
+    <string name="settings_send_computer_waiting_desc">在电脑上打开 Stash，选择你想带走的歌曲。</string>
     <plurals name="settings_send_computer_not_copied">
         <item quantity="other">有 %1$d 首歌曲无法复制。</item>
     </plurals>
