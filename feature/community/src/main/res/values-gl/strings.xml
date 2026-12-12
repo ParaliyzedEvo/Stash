@@ -1,3 +1,126 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="community_title">Comunidade</string>
+    <string name="community_see_all">Ver todo</string>
+    <string name="community_back">Atrás</string>
+    <string name="community_post">Publicar</string>
+    <string name="community_segment_top">Top desta semana</string>
+    <string name="community_segment_top_all">Top</string>
+    <string name="community_segment_new">Novidade</string>
+    <string name="community_segment_mine">As túas publicacións</string>
+    <string name="community_hero_eyebrow">#1 esta semana</string>
+    <string name="community_hero_eyebrow_all">#1</string>
+    <string name="community_share_card_title">Comparti-lo teu</string>
+    <string name="community_share_card_body">Unha canción ou lista de reproducción</string>
+    <string name="community_kind_playlist">Lista de reproducción</string>
+    <string name="community_kind_mix">Mestura</string>
+    <string name="community_kind_song">Canción</string>
+    <plurals name="community_songs">
+        <item quantity="one">%d canción</item>
+        <item quantity="other">%d cancións</item>
+    </plurals>
+    <string name="community_age_just_now">Xusto agora</string>
+    <string name="community_age_minutes_short">%dm</string>
+    <string name="community_age_hours_short">%dh</string>
+    <string name="community_age_days_short">%dd</string>
+    <plurals name="community_age_minutes">
+        <item quantity="one">Hai %d minuto</item>
+        <item quantity="other">Hai %d minutos</item>
+    </plurals>
+    <plurals name="community_age_hours">
+        <item quantity="one">Hai %d hora</item>
+        <item quantity="other">Hai %d horas</item>
+    </plurals>
+    <plurals name="community_age_days">
+        <item quantity="one">Hai %d día</item>
+        <item quantity="other">Hai %d días</item>
+    </plurals>
+    <plurals name="community_leaves_in">
+        <item quantity="one">Desaparece en %d día</item>
+        <item quantity="other">Desaparece en %d días</item>
+    </plurals>
+    <string name="community_leaves_today">Desaparece hoxe</string>
+    <string name="community_hidden">Agochado por votos</string>
+    <string name="community_you">TI</string>
+    <string name="community_listen_first_note">Reprodúcea durante 30 segundos para votar.</string>
+    <string name="community_vote_try_again">Non se pudo votar agora. Téntao de novo.</string>
+    <string name="community_play_all">Reproducir todo</string>
+    <string name="community_shuffle">Mesturar</string>
+    <string name="community_empty_title">Ainda non publicaches nada esta semana</string>
+    <string name="community_empty_body">Comparte unha canción ou lista de reproducción que che guste.</string>
+    <string name="community_empty_action">Sé o primeiro</string>
+    <string name="community_new_empty_title">Ainda non hai nada novo</string>
+    <string name="community_mine_empty_title">Non tes publicacións</string>
+    <string name="community_mine_empty_body">Unha publicación permanece durante 30 días.</string>
+    <string name="community_mine_empty_action">Comparte algo</string>
+    <string name="community_error_title">Non se puido cargar a Comunidade</string>
+    <string name="community_error_body">Comproba a túa conexión e téntao de novo.</string>
+    <string name="community_retry">Volver a tentar</string>
+    <string name="community_post_gone">Esta publicación xa non está dispoñible</string>
+    <string name="community_more_options">Máis opcións</string>
+    <string name="community_take_down_menu">Retira-la miña publicación</string>
+    <string name="community_take_down_title">¿Retirar esta publicación?</string>
+    <string name="community_take_down_body">Deixa a Comunidade para todos.</string>
+    <string name="community_take_down_body_today">Deixa a Comunidade para todos. Segue a contar para as dúas publicacións de hoxe.</string>
+    <string name="community_take_down">Retirar</string>
+    <string name="community_cancel">Cancelar</string>
+    <string name="community_taken_down">Publicación retirada</string>
+    <string name="community_posted">Publicado na Comunidade</string>
+    <string name="community_posted_by">Publicado por %1$s•%2$s</string>
+    <string name="community_play">Reproducir</string>
+    <string name="community_like">Gústame</string>
+    <string name="community_liked">Marcado como Gústame</string>
+    <string name="community_save_copy">Gardar unha copia</string>
+    <string name="community_as_posted">Tal e como se publicou. Os cambios de %s non se amosan aquí.</string>
+    <string name="community_more_from">Máis da Comunidade</string>
+    <string name="community_length_minutes">%d min</string>
+    <string name="community_length_hours">%d h</string>
+    <string name="community_length_hours_minutes">%1$d h %2$d min</string>
+    <string name="sessions_your_stations">As túas emisoras</string>
+    <string name="sessions_live_now">En directo agora</string>
+    <plurals name="sessions_live_count">
+        <item quantity="one">%d emisora</item>
+        <item quantity="other">%d emisoras</item>
+    </plurals>
+    <string name="sessions_all">Tódalas sesións</string>
+    <string name="sessions_nobody_live">Ninguén está en directo agora mesmo</string>
+    <string name="sessions_posts_label">Top desta semana</string>
+    <string name="sessions_posts_label_all">Publicacións top</string>
+    <string name="sessions_live">EN DIRECTO</string>
+    <string name="sessions_live_listeners">EN DIRECTO • %d</string>
+    <string name="sessions_off_air">Fora de antena</string>
+    <plurals name="sessions_listening">
+        <item quantity="one">%d escoitando</item>
+        <item quantity="other">%d escoitando</item>
+    </plurals>
+    <string name="sessions_just_host">Só o anfitrión</string>
+    <string name="sessions_full">Cheo</string>
+    <string name="sessions_following">Seguindo</string>
+    <string name="sessions_vibe">\"%1$s\"</string>
+    <string name="sessions_score">▲ %d</string>
+    <string name="sessions_tune_in">Sintonizar</string>
+    <string name="sessions_open_station">Abrir emisora</string>
+    <string name="sessions_title">Sesións</string>
+    <string name="sessions_go_live">Ir ao directo</string>
+    <string name="sessions_on_air">En emisión</string>
+    <string name="sessions_your_station">A túa emisora</string>
+    <string name="sessions_you_follow">As emisoras que segues</string>
+    <string name="sessions_everyone">Todo o mundo en directo</string>
+    <string name="sessions_off_title">As emisoras que non están dispoñibles agora mesmo</string>
+    <string name="sessions_off_body">Compróbao máis tarde.</string>
+    <string name="sessions_empty_body">Ir ao directo e sé-lo primeiro en antena.</string>
+    <string name="station_none_title">Ainda non tes unha emisora</string>
+    <string name="station_none_body">Ir ao directo para comezar unha. Calquera na Comunidade pode sintonizala.</string>
+    <plurals name="station_followers">
+        <item quantity="one">%d seguidor</item>
+        <item quantity="other">%d seguidores</item>
+    </plurals>
+    <string name="station_votes">▲ %1$d ▼ %2$d</string>
+    <string name="station_rename">Muda-lo nome</string>
+    <string name="station_rename_title">Muda-lo nome da túa emisora</string>
+    <string name="station_name_label">Nome da emisora</string>
+    <string name="station_share">Compartir</string>
+    <string name="station_share_text">Sintonizar %1$s en Stash: %2$s</string>
+    <string name="station_vibe_label">¿Que está a soar esta noite?</string>
+    <string name="station_vibe_title">¿Que está a soar esta noite?</string>
 </resources>
