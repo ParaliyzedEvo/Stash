@@ -24,4 +24,10 @@
     <string name="widget_now_playing_square_description">A portada da canción que está a soar, con reproducir/pausa e seguinte</string>
     <string name="resume_playback_short">Reanudar</string>
     <string name="widget_nothing_playing">Nada reproducindo</string>
+    <string name="cast_speaker_failing">O altofalante non pudo reproducir esas cancións. Revisa que estea na mesma Wi-Fi que este teléfono, logo téntao de novo.</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_sync">Sincronizar</string>
+    <string name="nav_settings">Axustes</string>
 </resources>

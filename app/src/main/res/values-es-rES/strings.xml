@@ -26,4 +26,10 @@
     <string name="widget_next">Siguiente canción</string>
     <string name="widget_now_playing_square_description">La portada de la canción que se está reproduciendo, con reproducir, pausar y siguiente</string>
     <string name="widget_preview_artist">Artista</string>
+    <string name="nav_sync">Sincronizar</string>
+    <string name="nav_search">Buscar</string>
+    <string name="cast_speaker_failing">El altavoz no ha podido reproducir estas canciones. Comprueba que esté en la misma Wi-Fi que este dispositivo y vuelve a intentarlo.</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_settings">Ajustes</string>
 </resources>

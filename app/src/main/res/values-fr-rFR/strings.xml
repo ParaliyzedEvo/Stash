@@ -26,4 +26,10 @@
     <string name="widget_nothing_playing">Aucune lecture en cours</string>
     <string name="widget_play">Lire</string>
     <string name="widget_now_playing_description">Le titre en cours de lecture, avec les commandes Lecture, Pause et Titre suivant</string>
+    <string name="cast_speaker_failing">L\'enceinte n\'a pas pu lire ces morceaux. Vérifiez que l\'enceinte et ce téléphone sont connectés au même réseau Wi-Fi, puis réessayez.</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_library">Bibliothèque</string>
+    <string name="nav_search">Rechercher</string>
+    <string name="nav_sync">Synchronisation</string>
+    <string name="nav_settings">Paramètres</string>
 </resources>

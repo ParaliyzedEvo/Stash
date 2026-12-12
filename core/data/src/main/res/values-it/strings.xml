@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_notification_title">Stash %1$s è pronto</string>
+</resources>
