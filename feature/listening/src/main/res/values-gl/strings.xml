@@ -1,3 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="listening_title">As túas escoitas</string>
+    <string name="listening_open">Abrir As túas escoitas</string>
+    <string name="listening_week_eyebrow">Os derradeiros 7 días</string>
+    <string name="listening_about">sobre</string>
+    <string name="listening_week_nothing">Nada nos derradeiros 7 días</string>
+    <string name="listening_week_spoken">Derradeiros 7 días, %1$s de escoita. %2$s. Abre as túas escoitas.</string>
+    <plurals name="listening_stat_plays">
+        <item quantity="one">reproducción</item>
+        <item quantity="other">reproduccións</item>
+    </plurals>
+    <plurals name="listening_stat_songs">
+        <item quantity="one">canción</item>
+        <item quantity="other">cancións</item>
+    </plurals>
+    <plurals name="listening_stat_artists">
+        <item quantity="one">artista</item>
+        <item quantity="other">artistas</item>
+    </plurals>
+    <plurals name="listening_stat_streak">
+        <item quantity="one">día en racha</item>
+        <item quantity="other">días en racha</item>
+    </plurals>
+    <plurals name="listening_week_streak">
+        <item quantity="one">%1$s día en racha</item>
+        <item quantity="other">%1$s días en racha</item>
+    </plurals>
+    <string name="listening_door_top">Cancións Top</string>
+    <string name="listening_door_top_range">30 días</string>
+    <string name="listening_door_top_none">Nada en 30 días</string>
+    <string name="listening_door_top_spoken">Cancións Top, derradeiros 30 días. Número 1: %1$s.</string>
+    <string name="listening_door_top_none_spoken">Cancións Top, derradeiros 30 días. Ainda non hai nada.</string>
+    <string name="listening_door_history">Historial</string>
+    <string name="listening_history_paused">Pausado</string>
+    <plurals name="listening_history_today">
+        <item quantity="one">%d reproducción hoxe</item>
+        <item quantity="other">%d reproduccións hoxe</item>
+    </plurals>
+    <string name="listening_history_last_played">Derradeira reproducción %1$s</string>
+    <string name="listening_door_history_spoken">Historial, %1$s.</string>
+    <string name="recap_door_title">O teu %1$s</string>
+    <string name="recap_door_title_so_far">O teu %1$s ata o de agora</string>
+    <string name="recap_door_eyebrow">Retrospectiva</string>
+    <string name="recap_door_eyebrow_watch">Mira-la túa retrospectiva</string>
+    <string name="recap_door_cd">%1$s, %2$s. Abre a túa retrospectiva.</string>
 </resources>
