@@ -170,4 +170,9 @@
     <string name="community_age_days_short">%dj</string>
     <string name="community_earlier">Auparavant</string>
     <string name="station_name_label">Nom de la station</string>
+    <string name="sessions_your_station">Votre station</string>
+    <string name="autolive_off">Désactivé</string>
+    <string name="autolive_remove">Supprimer</string>
+    <string name="station_title">Station</string>
+    <string name="sessions_recent">Récents</string>
 </resources>
