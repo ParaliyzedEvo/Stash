@@ -1557,4 +1557,21 @@
     <string name="settings_addons_tidal_check_failed_cant_add">Al momento, Tidal di Stash non è in grado di aggiungere telefoni. Riprova più tardi.</string>
     <string name="settings_addons_tidal_check_failed_generic">Si è verificato un errore. Riprova.</string>
     <string name="settings_send_computer_finished_library">I tuoi \"mi piace\", le tue playlist e i tuoi ascolti sono sul tuo computer.</string>
+    <string name="settings_qobuz_use_token"></string>
+    <string name="account_not_now"></string>
+    <string name="account_continue"></string>
+    <string name="account_recovery_copy"></string>
+    <string name="account_recovery_copied"></string>
+    <string name="account_sign_in_action"></string>
+    <string name="account_likes_combine_title"></string>
+    <string name="account_likes_phone_title"></string>
+    <string name="account_device_sign_out"></string>
+    <string name="account_section_listening"></string>
+    <string name="account_try_again"></string>
+    <string name="settings_cache_stash_total"></string>
+    <string name="settings_cache_legend_downloads"></string>
+    <string name="settings_cache_clear_nothing"></string>
+    <string name="settings_cache_clear_button"></string>
+    <string name="settings_duplicates_merge_all_progress"></string>
+    <string name="settings_duplicates_merge_all_stop"></string>
 </resources>
