@@ -15,7 +15,7 @@
     <string name="play_on_notice_play">Riproduzioni</string>
     <string name="listen_added_song">%1$s e %2$s</string>
     <string name="listen_skipped_unavailable">Saltato %1$s: %2$s non si può riprodurre</string>
-    <string name="listen_skipped_unavailable_you">Saltato %1$s: %2$s non si può riprodurre</string>
+    <string name="listen_skipped_unavailable_you">Saltato %1$s: si può riprodurre</string>
     <string name="np_tuning_exact_label">Hz esatti</string>
     <string name="np_tuning_hz_suffix">Hz</string>
     <string name="np_tuning_exact_range">Qualsiasi valore compreso tra %1$s e %2$s Hz</string>
@@ -42,7 +42,7 @@
     <string name="room_vibe">“%1$s”</string>
     <string name="room_request">Richiesta</string>
     <string name="life_said">%1$s · %2$s</string>
-    <string name="activity_minutes">%d min</string>
+    <string name="activity_minutes">%1$d min</string>
     <string name="activity_hours">%1$d · %2$s</string>
     <string name="recap_title_host">La tua sessione</string>
     <string name="recap_with">con %1$s</string>
@@ -84,8 +84,8 @@
         <item quantity="other">%d min</item>
     </plurals>
     <plurals name="decks_waiting">
-        <item quantity="one">%1$d in attesa</item>
-        <item quantity="many">%1$d in attesa</item>
-        <item quantity="other">%1$d in attesa</item>
+        <item quantity="one">%d in attesa</item>
+        <item quantity="many">%d in attesa</item>
+        <item quantity="other">%d in attesa</item>
     </plurals>
 </resources>
