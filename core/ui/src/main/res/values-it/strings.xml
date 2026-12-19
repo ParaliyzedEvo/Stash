@@ -15,4 +15,7 @@
     <string name="mode_offline_caption">Solo download</string>
     <string name="vote_down">Vota contro</string>
     <string name="mode_online_caption">Riproduce in streaming e scarica brani</string>
+    <string name="mode_cd_offline">Offline. Vengono riprodotti solo i brani scaricati</string>
+    <string name="mode_cd_change">Cambia modalità</string>
+    <string name="mode_cd_online">Online. I brani non scaricati vengono riprodotti in streaming</string>
 </resources>
