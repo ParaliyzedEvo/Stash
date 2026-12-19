@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listen_request">Pedir</string>
+    <string name="mode_cd_change">Mudar de modo</string>
+    <string name="listen_suggest_to">Sugerir para %1$s</string>
+    <string name="listen_suggest_to_host">Sugerir para o anfitrião</string>
+    <string name="vote_up">Votar a favor</string>
+    <string name="vote_down">Votar contra</string>
+    <plurals name="votes">
+        <item quantity="one">%d voto</item>
+        <item quantity="many">%d votos</item>
+        <item quantity="other">%d votos</item>
+    </plurals>
+    <string name="vote_listen_first">Ouvir primeiro</string>
+    <string name="mode_online_caption">Transmite e reproduz downloads</string>
+    <string name="mode_offline_caption">Somente downloads</string>
+    <string name="mode_online">Online</string>
+    <string name="mode_offline">Offline</string>
+    <string name="mode_cd_online">Online. As músicas não baixadas são transmitidas</string>
+    <string name="mode_cd_offline">Offline. Só tocam as músicas baixadas</string>
+</resources>

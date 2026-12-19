@@ -22,4 +22,10 @@
     <string name="widget_pause">暂停</string>
     <string name="widget_next">下一首</string>
     <string name="widget_preview_artist">艺术家</string>
+    <string name="nav_settings">设置</string>
+    <string name="cast_speaker_failing">扬声器无法播放这些歌曲。请确认扬声器和这台手机连的是同一个 Wi-Fi，然后再试一次。</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_library">资料库</string>
+    <string name="nav_search">搜索</string>
+    <string name="nav_sync">同步</string>
 </resources>
