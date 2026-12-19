@@ -192,4 +192,19 @@
     <string name="play_on_playing_on">Lire sur %1$s</string>
     <string name="activity_title">Tout ce qui a été fait jusqu\'à présent · %1$d</string>
     <string name="np_quality_when">Les modifications s\'appliquent à partir du titre suivant</string>
+    <plurals name="room_listening">
+        <item quantity="one">%d auditeur</item>
+        <item quantity="many">%d auditeurs</item>
+        <item quantity="other">%d auditeurs</item>
+    </plurals>
+    <plurals name="room_about_followers">
+        <item quantity="one">%d abonné</item>
+        <item quantity="many">%d abonnés</item>
+        <item quantity="other">%d abonnés</item>
+    </plurals>
+    <plurals name="recap_songs">
+        <item quantity="one">titre</item>
+        <item quantity="many">titres</item>
+        <item quantity="other">titres</item>
+    </plurals>
 </resources>
