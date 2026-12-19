@@ -19,4 +19,8 @@
     <string name="notif_summary_paused">%1$d pausada</string>
     <string name="notif_summary_no_space">%1$d agardando por espacio</string>
     <string name="update_ready_notification_text">Preme para instalalo.</string>
+    <plurals name="notif_summary_downloaded">
+        <item quantity="one">Descargada %d canción</item>
+        <item quantity="other">Descargadas %d cancións</item>
+    </plurals>
 </resources>
