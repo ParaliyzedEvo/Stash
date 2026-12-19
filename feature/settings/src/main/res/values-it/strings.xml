@@ -1572,9 +1572,9 @@
     <string name="settings_cache_legend_downloads">Download</string>
     <string name="settings_cache_clear_nothing">Niente da pulire</string>
     <string name="settings_cache_clear_button">Cancella</string>
-    <string name="settings_duplicates_merge_all_progress">Spostamento di %1$d di %2$d…</string>
+    <string name="settings_duplicates_merge_all_progress">Spostamento di %1$d di %2$d</string>
     <string name="settings_duplicates_merge_all_stop">Stop</string>
-    <string name="settings_duplicates_why_error">Si è verificato un errore durante il salvataggio</string>
+    <string name="settings_duplicates_why_error">Si è verificato un errore durante il salvataggio.</string>
     <string name="sound_look_flat">Piatto</string>
     <string name="sound_look_vocal">Vocaloce</string>
     <string name="sound_reset">Reset</string>
@@ -1589,7 +1589,7 @@
     <string name="settings_web_link_rename_dialog_title">Rinominare</string>
     <string name="settings_mirror_playlists_title">Playlist</string>
     <string name="settings_picker_playlists">Playlist</string>
-    <string name="settings_picker_playlists_ticked_of_total">%1$d di %2$s</string>
+    <string name="settings_picker_playlists_ticked_of_total">%1$d di %2$d</string>
     <string name="settings_your_record_open">Le tue statistiche</string>
     <string name="settings_your_record_remove_confirm">Rimuovere</string>
     <string name="soundcloud_cancel">Elimina</string>
@@ -1602,4 +1602,14 @@
     <string name="settings_addons_page_review">Verifica componente aggiuntivo</string>
     <string name="settings_web_link_action_rename">Rinominare</string>
     <string name="settings_cloud_backup_try_again_title">Prova di nuovo</string>
+    <string name="update_sheet_close">Chiudi</string>
+    <string name="settings_radio_engine_stash">Stash</string>
+    <string name="diagnostics_share_button">Condividi</string>
+    <plurals name="settings_cloud_folder_songs_count">
+        <item quantity="one">%d brano</item>
+        <item quantity="many">%d brani</item>
+        <item quantity="other">%d brani</item>
+    </plurals>
+    <string name="settings_mornye_close">Chiudi</string>
+    <string name="settings_mornye_save">Salva</string>
 </resources>
