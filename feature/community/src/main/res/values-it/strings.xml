@@ -8,4 +8,11 @@
     <string name="station_vibe_empty">Aggiungi una riga su ciò che ascolti</string>
     <string name="station_edit">Modifica</string>
     <string name="station_count">%1$d / %2$d</string>
+    <string name="community_kind_playlist">Playlist</string>
+    <string name="community_kind_mix">Mix</string>
+    <plurals name="community_age_hours">
+        <item quantity="one">%d ora fa</item>
+        <item quantity="many">%d ore fa</item>
+        <item quantity="other">%d ore fa</item>
+    </plurals>
 </resources>
