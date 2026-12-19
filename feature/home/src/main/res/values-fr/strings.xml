@@ -71,4 +71,7 @@
     </plurals>
     <string name="home_search_qobuz_playlists_placeholder">Rechercher dans toutes les playlists Qobuz…</string>
     <string name="home_msg_cant_refresh_no_recipe">Impossible d\'actualiser — ce mix n\'est associé à aucune recette</string>
+    <string name="home_section_your_playlists">Vos playlists</string>
+    <string name="home_section_new_releases">Nouveautés</string>
+    <string name="home_new_from_artists">Nouveautés de vos artistes</string>
 </resources>
