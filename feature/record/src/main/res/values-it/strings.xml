@@ -377,4 +377,6 @@
     <string name="record_error_storage_title">Spazio insufficiente sul telefono</string>
     <string name="record_mix_locale">it</string>
     <string name="record_lastfm_reconnect_title">Last.fm ha disconnesso Stash</string>
+    <string name="record_eyebrow">Le tue statistiche</string>
+    <string name="record_import_channel">Le tue statistiche</string>
 </resources>
