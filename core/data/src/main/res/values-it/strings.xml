@@ -20,4 +20,5 @@
     <string name="notif_summary_try_later">%1$d riproverà più tardi</string>
     <string name="notif_rate_limited_title">I download sono rallentati</string>
     <string name="notif_summary_no_space">%1$d in attesa di spazio</string>
+    <string name="update_notification_title">Stash %1$s è pronto</string>
 </resources>
