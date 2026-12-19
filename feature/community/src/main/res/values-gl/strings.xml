@@ -137,4 +137,5 @@
     <string name="community_segment_top">Top desta semana</string>
     <string name="community_segment_mine">As túas publicacións</string>
     <string name="community_earlier"></string>
+    <string name="community_mine_empty_body"></string>
 </resources>
