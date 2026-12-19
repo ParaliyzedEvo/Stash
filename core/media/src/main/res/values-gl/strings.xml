@@ -63,4 +63,5 @@
     <string name="notification_action_unlike">Eliminar de Cancións que che gustan</string>
     <string name="notification_action_repeat_off">Repetir Apagado</string>
     <string name="notification_action_repeat_all">Repetir Todo</string>
+    <string name="auto_live_notice_text">A túa estación púxose en directo por sí soa. A xente pode sintoniza-lo que ti reproduces.</string>
 </resources>
