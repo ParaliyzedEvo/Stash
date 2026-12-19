@@ -39,6 +39,7 @@
     <string name="home_report_issue">Segnala un problema</string>
     <string name="home_action_delete_mix">Elimina mix</string>
     <string name="home_ticker_announcement_2">Sostenere i tuoi artisti preferiti può costare anche solo 50 centesimi. Su Bandcamp, acquistare un brano è semplice e il denaro va direttamente all\'artista.</string>
-    <string name="home_msg_refreshing">Ricaricamento in corso…</string>
+    <string name="home_msg_refreshing">Ricaricamento %s…</string>
     <string name="home_album_play">Riproduzioni</string>
+    <string name="home_discover_title">Scopri</string>
 </resources>
