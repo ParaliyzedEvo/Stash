@@ -136,4 +136,5 @@
     <string name="community_post">Publicar</string>
     <string name="community_segment_top">Top desta semana</string>
     <string name="community_segment_mine">As túas publicacións</string>
+    <string name="community_earlier"></string>
 </resources>
