@@ -30,4 +30,8 @@
     <string name="nav_library">Biblioteca</string>
     <string name="nav_search">Buscar</string>
     <string name="nav_sync">Sincronizar</string>
+    <string name="music_page_artist_not_found">Non se puido atopar ese artista</string>
+    <string name="music_page_album_not_found">Non se puido atopar ese álbum</string>
+    <string name="music_page_looking_artist">Buscando o artista…</string>
+    <string name="music_page_looking_album">Buscando o álbum…</string>
 </resources>
