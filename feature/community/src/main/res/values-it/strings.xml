@@ -162,4 +162,5 @@
     </plurals>
     <string name="community_like">Mi piace</string>
     <string name="community_length_hours_minutes">%1$d ora %2$d min</string>
+    <string name="community_play">Riproduzioni</string>
 </resources>
