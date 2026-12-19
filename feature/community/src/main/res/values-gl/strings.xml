@@ -136,6 +136,42 @@
     <string name="community_post">Publicar</string>
     <string name="community_segment_top">Top desta semana</string>
     <string name="community_segment_mine">As túas publicacións</string>
-    <string name="community_earlier"></string>
-    <string name="community_mine_empty_body"></string>
+    <string name="community_earlier">Anteriores</string>
+    <string name="community_mine_empty_body">Un comentario permanece durante 90 días.</string>
+    <plurals name="community_songs">
+        <item quantity="one">%d canción</item>
+        <item quantity="other">%d cancións</item>
+    </plurals>
+    <plurals name="community_age_minutes">
+        <item quantity="one">hai %d minuto</item>
+        <item quantity="other">hai %d minutos</item>
+    </plurals>
+    <plurals name="community_age_hours">
+        <item quantity="one">hai %d hora</item>
+        <item quantity="other">hai %d horas</item>
+    </plurals>
+    <plurals name="community_age_days">
+        <item quantity="one">hai % día</item>
+        <item quantity="other">hai %d días</item>
+    </plurals>
+    <plurals name="community_leaves_in">
+        <item quantity="one">Desaparece en %d día</item>
+        <item quantity="other">Desaparece en %d días</item>
+    </plurals>
+    <plurals name="sessions_live_count">
+        <item quantity="one">%d emisora</item>
+        <item quantity="other">%d emisoras</item>
+    </plurals>
+    <plurals name="sessions_listening">
+        <item quantity="one">%d oínte</item>
+        <item quantity="other">%d oíntes</item>
+    </plurals>
+    <plurals name="station_followers">
+        <item quantity="one">%d seguidor</item>
+        <item quantity="other">%d seguidores</item>
+    </plurals>
+    <plurals name="sessions_recent_songs">
+        <item quantity="one">%1$d canción · %2$s</item>
+        <item quantity="other">%1$d cancións · %2$s</item>
+    </plurals>
 </resources>
