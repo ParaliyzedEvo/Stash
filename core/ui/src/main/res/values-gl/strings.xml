@@ -10,7 +10,13 @@
     <string name="mode_offline_caption">So descargas</string>
     <string name="mode_online">Conectado</string>
     <string name="mode_offline">Desconectado</string>
-    <string name="mode_cd_online"></string>
-    <string name="mode_cd_offline"></string>
-    <string name="mode_cd_change"></string>
+    <string name="mode_cd_online">Conectado. As cancións que non son descargadas son reproducidas en streaming</string>
+    <string name="mode_cd_offline">Desconectado. Só se reproducen as cancións descargadas</string>
+    <string name="mode_cd_change">Cambiar de modo</string>
+    <plurals name="votes">
+        <item quantity="one">%d voto</item>
+        <item quantity="other">%d votos</item>
+    </plurals>
+    <string name="track_options_view_album">Ver Álbum</string>
+    <string name="track_options_view_artist">Ver Artista</string>
 </resources>
