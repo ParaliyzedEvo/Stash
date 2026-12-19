@@ -78,4 +78,10 @@
         <item quantity="other">%d peticións agardando</item>
     </plurals>
     <string name="session_host_reconnecting_unnamed">O anfitrión está reconectando. Téntao de novo nun chisco.</string>
+    <string name="radio_depth_close">Pechar</string>
+    <string name="radio_depth_close_note">A quen esperarías</string>
+    <string name="radio_depth_mixed">Mesturado</string>
+    <string name="radio_depth_mixed_note">Algún coñecido, a maioría novos</string>
+    <string name="radio_depth_far">Lonxe</string>
+    <string name="radio_depth_far_note">Cancións menos coñecidas</string>
 </resources>
