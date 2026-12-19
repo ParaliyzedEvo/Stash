@@ -10,4 +10,7 @@
     <string name="mode_offline_caption">So descargas</string>
     <string name="mode_online">Conectado</string>
     <string name="mode_offline">Desconectado</string>
+    <string name="mode_cd_online"></string>
+    <string name="mode_cd_offline"></string>
+    <string name="mode_cd_change"></string>
 </resources>
