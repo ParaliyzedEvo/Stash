@@ -1846,4 +1846,7 @@
     <string name="account_everywhere_done">Tous les autres appareils sont déconnectés.</string>
     <string name="account_everywhere_action">Se déconnecter de tous les comptes</string>
     <string name="account_new_password_action">Définir un mot de passe</string>
+    <string name="settings_radio_engine_stash_desc">Des artistes proches de vos débuts, au-delà des plus connus, et rien de ce que vous avez écouté récemment. Des morceaux accessibles sans compte YouTube Music.</string>
+    <string name="settings_radio_engine_classic">Stash Classic</string>
+    <string name="settings_radio_engine_classic_desc">La première radio Stash : les morceaux les plus connus des artistes les plus proches de vos goûts, en alternance avec celui par lequel vous avez commencé.</string>
 </resources>
