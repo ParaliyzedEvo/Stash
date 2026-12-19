@@ -29,4 +29,6 @@
     <string name="nav_settings">Impostazioni</string>
     <string name="cast_speaker_failing">L\'altoparlante non è riuscito a riprodurre questi brani. Verifica che l\'altoparlante e questo telefono siano connessi alla stessa rete Wi-Fi, quindi riprova.</string>
     <string name="nav_sync">Sincronizza</string>
+    <string name="nav_home">Inizio</string>
+    <string name="nav_search">Ricerca</string>
 </resources>
