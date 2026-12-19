@@ -163,4 +163,15 @@
     <string name="community_like">Mi piace</string>
     <string name="community_length_hours_minutes">%1$d ora %2$d min</string>
     <string name="community_play">Riproduzioni</string>
+    <string name="community_title">Comunità</string>
+    <string name="community_back">Indietro</string>
+    <plurals name="community_songs">
+        <item quantity="one">%d brano</item>
+        <item quantity="many">%d brani</item>
+        <item quantity="other">%d brani</item>
+    </plurals>
+    <string name="community_shuffle">Casuale</string>
+    <string name="community_retry">Riprova</string>
+    <string name="station_share">Condividi</string>
+    <string name="station_save">Salva</string>
 </resources>
