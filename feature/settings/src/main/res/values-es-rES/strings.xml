@@ -1874,4 +1874,6 @@
     </plurals>
     <string name="settings_addons_page_extension_ran">Se ejecuta en este dispositivo y se comunica con los sitios que indique. Stash no registra ni guarda lo que envía.</string>
     <string name="settings_qobuz_use_token">Usar un token en su lugar</string>
+    <string name="account_problem_has_account">Los de este dispositivo ya pertenecen a una cuenta de Stash. Inicia sesión en ella.</string>
+    <string name="account_password_good">Listo</string>
 </resources>
