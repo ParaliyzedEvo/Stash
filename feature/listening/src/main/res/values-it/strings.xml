@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="recap_door_title_so_far">Il tuo %1$d finora</string>
+    <string name="recap_door_title_so_far">Il tuo %1$s finora</string>
 </resources>
