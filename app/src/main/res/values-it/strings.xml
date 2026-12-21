@@ -32,4 +32,8 @@
     <string name="nav_home">Inizio</string>
     <string name="nav_search">Ricerca</string>
     <string name="nav_library">Libreria</string>
+    <string name="music_page_album_not_found">Impossibile trovare questo album</string>
+    <string name="music_page_looking_artist">Ricerca dell\'artista…</string>
+    <string name="music_page_looking_album">Sto cercando l\'album…</string>
+    <string name="music_page_artist_not_found">Impossibile trovare questo artista</string>
 </resources>
