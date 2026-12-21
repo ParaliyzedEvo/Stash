@@ -82,4 +82,6 @@
     </plurals>
     <string name="session_deck_out">Hai saltato due turni, quindi sei fuori dalla consolle</string>
     <string name="auto_live_channel">Le tue stazioni</string>
+    <string name="radio_depth_close">Chiudi</string>
+    <string name="radio_depth_close_note">Chi ti aspetteresti</string>
 </resources>
