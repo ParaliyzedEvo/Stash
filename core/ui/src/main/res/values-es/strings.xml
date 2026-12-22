@@ -18,4 +18,6 @@
     <string name="mode_cd_online">En línea. Las canciones sin descargar se transmiten</string>
     <string name="mode_cd_offline">Sin conexión. Solo se reproducen las canciones descargadas</string>
     <string name="mode_cd_change">Cambiar de modo</string>
+    <string name="track_options_view_album">Ver álbum</string>
+    <string name="track_options_view_artist">Ver artista</string>
 </resources>
