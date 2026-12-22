@@ -10,7 +10,7 @@
     <string name="shuffle_play">Aleatorio</string>
     <string name="resuming_channel_name">Reproducción</string>
     <string name="resuming_notification_title">Resumir…</string>
-    <string name="cast_no_wifi">No se puede transmitir: conecta tu dispositivo a la misma Wi‑Fi que el altavoz</string>
+    <string name="cast_no_wifi">No se puede transmitir: conecta tu dispositivo a la misma Wi-Fi que el altavoz</string>
     <string name="lt_suggestions_full">El anfitrión aún tiene tus sugerencias. Inténtalo de nuevo cuando te responda.</string>
     <string name="session_leave_first">Sal primero de esta sesión</string>
     <string name="session_your_station_off_air">Tu emisión está fuera de antena</string>
@@ -82,4 +82,10 @@
     <string name="session_deck_out">Te saltaste dos turnos, así que te quedas fuera de la emisión</string>
     <string name="session_host_reconnecting">%1$s se está reconectando. Inténtalo de nuevo en un momento.</string>
     <string name="session_host_reconnecting_unnamed">El anfitrión se está reconectando. Inténtalo de nuevo en un momento.</string>
+    <string name="radio_depth_close">Cercano</string>
+    <string name="radio_depth_close_note">Lo que esperas escuchar</string>
+    <string name="radio_depth_mixed">Mixto</string>
+    <string name="radio_depth_mixed_note">Algunas conocidas, la mayoría nuevas</string>
+    <string name="radio_depth_far">Muy lejano</string>
+    <string name="radio_depth_far_note">Canciones poco conocidas</string>
 </resources>
