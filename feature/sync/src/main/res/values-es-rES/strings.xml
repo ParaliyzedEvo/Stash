@@ -65,7 +65,7 @@
     <string name="sync_failed_downloads_playlist_reason">%1$s · %2$s</string>
     <string name="sync_auto_sync">Sincronización automática</string>
     <string name="sync_failed_matches_msg_no_new_matches">No se encontraron coincidencias nuevas.</string>
-    <string name="sync_undo_result">Deshecho: %1$s han vuelto a como estaban antes de esa sincronización.%2$s</string>
+    <string name="sync_undo_result">Deshecho: %1$s volvieron a como estaban antes de esa sincronización.%2$s</string>
     <string name="sync_cd_expand">Desplegar</string>
     <plurals name="sync_phase_fetching_playlists">
         <item quantity="one">%d lista de reproducción obtenida…</item>
@@ -123,7 +123,7 @@
     <string name="sync_downloads_msg_cancel_failed">No se pudo cancelar la descarga</string>
     <string name="sync_failed_downloads_cd_block">Bloquear</string>
     <string name="sync_confirm">Confirmar</string>
-    <string name="sync_auth_expired_both_headline">Las sesiones han caducado</string>
+    <string name="sync_auth_expired_both_headline">Las sesiones caducaron</string>
     <string name="sync_source_empty_lastfm">En la próxima sincronización se creará una lista de reproducción con las pistas que recomienda Last.fm, sembrada a partir de lo que escuchas. Toca «Sincronizar ahora» para empezar.</string>
     <string name="sync_downloads_waiting_reset_item">En espera del reinicio diario</string>
     <string name="sync_source_empty_spotify">Tus listas de reproducción y mixes diarios de Spotify aparecerán aquí después de la primera sincronización. Toca Sincronizar ahora para cargarlas: no se descarga nada hasta que lo actives.</string>
@@ -174,7 +174,7 @@
     <string name="sync_flagged_section_title">Marcaste esto como incorrecto</string>
     <string name="sync_flagged_section_subtitle">Toca Resincronizar arriba para buscar sustitutos y luego aprueba para cambiar.</string>
     <string name="sync_flagged_replacement_format">→ %1$s — %2$s</string>
-    <string name="sync_auth_expired_youtube_headline">La sesión de YouTube ha caducado</string>
+    <string name="sync_auth_expired_youtube_headline">La sesión de YouTube caducó</string>
     <string name="sync_auth_expired_youtube_body">Vuelve a iniciar sesión para incluir tu biblioteca de YouTube en la sincronización.</string>
     <string name="sync_auth_expired_youtube_btn">Volver a iniciar sesión en YouTube</string>
     <string name="sync_schedule_not_scheduled">Sin programar: elige al menos un día</string>
@@ -481,7 +481,7 @@
         <item quantity="many">%d pistas marcadas</item>
         <item quantity="other">%d pistas marcadas</item>
     </plurals>
-    <string name="sync_auth_expired_spotify_headline">La sesión de Spotify ha caducado</string>
+    <string name="sync_auth_expired_spotify_headline">La sesión de Spotify caducó</string>
     <string name="sync_auth_expired_spotify_body">Vuelve a iniciar sesión para incluir tu biblioteca de Spotify en la sincronización.</string>
     <string name="sync_auth_expired_spotify_btn">Volver a iniciar sesión en Spotify</string>
     <string name="sync_source_manage_playlists">Gestionar listas de reproducción</string>
