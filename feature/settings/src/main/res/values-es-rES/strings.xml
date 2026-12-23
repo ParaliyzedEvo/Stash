@@ -177,7 +177,7 @@
     <string name="settings_mix_rotation_weekly">Semanal</string>
     <string name="settings_mix_rotation_footer">«Hecho para ti» y «Estados de ánimo y décadas» traen mixes distintos al frente a medianoche. Desactivado: primero las más recientes.</string>
     <string name="settings_unplayed_mixes_first_title">Primero los mixes sin reproducir</string>
-    <string name="settings_unplayed_mixes_first_subtitle">Los mixes que apenas has reproducido van primero</string>
+    <string name="settings_unplayed_mixes_first_subtitle">Los mixes que apenas reprodujiste van primero</string>
     <string name="settings_home_mixes_favorite_hint">Mantén pulsado un mix en Inicio para marcarlo como favorito: los favoritos siempre van primero.</string>
     <string name="settings_home_layout_summary">%1$d de %2$d secciones visibles</string>
     <string name="settings_language_section">Idioma</string>
@@ -660,7 +660,7 @@
     <string name="settings_library_health_fetch_again_button">Buscar de nuevo</string>
     <!-- Settings > Equalizer -->
     <string name="settings_equalizer_loudness_first_run_message">La normalización de volumen está activada. Las pistas sonarán más uniformes a medida que se mida tu biblioteca en segundo plano.</string>
-    <string name="settings_equalizer_bit_perfect_bypassed">Omitido: la salida bit-perfect está activada, por lo que tu DAC recibe la música sin modificar. Cambia la salida Hi-Res a «Ajustar el DAC» en «Audio y calidad» para usar el ecualizador.</string>
+    <string name="settings_equalizer_bit_perfect_bypassed">Omitido: la salida bit-perfect está activada, por lo que tu DAC recibe la música sin modificar. Cambia la salida Hi-Res a «Ajustar el DAC USB» en «Audio y calidad» para usar el ecualizador.</string>
     <string name="settings_equalizer_section_5band_eq">Ecualizador de 5 bandas</string>
     <string name="settings_equalizer_section_bass_boost">Refuerzo de graves</string>
     <string name="settings_equalizer_section_loudness">Normalización de volumen</string>
@@ -778,7 +778,7 @@
     <string name="settings_spotify_others_already_connected_body">Esa es %1$s, la cuenta de Spotify que Stash ya tiene conectada. Para agregar otra, inicia sesión con una cuenta distinta. Si «Continuar con Google» te volvió a iniciar sesión, usa el correo de la otra cuenta.</string>
     <string name="settings_spotify_others_already_connected_body_unnamed">Esa es la cuenta de Spotify que Stash ya tiene conectada. Para agregar otra, inicia sesión con una cuenta distinta. Si «Continuar con Google» te volvió a iniciar sesión, usa el correo de la otra cuenta.</string>
     <string name="settings_spotify_others_remove_confirm">Eliminar</string>
-    <string name="settings_spotify_others_signed_in_again">%1$s ha vuelto a iniciar sesión.</string>
+    <string name="settings_spotify_others_signed_in_again">%1$s volvió a iniciar sesión.</string>
     <string name="settings_send_computer_taking">Tu computadora las está recogiendo: %1$d de %2$d</string>
     <string name="settings_supporter_msg_not_configured">Ahora mismo no se puede desbloquear. Inténtalo más tarde.</string>
     <string name="settings_supporter_msg_unreachable">No se pudo contactar con Stash. Revisa tu conexión e inténtalo de nuevo.</string>
@@ -872,7 +872,7 @@
     <string name="settings_addons_page_sees">Qué puede ver</string>
     <string name="settings_addons_page_sees_nothing_now">Stash ahora no le pide nada a este complemento, así que su servidor no ve nada.</string>
     <string name="settings_addons_remove_title">¿Eliminar %1$s?</string>
-    <string name="settings_addons_tidal_stash_desc">La fuente Tidal propia de Stash. Lossless y Hi-Res para todos, con una cuota diaria.</string>
+    <string name="settings_addons_tidal_stash_desc">La fuente Tidal propia de Stash. Sin pérdida y Hi-Res para todos, con una cuota diaria.</string>
     <string name="settings_addons_tidal_own_server">Servidor</string>
     <string name="settings_addons_tidal_own_token">Token guardado</string>
     <string name="settings_addons_add_desc">Pega, comparte o escanea el enlace de un complemento. Stash te muestra qué es antes de agregar nada.</string>
@@ -973,7 +973,7 @@
         <item quantity="many">%1$d mejoras</item>
         <item quantity="other">%1$d mejoras</item>
     </plurals>
-    <string name="settings_open_source_notices_detail">La sintonización se basa en Signalsmith Stretch y Signalsmith Linear (licencia MIT).</string>
+    <string name="settings_open_source_notices_detail">La sintonización se basa en Signalsmith Stretch y Signalsmith Linear (licencia MIT). Los archivos ALAC se reproducen mediante FFmpeg (GPL v3).</string>
     <string name="settings_tuning_value_hz">A = %1$s Hz</string>
     <string name="settings_tuning_subtitle_lower">Un poco más grave. La misma velocidad.</string>
     <string name="settings_tuning_subtitle_higher">Un poco más agudo. La misma velocidad.</string>
@@ -1010,7 +1010,7 @@
     <string name="settings_duplicates_title">Posibles duplicados</string>
     <string name="settings_duplicates_kind_same_song">La misma canción</string>
     <string name="settings_your_stash_coming_restore_desc">Tu biblioteca, tus Me gusta y tus ajustes en un dispositivo nuevo. Las sesiones iniciadas no se restauran.</string>
-    <string name="settings_account_session_expired">La sesión ha caducado. Vuelve a conectar la cuenta para seguir sincronizando.</string>
+    <string name="settings_account_session_expired">La sesión caducó. Vuelve a conectar la cuenta para seguir sincronizando.</string>
     <string name="web_library_import_intro_body">%1$s %2$s, %3$s y %4$s.</string>
     <string name="web_library_import_result_added">Se agregaron %1$s.</string>
     <string name="web_library_import_result_nothing_new">Nada nuevo: ya lo tenías todo.</string>
@@ -1083,7 +1083,7 @@
     <string name="settings_spotify_username_placeholder">Tu usuario de Spotify</string>
     <string name="settings_youtube_cookie_label">Cookie</string>
     <string name="settings_account_connecting">Conectando…</string>
-    <string name="settings_account_session_expired_for">La sesión de %1$s ha caducado. Vuelve a conectar la cuenta para seguir sincronizando.</string>
+    <string name="settings_account_session_expired_for">La sesión de %1$s caducó. Vuelve a conectar la cuenta para seguir sincronizando.</string>
     <string name="settings_support_donate_again">Donar de nuevo</string>
     <string name="settings_send_computer_usb_no_mtp">Está conectado, pero «Transferencia de archivos» está desactivada: toca la notificación de USB y elige «Transferencia de archivos».</string>
     <string name="settings_discord_paste_token_instead">Pegar el token en su lugar</string>
@@ -1103,7 +1103,7 @@
         <item quantity="many">Pon tu %1$d descarga (%2$s) en tu computadora. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el computadora y toca «Enviar al computadora».</item>
         <item quantity="other">Pon tu %1$d descarga (%2$s) en tu computadora. Conecta este dispositivo, elige «Transferencia de archivos», abre Stash en el computadora y toca «Enviar al computadora».</item>
     </plurals>
-    <string name="settings_send_computer_usb_unplugged">Aún no lo has conectado a un computadora.</string>
+    <string name="settings_send_computer_usb_unplugged">Aún no lo conectaste a una computadora.</string>
     <string name="settings_send_computer_usb_ready">Conectado a un computadora, con «Transferencia de archivos» activada.</string>
     <string name="settings_search_browse_subtitle">Tarjetas para explorar antes de escribir</string>
     <string name="settings_send_computer_waiting_desc">Abre Stash en tu computadora y elige qué canciones llevarte.</string>
@@ -1179,7 +1179,7 @@
     <string name="settings_your_record_remove_subtitle">Tu disco vuelve a tus reproducciones en Stash.</string>
     <string name="settings_your_record_remove_body">Todo lo importado para tu disco, desde Spotify y Last.fm, se elimina de este dispositivo. Tus reproducciones en Stash se quedan. Las listas de reproducción y canciones que te gustan que importaste se quedan en tu biblioteca.</string>
     <string name="settings_your_record_cancel">Cancelar</string>
-    <string name="settings_your_record_shown">«Presiona tu disco» ha vuelto a Inicio</string>
+    <string name="settings_your_record_shown">«Presiona tu disco» volvió a Inicio</string>
     <string name="soundcloud_public_profile">O usa un perfil público</string>
     <string name="soundcloud_profile_url">URL del perfil</string>
     <string name="diagnostics_share_subject">Diagnósticos de Stash</string>
@@ -1214,7 +1214,7 @@
     <string name="settings_spotify_others_mixes_subtitle">Daily Mix, Discover Weekly y compañía. Desactivado, Inicio no muestra dos de cada.</string>
     <string name="settings_spotify_others_remove">Eliminar %1$s</string>
     <string name="settings_spotify_others_remove_title">¿Eliminar %1$s?</string>
-    <string name="settings_spotify_others_remove_body">Stash cierra la sesión de %1$s en este dispositivo y saca de tu biblioteca sus listas de reproducción, sus álbumes y sus canciones con Me gusta. Las canciones que has descargado se quedan en este dispositivo.\n\nAgrega %1$s otra vez cuando quieras para recuperar sus listas de reproducción.</string>
+    <string name="settings_spotify_others_remove_body">Stash cierra la sesión de %1$s en este dispositivo y saca de tu biblioteca sus listas de reproducción, sus álbumes y sus canciones con Me gusta. Las canciones que descargaste se quedan en este dispositivo.\n\nAgrega %1$s otra vez cuando quieras para recuperar sus listas de reproducción.</string>
     <string name="settings_spotify_others_removed">%1$s eliminada. Sus canciones descargadas se quedan en este dispositivo.</string>
     <string name="settings_spotify_disconnect_all_body">Stash cierra la sesión de todas tus cuentas de Spotify en este dispositivo (%1$s) y deja de sincronizarlas. Las listas de reproducción de tus otras cuentas salen de tu biblioteca, y las canciones de Spotify que aún estaban esperando descargarse se quitan de la cola.\n\nLas canciones que ya habías descargado se quedan en este dispositivo.</string>
     <string name="settings_spotify_already_other_body">%1$s ya es una de tus otras cuentas de Spotify. Para conectarla aquí, elimina primero %1$s y luego vuelve a conectarla.</string>
@@ -1538,7 +1538,7 @@
     <string name="settings_mornye_repo_count_builtin">%1$d extensiones · integradas</string>
     <string name="settings_addons_verify_action">Verificar</string>
     <string name="settings_addons_verify_screen_title">Verificar</string>
-    <string name="settings_addons_verify_unreachable">No se ha podido cargar la página.</string>
+    <string name="settings_addons_verify_unreachable">No se pudo cargar la página.</string>
     <string name="settings_addons_verify_refused">Esta extensión ha indicado una página que Stash no abrirá.</string>
     <string name="account_welcome_title">Tu música.\nEn cada dispositivo.</string>
     <string name="account_recovery_lead">Si olvidas la contraseña y no hay ningún dispositivo con la sesión iniciada, este código es la única forma de volver a entrar.</string>
@@ -1573,13 +1573,13 @@
         <item quantity="many">No se han copiado %1$d más porque el dispositivo se quedó sin espacio: libera %2$s y vuelve a tocar «Enviar al computadora».</item>
         <item quantity="other">No se han copiado %1$d más porque el dispositivo se quedó sin espacio: libera %2$s y vuelve a tocar «Enviar al computadora».</item>
     </plurals>
-    <string name="settings_addons_tidal_check_failed_too_many">Hoy se han agregado demasiados celulares desde esta red. Inténtalo mañana.</string>
+    <string name="settings_addons_tidal_check_failed_too_many">Hoy se agregaron demasiados celulares desde esta red. Inténtalo mañana.</string>
     <string name="settings_mornye_all_installed">Todo instalado</string>
     <string name="settings_mornye_install">Instalar</string>
     <string name="settings_mornye_installing">Instalando…</string>
     <string name="settings_mornye_not_worked">No ha funcionado.</string>
     <string name="settings_mornye_signed_out">Sesión cerrada.</string>
-    <string name="settings_mornye_file_unreadable">No se ha podido leer ese archivo.</string>
+    <string name="settings_mornye_file_unreadable">No se pudo leer ese archivo.</string>
     <string name="settings_mornye_page_busy">Hay otra página abierta. Termínala o ciérrala y vuelve a intentarlo.</string>
     <string name="settings_addons_verify_done">Verificado.</string>
     <string name="account_new_password_change_lead">Tus demás dispositivos siguen con la sesión iniciada.</string>
@@ -1663,7 +1663,7 @@
     <string name="account_sign_out_phone_title">¿Cerrar la sesión en este dispositivo?</string>
     <string name="account_delete_title">¿Eliminar tu cuenta?</string>
     <string name="account_delete_body">Tu nombre de Stash y la copia en línea de tu biblioteca se eliminan definitivamente. Cada dispositivo conserva su propia biblioteca. Escribe tu contraseña para confirmar.</string>
-    <string name="account_deleted">Tu cuenta se ha eliminado. Este dispositivo conserva su biblioteca.</string>
+    <string name="account_deleted">Tu cuenta se eliminó. Este dispositivo conserva su biblioteca.</string>
     <string name="account_page_note">Cerrar la sesión nunca borra nada de este dispositivo. Una cuenta que nadie abre durante 4 meses se elimina.</string>
     <string name="account_password_changed_elsewhere">Contraseña cambiada en otro dispositivo</string>
     <string name="account_finish_setup_choice">Elige si compartir tu escucha</string>
@@ -1671,7 +1671,7 @@
     <string name="account_likes_waiting_title">Este dispositivo también tiene canciones que te gustan</string>
     <string name="account_likes_waiting_subtitle">Elige cómo unirlos</string>
     <string name="account_member_title">Este dispositivo está en el Stash de %1$s</string>
-    <string name="account_member_body">Sincroniza, pero no ha iniciado sesión. Inicia sesión aquí para cambiar la contraseña o para seguir sincronizando tras eliminar un dispositivo.</string>
+    <string name="account_member_body">Sincroniza, pero no inició sesión. Inicia sesión aquí para cambiar la contraseña o para seguir sincronizando tras eliminar un dispositivo.</string>
     <string name="account_unreadable_title">Ahora mismo no se puede leer tu cuenta en este dispositivo</string>
     <string name="account_unreadable_body">No se pierde nada. Inténtalo en un momento.</string>
     <string name="account_everywhere_unfinished_subtitle">Vuelve a ejecutarlo para terminar</string>
@@ -1680,9 +1680,9 @@
     <string name="account_problem_denied_password">Esa contraseña no coincide.</string>
     <string name="account_problem_busy">Demasiados intentos. Espera un minuto y vuelve a intentarlo.</string>
     <string name="account_problem_memory">Este dispositivo no tiene memoria libre suficiente para abrir esta cuenta. Cierra otras apps e inténtalo de nuevo.</string>
-    <string name="account_problem_unfinished">Eso no ha terminado. Inténtalo de nuevo.</string>
+    <string name="account_problem_unfinished">Eso no terminó. Inténtalo de nuevo.</string>
     <string name="account_problem_old_key">Este dispositivo tiene la clave de antes de que cerraras la sesión en todos. Vuelve a iniciar sesión en él primero.</string>
-    <string name="account_problem_everywhere_unfinished">Cerrar la sesión en todos los dispositivos no ha terminado. Vuelve a ejecutarlo desde este dispositivo primero.</string>
+    <string name="account_problem_everywhere_unfinished">Cerrar la sesión en todos los dispositivos no terminó. Vuelve a ejecutarlo desde este dispositivo primero.</string>
     <string name="account_problem_still_working">Aún terminando el último intento. Espera un momento y vuelve a intentarlo.</string>
     <string name="settings_mornye_close">Cerrar</string>
     <string name="account_problem_update">Actualiza Stash para iniciar sesión en esta cuenta.</string>
@@ -1693,15 +1693,15 @@
     <string name="settings_send_computer_library_left_out">Tus canciones que te gustan, listas de reproducción y reproducciones no pudieron ir con ellas esta vez.</string>
     <string name="settings_send_computer_remove_copies">Quitar las copias</string>
     <plurals name="settings_send_computer_finished_failed">
-        <item quantity="one">No se ha podido copiar %1$d canción más.</item>
-        <item quantity="many">No se han podido copiar %1$d canciones más.</item>
-        <item quantity="other">No se han podido copiar %1$d canciones más.</item>
+        <item quantity="one">No se pudo copiar %1$d canción más.</item>
+        <item quantity="many">No se pudieron copiar %1$d canciones más.</item>
+        <item quantity="other">No se pudieron copiar %1$d canciones más.</item>
     </plurals>
     <string name="settings_hub_stash_signed_in_subtitle">Tu Stash · dispositivos, escucha y sesión</string>
     <string name="settings_hub_stash_member_subtitle">Vuelve a iniciar sesión para seguir sincronizando</string>
     <string name="account_password_is_name">Elige algo que no sea tu nombre de Stash.</string>
     <string name="account_section_listening">Tu escucha</string>
-    <string name="settings_addons_tidal_check_failed_unreachable">No se han podido alcanzar los servidores de Stash. Inténtalo de nuevo.</string>
+    <string name="settings_addons_tidal_check_failed_unreachable">No se pudieron alcanzar los servidores de Stash. Inténtalo de nuevo.</string>
     <string name="settings_mornye_keeps_yes">Reproduce canciones y las conserva cuando las descargas.</string>
     <string name="account_everywhere_unfinished_title">No se pudo cerrar la sesión en todos los dispositivos</string>
     <plurals name="settings_send_computer_full_room">
@@ -1732,13 +1732,13 @@
     <string name="settings_addons_tidal_check_title">Una comprobación rápida</string>
     <string name="settings_addons_tidal_check_failed_not_available">El Tidal de Stash no está disponible ahora mismo.</string>
     <string name="settings_addons_tidal_check_failed_unreadable">Los servidores de Stash han dado una respuesta que Stash no sabe leer.</string>
-    <string name="settings_addons_tidal_check_failed_refused">La comprobación no se ha podido completar. Inténtalo de nuevo.</string>
+    <string name="settings_addons_tidal_check_failed_refused">La comprobación no se pudo completar. Inténtalo de nuevo.</string>
     <string name="settings_addons_tidal_check_failed_busy">El Tidal de Stash está ocupado. Inténtalo en un minuto.</string>
     <string name="settings_addons_tidal_check_failed_generic">Algo ha salido mal. Inténtalo de nuevo.</string>
     <string name="settings_addons_tidal_check_action">Comprobar</string>
     <string name="settings_addons_tidal_check_sending">Comprobando…</string>
     <string name="settings_addons_tidal_check_screen_title">Comprobación rápida</string>
-    <string name="settings_addons_tidal_check_screen_unreachable">No se ha podido cargar la comprobación. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="settings_addons_tidal_check_screen_unreachable">No se pudo cargar la comprobación. Comprueba tu conexión e inténtalo de nuevo.</string>
     <string name="settings_addons_status_sign_in">Necesita iniciar sesión</string>
     <string name="settings_addons_status_verify_detail">Abre su página una vez y empezará a funcionar. Stash nunca registra la página ni su dirección.</string>
     <string name="settings_addons_settings_action">Ajustes</string>
@@ -1767,7 +1767,7 @@
     <string name="settings_mornye_settings_desc">Ajustes de %1$s</string>
     <string name="settings_mornye_update_desc">Actualiza %1$s a %2$s</string>
     <string name="settings_mornye_reset_title">Se han restablecido las sesiones de las extensiones</string>
-    <string name="settings_mornye_reset_body">La clave que los protege en este dispositivo se ha vuelto a crear, así que no se han podido abrir las sesiones guardadas ni los ajustes de las extensiones. Vuelve a iniciar sesión en ellas.</string>
+    <string name="settings_mornye_reset_body">La clave que los protege en este dispositivo se volvió a crear, así que no se pudieron abrir las sesiones guardadas ni los ajustes de las extensiones. Vuelve a iniciar sesión en ellas.</string>
     <string name="settings_mornye_show">Mostrar</string>
     <string name="settings_mornye_hide">Ocultar</string>
     <string name="settings_mornye_repo_count">%1$d extensiones</string>
@@ -1789,7 +1789,7 @@
         <item quantity="other">Demasiados intentos. Espera %1$d minutos y vuelve a intentarlo.</item>
     </plurals>
     <string name="account_problem_half_signed_out">Tu cuenta se está cerrando en todos los dispositivos desde otro dispositivo. Inténtalo en un minuto.</string>
-    <string name="account_problem_cant_open">Stash no ha podido abrir tu cuenta en este dispositivo. No ha cambiado nada. Inténtalo de nuevo.</string>
+    <string name="account_problem_cant_open">Stash no pudo abrir tu cuenta en este dispositivo. No cambió nada. Inténtalo de nuevo.</string>
     <string name="account_problem_too_slow">Abrir tu cuenta ha tardado demasiado en este dispositivo. Cierra otras apps e inténtalo de nuevo.</string>
     <string name="account_problem_not_a_code">Eso no es un código de recuperación. Tiene 24 letras y números.</string>
     <string name="account_problem_not_signed_in">Este dispositivo ya no tiene la sesión iniciada.</string>
