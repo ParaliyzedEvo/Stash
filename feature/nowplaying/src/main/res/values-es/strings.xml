@@ -96,7 +96,7 @@
     <string name="np_tuning_exact_highest">Fija %1$s Hz, el máximo</string>
     <string name="np_tuning_exact_invalid">Escribe un número, como %1$s o %2$s</string>
     <string name="np_tuning_song_no_pitch">No se pudo medir la afinación de esta canción. Se desplaza como una grabación estándar.</string>
-    <string name="np_tuning_song_not_measured">Esta canción se está midiendo mientras suena. Hasta entonces se desplaza como una grabación estándar.</string>
+    <string name="np_tuning_song_not_measured">Esta canción aún no se ha medido. Esta reproducción se desplaza como una grabación estándar.</string>
     <string name="np_tuning_output_off">Medido a la salida: La = %1$s Hz, con %2$s cents de desviación</string>
     <string name="np_tuning_measuring">Midiendo…</string>
     <string name="go_live_title">Emitir en vivo</string>
