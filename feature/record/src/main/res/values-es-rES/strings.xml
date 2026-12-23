@@ -133,7 +133,7 @@
     <string name="record_preview_cancel">Cancelar</string>
     <string name="record_preview_add">Agregar otro archivo</string>
     <string name="record_preview_private">No se guarda nada hasta que importes. Stash lee el archivo en este dispositivo. No se sube nada.</string>
-    <string name="record_error_nothing_new_title">Ya has agregado este</string>
+    <string name="record_error_nothing_new_title">Ya agregaste este</string>
     <string name="record_error_nothing_new_body">No tiene nada nuevo. Cuando tengas una copia más reciente, agrega esa.</string>
     <string name="record_error_not_export_title">Eso no es una exportación de Spotify</string>
     <string name="record_error_not_export_body">Agrega el zip del correo de Spotify tal como llegó (su nombre empieza por «my_spotify_data»).</string>
@@ -141,15 +141,15 @@
     <string name="record_error_unreadable_title">Ese zip no se abrió</string>
     <string name="record_error_unreadable_body">Puede que no terminara de descargarse. Vuelve a descargarlo desde el correo de Spotify y agrega la copia nueva.</string>
     <string name="record_error_storage_title">Este dispositivo no tiene espacio</string>
-    <string name="record_error_storage_body">Libera algo de espacio y vuelve a intentarlo. No se ha agregado nada nuevo.</string>
+    <string name="record_error_storage_body">Libera algo de espacio y vuelve a intentarlo. No se agregó nada nuevo.</string>
     <string name="record_error_storage_saving_body">Libera algo de espacio y vuelve a intentarlo: nada se contará dos veces.</string>
     <string name="record_error_other_title">Algo ha salido mal</string>
-    <string name="record_error_other_body">No se ha agregado nada nuevo. Vuelve a intentarlo o agrega el zip de nuevo.</string>
+    <string name="record_error_other_body">No se agregó nada nuevo. Vuelve a intentarlo o agrega el zip de nuevo.</string>
     <string name="record_error_saving_title">Algo ha salido mal al guardar</string>
     <string name="record_error_saving_body">Vuelve a intentarlo: nada se contará dos veces.</string>
     <string name="record_error_too_big_title">Es demasiado grande para exportarlo a Spotify</string>
-    <string name="record_error_too_big_body">Las exportaciones de Spotify son mucho más pequeñas, así que no se ha leído. No se ha agregado nada.</string>
-    <string name="record_unfinished_title">Tu importación no ha terminado</string>
+    <string name="record_error_too_big_body">Las exportaciones de Spotify son mucho más pequeñas, así que no se leyó. No se agregó nada.</string>
+    <string name="record_unfinished_title">Tu importación no terminó</string>
     <string name="record_unfinished_notice">Abre Stash para volver a intentarlo: nada se contará dos veces.</string>
     <string name="record_unfinished_dismiss">Descartar</string>
     <string name="record_error_choose_another">Elegir otro archivo</string>
@@ -224,8 +224,8 @@
     <string name="record_lastfm_remove_confirm">Eliminar</string>
     <string name="record_lastfm_removing">Eliminando…</string>
     <string name="record_lastfm_cancel">Cancelar</string>
-    <string name="record_lastfm_removed">Se han eliminado tus scrobbles de Last.fm. Tu historial de Spotify se queda.</string>
-    <string name="record_lastfm_remove_failed">No se han podido eliminar ahora. Vuelve a intentarlo.</string>
+    <string name="record_lastfm_removed">Se eliminaron tus scrobbles de Last.fm. Tu historial de Spotify se queda.</string>
+    <string name="record_lastfm_remove_failed">No se pudieron eliminar ahora. Vuelve a intentarlo.</string>
     <string name="record_lastfm_remove_busy">Hay una importación en curso. Elimínalos cuando termine.</string>
     <string name="record_sources_label">Fuentes de tu disco</string>
     <string name="record_source_described">%1$s, %2$s</string>
@@ -254,7 +254,7 @@
     <string name="record_kept_out_putting_back">Recuperando…</string>
     <string name="record_kept_out_put_back_label">Recuperar %1$s de %2$s</string>
     <string name="record_kept_out_put_back_done">%1$s puede sonar en tus próximos mixes</string>
-    <string name="record_kept_out_put_back_failed">No se ha podido recuperar ahora. Vuelve a intentarlo.</string>
+    <string name="record_kept_out_put_back_failed">No se pudo recuperar ahora. Vuelve a intentarlo.</string>
     <!-- Your record's history mixes (phase 5c). -->
     <string name="record_mix_locale">es-ES</string>
     <string name="record_mix_span">%1$s – %2$s</string>
@@ -334,10 +334,10 @@
     <string name="record_mix_saving">Guardando…</string>
     <string name="record_mix_open_saved">Abrir «%1$s»</string>
     <string name="record_mix_saved">«%1$s» guardada en tus listas de reproducción</string>
-    <string name="record_mix_save_failed">No se ha podido guardar ahora. Inténtalo de nuevo.</string>
+    <string name="record_mix_save_failed">No se pudo guardar ahora. Inténtalo de nuevo.</string>
     <string name="record_mix_gone">Ese mix ya no está en tu disco: los mixes cambian según lo que escuchas.</string>
     <string name="record_mix_gone_back">Volver a tu disco</string>
-    <string name="record_mix_failed">No se ha podido leer tu disco ahora.</string>
+    <string name="record_mix_failed">No se pudo leer tu disco ahora.</string>
     <string name="record_mix_back">Atrás</string>
     <string name="record_mixes_top_artists">Artistas más escuchados</string>
     <plurals name="record_mixes_artist_hours">
