@@ -296,10 +296,10 @@
     <string name="settings_hires_mode_match_rate_desc">Seu DAC muda para a taxa de amostragem de cada música quando oferece essa taxa. Se não, o Android reamostra a música e o Signal Path avisa.</string>
     <string name="settings_hires_needs_android_14">Requer o Android 14 ou uma versão mais recente.</string>
     <string name="settings_hires_mode_bit_perfect">USB bit-perfect</string>
-    <string name="settings_hires_mode_bit_perfect_desc">Áudio intocado quando seu DAC oferece a taxa da música. O EQ, a normalização e o crossfade se desativam; seu DAC controla o volume.</string>
+    <string name="settings_hires_mode_bit_perfect_desc">Áudio intocado quando seu DAC oferece a taxa da música. O equalizador, a normalização e o crossfade se desativam; seu DAC controla o volume.</string>
     <string name="settings_hires_footer_note">Para DACs USB e adaptadores USB-C. Bluetooth, o alto-falante e a entrada de fone sempre passam pelo mixer do Android.</string>
     <string name="settings_hires_bit_perfect_dialog_title">Diminua primeiro o volume do DAC</string>
-    <string name="settings_hires_bit_perfect_dialog_body">No modo bit-perfect, o Android não altera o volume: quem o controla é o DAC. Se o DAC não tiver controle de volume próprio, as teclas de volume do celular podem parar de funcionar e a música pode tocar no volume máximo.\n\nDiminua o volume antes de iniciar a reprodução. EQ, normalização e crossfade são ignorados enquanto o modo bit-perfect estiver ativo.</string>
+    <string name="settings_hires_bit_perfect_dialog_body">No modo bit-perfect, o Android não altera o volume: quem o controla é o DAC. Se o DAC não tiver controle de volume próprio, as teclas de volume do celular podem parar de funcionar e a música pode tocar no volume máximo.\n\nDiminua o volume antes de iniciar a reprodução. equalizador, normalização e crossfade são ignorados enquanto o modo bit-perfect estiver ativo.</string>
     <string name="settings_hires_bit_perfect_confirm">Ativar modo bit-perfect</string>
     <!-- Settings > Audio & Quality > SupporterSection -->
     <string name="settings_supporter_remove_from_device">Remover deste dispositivo</string>
@@ -321,7 +321,7 @@
     <string name="settings_quality_tier_low">Baixo</string>
     <!-- Settings > Audio & Quality > LosslessRoutingStatus -->
     <string name="settings_lossless_routing_header">ROTEAMENTO</string>
-    <string name="settings_lossless_routing_footer">O áudio sem perdas vem das fontes acima. Se uma faixa não for encontrada, o aplicativo tenta o JioSaavn antes de recorrer ao YouTube; durante a reprodução, essa origem aparece como \"via YT\".</string>
+    <string name="settings_lossless_routing_footer">O áudio sem perdas vem das fontes acima. Se uma faixa não for encontrada, o aplicativo tenta o JioSaavn antes de recorrer ao YouTube; durante a reprodução, essa origem aparece como “via YT”.</string>
     <!-- Settings > Playback -->
     <string name="settings_stream_on_cellular_title">Transmitir usando dados móveis</string>
     <string name="settings_stream_on_cellular_desc">Usa dados móveis</string>
@@ -660,7 +660,7 @@
     <string name="settings_library_health_fetch_again_button">Buscar novamente</string>
     <!-- Settings > Equalizer -->
     <string name="settings_equalizer_loudness_first_run_message">A normalização de volume está ativada. As faixas terão um volume mais consistente à medida que sua biblioteca for analisada em segundo plano.</string>
-    <string name="settings_equalizer_bit_perfect_bypassed">Ignorado: a saída bit-perfect está ativada, então seu DAC recebe a música sem alterações. Mude a saída Hi-Res para “Ajustar o DAC” em “Áudio &amp; qualidade” para usar o EQ.</string>
+    <string name="settings_equalizer_bit_perfect_bypassed">Ignorado: a saída bit-perfect está ativada, então seu DAC recebe a música sem alterações. Mude a saída Hi-Res para “Ajustar o DAC USB” em “Áudio &amp; qualidade” para usar o equalizador.</string>
     <string name="settings_equalizer_section_5band_eq">Equalizador de 5 bandas</string>
     <string name="settings_equalizer_section_bass_boost">Aumento de graves</string>
     <string name="settings_equalizer_section_loudness">Normalização de volume</string>
@@ -891,7 +891,7 @@
         <item quantity="other">%d músicas baixadas continuam neste celular.</item>
     </plurals>
     <string name="settings_web_link_rename_other_hint">Este nome permanece neste celular.</string>
-    <string name="settings_send_computer_usb_ready">Conectado a um computador, com «Transferência de arquivos» ligado.</string>
+    <string name="settings_send_computer_usb_ready">Conectado a um computador, com “Transferência de arquivos” ligado.</string>
     <string name="settings_send_computer_copying_desc">Copiando-as para onde o seu computador possa encontrá-las.</string>
     <string name="settings_listening_history_clear_failed">Não foi possível limpar seu histórico. Tente novamente.</string>
     <string name="settings_duplicates_dismissed">Não será mostrado de novo.</string>
@@ -936,9 +936,9 @@
     <string name="settings_headphone_resume_on_reconnect_desc">Se desconectar os fones pausou a música, ela retoma quando eles voltarem (em poucos minutos).</string>
     <string name="settings_discogs_art_title">Arte da Discogs</string>
     <plurals name="settings_send_computer_desc">
-        <item quantity="one">Coloca seu %1$d download (%2$s) no seu computador. Conecte este celular, escolha «Transferência de arquivos», abra o Stash no computador e toque em Enviar para o computador.</item>
-        <item quantity="many">Coloca seus %1$d downloads (%2$s) no seu computador. Conecte este celular, escolha «Transferência de arquivos», abra o Stash no computador e toque em Enviar para o computador.</item>
-        <item quantity="other">Coloca seus %1$d downloads (%2$s) no seu computador. Conecte este celular, escolha «Transferência de arquivos», abra o Stash no computador e toque em Enviar para o computador.</item>
+        <item quantity="one">Coloca seu %1$d download (%2$s) no seu computador. Conecte este celular, escolha “Transferência de arquivos”, abra o Stash no computador e toque em Enviar para o computador.</item>
+        <item quantity="many">Coloca seus %1$d downloads (%2$s) no seu computador. Conecte este celular, escolha “Transferência de arquivos”, abra o Stash no computador e toque em Enviar para o computador.</item>
+        <item quantity="other">Coloca seus %1$d downloads (%2$s) no seu computador. Conecte este celular, escolha “Transferência de arquivos”, abra o Stash no computador e toque em Enviar para o computador.</item>
     </plurals>
     <plurals name="settings_send_computer_waiting">
         <item quantity="one">%1$d música pronta. Esperando o seu computador…</item>
@@ -956,7 +956,7 @@
     <string name="settings_home_section_record_desc">Cada ano que você ouviu, prensado em um disco.</string>
     <string name="settings_send_computer_finished_desc">Você pode desconectar o celular. Seus downloads continuam nele.</string>
     <string name="settings_send_computer_partly">O seu computador pegou %1$d de %2$d músicas.</string>
-    <string name="settings_send_computer_partly_desc">Parou antes do fim. Conecte o celular de novo («Transferência de arquivos») para terminar, ou toque em Enviar para o computador outra vez.</string>
+    <string name="settings_send_computer_partly_desc">Parou antes do fim. Conecte o celular de novo (“Transferência de arquivos”) para terminar, ou toque em Enviar para o computador outra vez.</string>
     <plurals name="settings_listening_history_cleared_plays">
         <item quantity="one">%d reprodução removida</item>
         <item quantity="many">%d reproduções removidas</item>
@@ -1281,7 +1281,7 @@
     </plurals>
     <string name="settings_headphone_resume_on_reconnect_title">Retomar quando os fones forem reconectados</string>
     <string name="settings_spotify_others_main_unchecked_body_unnamed">O Stash não conseguiu comparar esta conta com a conta do Spotify que está conectada, então nada foi salvo. Tente de novo em instantes ou reconecte essa conta primeiro.</string>
-    <string name="settings_open_source_notices_detail">A afinação usa o Signalsmith Stretch e o Signalsmith Linear (licença MIT).</string>
+    <string name="settings_open_source_notices_detail">A afinação usa o Signalsmith Stretch e o Signalsmith Linear (licença MIT). Arquivos ALAC são reproduzidos pelo FFmpeg (GPL v3).</string>
     <string name="settings_album_colours_neutral">Neutro</string>
     <string name="settings_spotify_others_liked_subtitle">Mostrada junto com suas outras curtidas do Spotify</string>
     <string name="settings_spotify_others_albums_subtitle">Em Biblioteca › Álbuns</string>
@@ -1354,7 +1354,7 @@
     <string name="settings_addons_remove">Remover</string>
     <string name="settings_addons_remove_title">Remover %1$s?</string>
     <string name="settings_addons_remove_body">O Stash para de pedir músicas a ele e esquece o que encontrou ali. As músicas que você já baixou continuam.</string>
-    <string name="settings_addons_tidal_stash_desc">A origem Tidal do próprio Stash. Lossless e Hi-Res para todos, com uma cota diária.</string>
+    <string name="settings_addons_tidal_stash_desc">A origem Tidal do próprio Stash. Sem perdas e Hi-Res para todos, com uma cota diária.</string>
     <string name="settings_addons_tidal_own_server">Servidor</string>
     <string name="settings_addons_tidal_use_stash">Usar o Tidal do Stash</string>
     <string name="settings_addons_tidal_use_stash_body">O Stash esquece seu servidor e o token dele, e o Tidal volta ao do Stash. Para usar seu servidor de novo, você precisaria adicioná-lo pelo link de complemento. Um servidor sem link de complemento não pode ser adicionado nesta versão.</string>
@@ -1448,7 +1448,7 @@
     <string name="settings_addons_status_wants_more">Quer ver mais: revise</string>
     <string name="settings_addons_status_paused">Pausado por enquanto</string>
     <string name="settings_addons_paste">Colar</string>
-    <string name="settings_send_computer_usb_no_mtp">Conectado, mas «Transferência de arquivos» está desligado: toque na notificação de USB e escolha «Transferência de arquivos».</string>
+    <string name="settings_send_computer_usb_no_mtp">Conectado, mas “Transferência de arquivos” está desligado: toque na notificação de USB e escolha “Transferência de arquivos”.</string>
     <string name="settings_mirror_section_title">Espelhar entre seus dispositivos</string>
     <string name="settings_mirror_likes_title">Curtidas</string>
     <string name="settings_picker_likes">Curtidas</string>
@@ -1697,7 +1697,7 @@
     <string name="account_likes_waiting_subtitle">Escolha como reuni-las</string>
     <string name="account_member_old_key_body">A chave dele é de antes de você sair em todos os lugares. Entre aqui para continuar sincronizando e alterar a senha.</string>
     <string name="account_unreadable_title">Agora não dá para ler sua conta neste celular</string>
-    <string name="settings_send_computer_list_in_the_way">Há um stash-transfer.json antigo de outra cópia do Stash em «Downloads › Transferência do Stash». Exclua-o no app Arquivos (ou deixe seu computador receber esse envio) e toque em «Enviar para o computador» de novo.</string>
+    <string name="settings_send_computer_list_in_the_way">Há um stash-transfer.json antigo de outra cópia do Stash em “Downloads › Transferência do Stash”. Exclua-o no app Arquivos (ou deixe seu computador receber esse envio) e toque em “Enviar para o computador” de novo.</string>
     <string name="account_everywhere_unfinished_title">Sair em todos os lugares não foi concluído</string>
     <string name="account_everywhere_unfinished_subtitle">Execute de novo para concluir</string>
     <string name="account_without_account">Sem conta</string>
@@ -1736,9 +1736,9 @@
     <string name="account_recovery_saved_action">Já guardei</string>
     <string name="settings_radio_engine_title">Motor de rádio</string>
     <plurals name="settings_send_computer_desc_new">
-        <item quantity="one">Coloca no computador a música que ele ainda não tem (%1$d, %2$s). Conecte este celular, escolha «Transferência de arquivos», abra o Stash no computador e toque em «Enviar para o computador».</item>
-        <item quantity="many">Coloca no computador os %1$d downloads que ele ainda não tem (%2$s). Conecte este celular, escolha «Transferência de arquivos», abra o Stash no computador e toque em «Enviar para o computador».</item>
-        <item quantity="other">Coloca no computador os %1$d downloads que ele ainda não tem (%2$s). Conecte este celular, escolha «Transferência de arquivos», abra o Stash no computador e toque em «Enviar para o computador».</item>
+        <item quantity="one">Coloca no computador a música que ele ainda não tem (%1$d, %2$s). Conecte este celular, escolha “Transferência de arquivos”, abra o Stash no computador e toque em “Enviar para o computador”.</item>
+        <item quantity="many">Coloca no computador os %1$d downloads que ele ainda não tem (%2$s). Conecte este celular, escolha “Transferência de arquivos”, abra o Stash no computador e toque em “Enviar para o computador”.</item>
+        <item quantity="other">Coloca no computador os %1$d downloads que ele ainda não tem (%2$s). Conecte este celular, escolha “Transferência de arquivos”, abra o Stash no computador e toque em “Enviar para o computador”.</item>
     </plurals>
     <string name="settings_send_computer_library_only_chosen">Seu computador tem todos os downloads que você escolheu. Envie para lá suas últimas músicas curtidas, playlists e reproduções.</string>
     <plurals name="settings_send_computer_left_out">
@@ -1752,21 +1752,21 @@
     <string name="settings_send_computer_waiting_library">Suas músicas curtidas, playlists e reproduções estão prontas. Abra o Stash no seu computador para levá-las.</string>
     <string name="settings_send_computer_library_left_out">Suas músicas curtidas, playlists e reproduções não puderam ir junto desta vez.</string>
     <plurals name="settings_send_computer_full_room">
-        <item quantity="one">O celular ficou sem espaço. %1$d música está pronta para o seu computador: quando ele tiver, toque em «Enviar para o computador» de novo para as outras.</item>
-        <item quantity="many">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador: quando ele tiver, toque em «Enviar para o computador» de novo para as outras.</item>
-        <item quantity="other">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador: quando ele tiver, toque em «Enviar para o computador» de novo para as outras.</item>
+        <item quantity="one">O celular ficou sem espaço. %1$d música está pronta para o seu computador: quando ele tiver, toque em “Enviar para o computador” de novo para as outras.</item>
+        <item quantity="many">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador: quando ele tiver, toque em “Enviar para o computador” de novo para as outras.</item>
+        <item quantity="other">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador: quando ele tiver, toque em “Enviar para o computador” de novo para as outras.</item>
     </plurals>
-    <string name="settings_send_computer_no_answer">O armazenamento do seu celular não respondeu. Toque em «Enviar para o computador» de novo.</string>
+    <string name="settings_send_computer_no_answer">O armazenamento do seu celular não respondeu. Toque em “Enviar para o computador” de novo.</string>
     <string name="settings_send_computer_finished_library">Suas músicas curtidas, playlists e reproduções já estão no seu computador.</string>
     <plurals name="settings_send_computer_finished_rest_full">
-        <item quantity="one">Não foi copiado mais %1$d porque o celular ficou sem espaço: toque em «Enviar para o computador» de novo para enviar.</item>
-        <item quantity="many">Não foram copiados mais %1$d porque o celular ficou sem espaço: toque em «Enviar para o computador» de novo para enviar.</item>
-        <item quantity="other">Não foram copiados mais %1$d porque o celular ficou sem espaço: toque em «Enviar para o computador» de novo para enviar.</item>
+        <item quantity="one">Não foi copiado mais %1$d porque o celular ficou sem espaço: toque em “Enviar para o computador” de novo para enviar.</item>
+        <item quantity="many">Não foram copiados mais %1$d porque o celular ficou sem espaço: toque em “Enviar para o computador” de novo para enviar.</item>
+        <item quantity="other">Não foram copiados mais %1$d porque o celular ficou sem espaço: toque em “Enviar para o computador” de novo para enviar.</item>
     </plurals>
     <plurals name="settings_send_computer_finished_rest_free">
-        <item quantity="one">Não foi copiado mais %1$d porque o celular ficou sem espaço: libere %2$s e toque em «Enviar para o computador» de novo.</item>
-        <item quantity="many">Não foram copiados mais %1$d porque o celular ficou sem espaço: libere %2$s e toque em «Enviar para o computador» de novo.</item>
-        <item quantity="other">Não foram copiados mais %1$d porque o celular ficou sem espaço: libere %2$s e toque em «Enviar para o computador» de novo.</item>
+        <item quantity="one">Não foi copiado mais %1$d porque o celular ficou sem espaço: libere %2$s e toque em “Enviar para o computador” de novo.</item>
+        <item quantity="many">Não foram copiados mais %1$d porque o celular ficou sem espaço: libere %2$s e toque em “Enviar para o computador” de novo.</item>
+        <item quantity="other">Não foram copiados mais %1$d porque o celular ficou sem espaço: libere %2$s e toque em “Enviar para o computador” de novo.</item>
     </plurals>
     <string name="settings_send_computer_chosen">Agora seu computador tem %1$d das %2$d músicas.</string>
     <string name="settings_send_computer_chosen_desc">Ela deixou as outras, como você escolheu lá. Você pode desconectar o celular. Todos os seus downloads ficam nele.</string>
@@ -1838,11 +1838,11 @@
     <string name="account_recovery_skip_warning">Sem o código, se você esquecer a senha e nenhum dispositivo estiver conectado, ninguém consegue abrir sua cópia online. Este celular mantém a própria biblioteca.</string>
     <string name="account_problem_update">Atualize o Stash para entrar nesta conta.</string>
     <plurals name="settings_send_computer_full">
-        <item quantity="one">O celular ficou sem espaço. %1$d música está pronta para o seu computador. As outras precisam de mais %2$s mesmo depois disso: libere espaço e toque em «Enviar para o computador» de novo.</item>
-        <item quantity="many">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador. As outras precisam de mais %2$s mesmo depois disso: libere espaço e toque em «Enviar para o computador» de novo.</item>
-        <item quantity="other">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador. As outras precisam de mais %2$s mesmo depois disso: libere espaço e toque em «Enviar para o computador» de novo.</item>
+        <item quantity="one">O celular ficou sem espaço. %1$d música está pronta para o seu computador. As outras precisam de mais %2$s mesmo depois disso: libere espaço e toque em “Enviar para o computador” de novo.</item>
+        <item quantity="many">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador. As outras precisam de mais %2$s mesmo depois disso: libere espaço e toque em “Enviar para o computador” de novo.</item>
+        <item quantity="other">O celular ficou sem espaço. %1$d músicas estão prontas para o seu computador. As outras precisam de mais %2$s mesmo depois disso: libere espaço e toque em “Enviar para o computador” de novo.</item>
     </plurals>
-    <string name="settings_send_computer_library_in_the_way">Há um stash-library.json antigo de outra cópia do Stash em «Downloads › Transferência do Stash». Exclua-o no app Arquivos (ou deixe seu computador receber esse envio) e toque em «Enviar para o computador» de novo.</string>
+    <string name="settings_send_computer_library_in_the_way">Há um stash-library.json antigo de outra cópia do Stash em “Downloads › Transferência do Stash”. Exclua-o no app Arquivos (ou deixe seu computador receber esse envio) e toque em “Enviar para o computador” de novo.</string>
     <string name="settings_catalogue_tags_subtitle">Adiciona o álbum, o ano, o número da faixa e o gênero de uma música quando o arquivo não os tem. O artista e o título são enviados à busca pública da Apple.</string>
     <string name="settings_radio_engine_youtube_music_desc">O algoritmo de estações do YouTube Music. Aprende com as escutas da sua conta.</string>
     <string name="settings_hub_stash_sign_in_subtitle">Suas músicas curtidas, playlists e histórico em cada dispositivo</string>
@@ -1857,7 +1857,7 @@
     <string name="account_expiry_note">Uma conta que ninguém abre por 4 meses é excluída. Abrir o Stash em qualquer dispositivo mantém a sua.</string>
     <string name="account_device_sign_out">Sair</string>
     <string name="account_device_sign_out_title">Sair de %1$s?</string>
-    <string name="settings_radio_engine_desc">Onde «Iniciar rádio» e a reprodução automática encontram suas músicas</string>
+    <string name="settings_radio_engine_desc">Onde “Iniciar rádio” e a reprodução automática encontram suas músicas</string>
     <string name="settings_radio_engine_youtube_music">YouTube Music</string>
     <string name="settings_send_computer_send_again">Enviar de novo</string>
     <string name="settings_sources_checking">Verificando…</string>
