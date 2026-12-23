@@ -2,7 +2,7 @@
 <resources>
     <string name="home_backfill_finished_title">Biblioteca reetiquetada</string>
     <string name="home_mix_no_tracks_yet">Aún no hay pistas</string>
-    <string name="home_no_playlists_match">Ninguna lista coincide con \"%s\"</string>
+    <string name="home_no_playlists_match">Ninguna lista coincide con «%s»</string>
     <string name="home_liked_songs">Canciones que te gustan</string>
     <string name="home_help_translate">Ayúdanos a traducir</string>
     <string name="home_lossless_banner_title">Prueba el audio sin pérdida</string>
