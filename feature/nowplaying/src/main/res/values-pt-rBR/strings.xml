@@ -4,7 +4,7 @@
     <string name="play_on_reconnecting">Reconectando a %1$s…</string>
     <string name="go_live_on_air_count">No ar · %d</string>
     <string name="decks_title">NA MESA</string>
-    <string name="play_on_queue_phone_only_tap">«%1$s» só está no seu telefone</string>
+    <string name="play_on_queue_phone_only_tap">“%1$s” só está no seu telefone</string>
     <string name="go_live_name_hint">Como Porão do Rawn</string>
     <string name="decks_leave">Sair da mesa</string>
     <string name="room_end_now">Encerrar agora</string>
@@ -99,7 +99,7 @@
         <item quantity="other">%1$s e %2$d mais</item>
     </plurals>
     <string name="radio_sheet_start">Iniciar rádio</string>
-    <string name="room_vibe">«%1$s»</string>
+    <string name="room_vibe">“%1$s”</string>
     <string name="decks_feed_off">%1$s saiu da mesa</string>
     <string name="decks_foot">Na mesa você deixa uma música pronta. Perder duas vezes seguidas e você sai.</string>
     <string name="better_match_header_no_length">Escolha a versão que soa certo: toca de onde você está, e sua fila fica como está.</string>
@@ -194,7 +194,7 @@
     <string name="np_tuning_song_lower">Esta música foi gravada com Lá = %1$s Hz. Deslocada %2$s cents para baixo.</string>
     <string name="np_tuning_song_already">Esta música já está com Lá = %1$s Hz. Sem deslocamento.</string>
     <string name="np_tuning_song_no_pitch">Não foi possível medir a afinação desta música. Desloca como gravação padrão.</string>
-    <string name="np_tuning_song_not_measured">Esta música está sendo medida enquanto toca. Até lá, desloca como gravação padrão.</string>
+    <string name="np_tuning_song_not_measured">Esta música ainda não foi medida. Até lá, esta reprodução é deslocada como uma gravação padrão.</string>
     <string name="np_tuning_output_off">Medido na saída: Lá = %1$s Hz, com %2$s cents de desvio</string>
     <string name="np_tuning_measuring">Medindo…</string>
     <string name="go_live_title">Transmitir ao vivo</string>
