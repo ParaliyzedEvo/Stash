@@ -69,7 +69,7 @@
     <string name="station_delete_body">Os votos e seguidores dela vão junto. Isso não pode ser desfeito.</string>
     <string name="station_delete_body_live">Sua sessão termina para todos que estão ouvindo. Os votos e seguidores da estação vão junto. Isso não pode ser desfeito.</string>
     <string name="station_hidden">Oculto por votos: só você vê.</string>
-    <string name="sessions_vibe">«%1$s»</string>
+    <string name="sessions_vibe">“%1$s”</string>
     <string name="community_segment_top_all">Top</string>
     <string name="community_segment_new">Novo</string>
     <string name="community_segment_mine">Suas publicações</string>
