@@ -140,7 +140,7 @@
     <string name="radio_sheet_tab_recent">最近</string>
     <string name="radio_sheet_tab_artists">艺人</string>
     <string name="radio_sheet_search_songs">歌曲</string>
-    <string name="np_tuning_song_not_measured">正在随播放测量这首歌。在此之前按标准录音调整。</string>
+    <string name="np_tuning_song_not_measured">这首歌尚未完成测量。本次播放会像标准录音一样进行变速调整。</string>
     <plurals name="room_up_next_more">
         <item quantity="one">E %d música mais</item>
         <item quantity="many">E %d músicas mais</item>
