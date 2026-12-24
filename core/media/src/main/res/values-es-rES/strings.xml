@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="notification_action_like">Agregar a tus Me gusta</string>
-    <string name="notification_action_unlike">Eliminar de tus Me gusta</string>
+    <string name="notification_action_unlike">Quitar de Canciones que te gustan</string>
     <string name="notification_action_repeat_off">Repetir desactivado</string>
     <string name="notification_action_repeat_all">Repetir todo</string>
     <string name="notification_action_repeat_one">Repetir una vez</string>
