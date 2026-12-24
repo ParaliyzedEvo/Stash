@@ -144,7 +144,7 @@
     <string name="community_taken_down">Publicación retirada</string>
     <string name="community_posted_by">Publicado por %1$s · %2$s</string>
     <string name="community_like">Me gusta</string>
-    <string name="community_liked">Te gusta</string>
+    <string name="community_liked">Me gusta</string>
     <string name="community_as_posted">Como se publicó. Los cambios posteriores de %s no se muestran aquí.</string>
     <string name="sessions_your_stations">Tus estaciones</string>
     <plurals name="sessions_live_count">
