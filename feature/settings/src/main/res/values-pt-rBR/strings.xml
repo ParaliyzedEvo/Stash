@@ -201,7 +201,7 @@
     <string name="settings_open_stash_on_section">Abra Stash em</string>
     <string name="settings_start_tab_home">Início</string>
     <string name="settings_start_tab_library">Biblioteca</string>
-    <string name="settings_start_tab_search">Procurar</string>
+    <string name="settings_start_tab_search">Buscar</string>
     <string name="settings_home_layout_section">Layout inicial</string>
     <string name="settings_home_layout_desc">Arraste as seções da página inicial para organizá-las na ordem que preferir ou oculte as que não usa.</string>
     <string name="settings_home_section_community_desc">Playlists e músicas de que outros ouvintes do Stash gostam. Suas postagens mostram seu nome.</string>
@@ -218,8 +218,8 @@
     <string name="settings_home_section_mood_decades">Humor e décadas</string>
     <string name="settings_home_section_community">Comunidade</string>
     <string name="settings_home_section_your_listening">Sua escuta</string>
-    <string name="settings_home_section_move_up">Mova %1$s para cima</string>
-    <string name="settings_home_section_move_down">Mova %1$s para baixo</string>
+    <string name="settings_home_section_move_up">Mover %1$s para cima</string>
+    <string name="settings_home_section_move_down">Mover %1$s para baixo</string>
     <string name="settings_home_section_show_desc">Mostrar %1$s na página inicial</string>
     <!-- Settings > Audio & Quality -->
     <string name="settings_download_quality_title">Qualidade de download</string>
@@ -299,7 +299,7 @@
     <string name="settings_hires_mode_bit_perfect_desc">Áudio intocado quando seu DAC oferece a taxa da música. O equalizador, a normalização e o crossfade se desativam; seu DAC controla o volume.</string>
     <string name="settings_hires_footer_note">Para DACs USB e adaptadores USB-C. Bluetooth, o alto-falante e a entrada de fone sempre passam pelo mixer do Android.</string>
     <string name="settings_hires_bit_perfect_dialog_title">Diminua primeiro o volume do DAC</string>
-    <string name="settings_hires_bit_perfect_dialog_body">No modo bit-perfect, o Android não altera o volume: quem o controla é o DAC. Se o DAC não tiver controle de volume próprio, as teclas de volume do celular podem parar de funcionar e a música pode tocar no volume máximo.\n\nDiminua o volume antes de iniciar a reprodução. equalizador, normalização e crossfade são ignorados enquanto o modo bit-perfect estiver ativo.</string>
+    <string name="settings_hires_bit_perfect_dialog_body">No modo bit-perfect, o Android não altera o volume: quem o controla é o DAC. Se o DAC não tiver controle de volume próprio, as teclas de volume do celular podem parar de funcionar e a música pode tocar no volume máximo.\n\nDiminua o volume antes de iniciar a reprodução. O equalizador, normalização e crossfade são ignorados enquanto o modo bit-perfect estiver ativo.</string>
     <string name="settings_hires_bit_perfect_confirm">Ativar modo bit-perfect</string>
     <!-- Settings > Audio & Quality > SupporterSection -->
     <string name="settings_supporter_remove_from_device">Remover deste dispositivo</string>
@@ -969,10 +969,10 @@
     <string name="settings_duplicates_kind_two_uploads">Dois envios ou listagens da mesma música</string>
     <string name="settings_duplicates_kind_two_files">A mesma música, duas vezes no seu celular</string>
     <string name="settings_duplicates_kind_version_words">Mesmo título e duração, com outras palavras de versão</string>
-    <string name="settings_duplicates_merge">Combinar</string>
+    <string name="settings_duplicates_merge">Mesclar</string>
     <string name="settings_duplicates_confirm_title">Remover a cópia extra?</string>
     <string name="settings_duplicates_confirm_text">As duas estão no seu celular. Ao combinar, fica “%1$s” e o outro arquivo (%2$s) é apagado.</string>
-    <string name="settings_duplicates_confirm_yes">Combinar e remover</string>
+    <string name="settings_duplicates_confirm_yes">Mesclar e remover</string>
     <string name="settings_duplicates_cancel">Cancelar</string>
     <string name="settings_duplicates_merged">Combinado.</string>
     <string name="settings_web_link_remove_device_desc">Ele para de ver seu celular imediatamente. A biblioteca dele permanece como está.</string>
@@ -1200,7 +1200,7 @@
     <string name="settings_spotify_others_already_connected_body_unnamed">Essa é a conta do Spotify que o Stash já tem conectada. Para adicionar outra, entre com uma conta diferente. Se “Continuar com Google” entrou direto de novo, use o e-mail da outra conta.</string>
     <string name="settings_spotify_others_unidentified_title">Não foi possível saber qual conta é</string>
     <string name="settings_spotify_others_unidentified_body">O Spotify não disse qual conta é, então o Stash não consegue separá-la das suas outras. Tente de novo em instantes.</string>
-    <string name="settings_spotify_others_liked_title">Curtidas</string>
+    <string name="settings_spotify_others_liked_title">Músicas curtidas</string>
     <string name="settings_flac_upgrade_checking">Procurando atualizações…</string>
     <string name="settings_mirror_merge_use_theirs">Usar as de %s</string>
     <string name="settings_youtube_profile_brand_id_label">ID da conta de marca</string>
@@ -1260,9 +1260,9 @@
         <item quantity="many">%1$d melhorias</item>
         <item quantity="other">%1$d melhorias</item>
     </plurals>
-    <string name="settings_search_record_in_mixes">Use seu disco nos mixes</string>
+    <string name="settings_search_record_in_mixes">Usar seu disco nos mixes</string>
     <string name="settings_spotify_others_sync_now">Sincronizar agora</string>
-    <string name="settings_support_star_button">Favoritar</string>
+    <string name="settings_support_star_button">Dar uma estrela</string>
     <string name="settings_spotify_others_main_unchecked_title">Não foi possível verificar esta conta</string>
     <string name="settings_spotify_others_main_unchecked_body">O Stash não conseguiu comparar esta conta com %1$s, a conta do Spotify que está conectada, então nada foi salvo. Tente de novo em instantes ou reconecte %1$s primeiro.</string>
     <string name="settings_spotify_others_sync_later">Mais tarde</string>
@@ -1630,7 +1630,7 @@
     <string name="account_making">Criando seu Stash</string>
     <string name="account_private_body">O Stash não consegue ler o que você toca. Sua biblioteca continua sincronizando.</string>
     <string name="account_share_note">Mude quando quiser. E pode excluir o que compartilhou.</string>
-    <string name="account_recovery_save">Guardar</string>
+    <string name="account_recovery_save">Salvar</string>
     <string name="account_recovery_copy">Copiar</string>
     <string name="account_recovery_skip_anyway">Pular mesmo assim</string>
     <string name="account_recovery_file_text">Código de recuperação do Stash\n\nNome do Stash: %1$s\nCódigo de recuperação: %2$s\n\nSe você esquecer a senha, entre com seu nome do Stash e este código. Guarde em um lugar seguro: o Stash não consegue mostrar de novo.</string>
@@ -1808,7 +1808,7 @@
     <string name="settings_mornye_verified">Verificado</string>
     <string name="settings_mornye_not_verified">Não verificado</string>
     <string name="settings_mornye_keeps_yes">Toca músicas e as mantém quando você baixa.</string>
-    <string name="settings_mornye_save">Guardar</string>
+    <string name="settings_mornye_save">Salvar</string>
     <string name="settings_mornye_saved">Guardado.</string>
     <string name="settings_mornye_saved_type">Guardado. Digite para alterar</string>
     <string name="settings_mornye_continue">Continuar</string>
@@ -1870,7 +1870,7 @@
     <string name="account_share_on_body">Suas reproduções, pulos e curtidas moldam seu histórico e melhoram as recomendações.</string>
     <string name="account_private_title">Mantenha privado</string>
     <string name="account_recovery_skip">Agora não</string>
-    <string name="account_try_again">Tentar de novo</string>
+    <string name="account_try_again">Tentar novamente</string>
     <string name="account_member_title">Este celular está no Stash de %1$s</string>
     <string name="account_name_placeholder">seu_nome</string>
     <string name="settings_your_stash_coming_passkey_desc">Se você perder o celular, uma chave de acesso traz seu Stash de volta. Sem e-mail.</string>
