@@ -89,7 +89,7 @@
     <string name="better_match_restored">De volta à versão original</string>
     <string name="signal_bt_never_bit_perfect">O Bluetooth sempre recodifica, então nunca é bit-perfect.</string>
     <string name="radio_sheet_title">Iniciar uma rádio</string>
-    <string name="radio_engine_classic">Stash Clássico</string>
+    <string name="radio_engine_classic">Stash Classic</string>
     <string name="radio_engine_youtube_music">YouTube Music</string>
     <string name="radio_engine_connect_first">Conecte o YouTube Music em Contas para usar isto</string>
     <string name="radio_sheet_no_playlists">Nenhuma playlist ainda.</string>
@@ -389,7 +389,7 @@
     </plurals>
     <string name="room_end_body_empty">Sua estação sai do ar. Sua própria fila volta como você deixou.</string>
     <string name="room_vote_listen_first">Ouça 2 minutos para votar</string>
-    <string name="room_vote_try_again">Não foi possível votar agora. Tente de novo.</string>
+    <string name="room_vote_try_again">Não foi possível votar agora. Tente novamente.</string>
     <string name="room_parting_title">O que achou de %1$s?</string>
     <string name="room_parting_done">Pronto</string>
     <string name="mini_session_live">%1$s · AO VIVO</string>
@@ -453,7 +453,7 @@
         <item quantity="many">%d reagiram</item>
         <item quantity="other">%d reagiram</item>
     </plurals>
-    <string name="room_unsave">Remover de Músicas curtidas</string>
+    <string name="room_unsave">Remover das músicas curtidas</string>
     <string name="room_parting_follow">Seguir esta estação</string>
     <plurals name="np_lyrics_copy_selected_cd">
         <item quantity="one">Copiar %1$d linha selecionada</item>
