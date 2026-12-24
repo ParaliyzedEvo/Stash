@@ -470,4 +470,22 @@
         <item quantity="many">%1$s agregó %2$d canciones</item>
         <item quantity="other">%1$s agregó %2$d canciones</item>
     </plurals>
+    <string name="np_action_view_artist">Ver artista</string>
+    <string name="np_hidden_no_album">Esta canción no indica álbum</string>
+    <string name="np_hidden_no_artist">Esta canción no indica artista</string>
+    <string name="room_pane">La sala</string>
+    <string name="room_pull_up">Despliega la sala</string>
+    <string name="room_lower">Recoge la sala</string>
+    <string name="room_state_up">Abierta</string>
+    <string name="room_state_down">Cerrada</string>
+    <string name="room_open_hint">Sala</string>
+    <string name="room_all_reactions">Todas las reacciones</string>
+    <string name="room_face_big">%1$s, se muestra grande en la pantalla de todos</string>
+    <string name="room_notice_nothing_long">%1$s todavía no ha puesto ninguna canción.</string>
+    <string name="room_notice_unavailable_long">Este dispositivo no puede reproducir %1$s. Volverás a escuchar la sala con la siguiente canción.</string>
+    <string name="room_notice_waiting_long">Este dispositivo ya tiene la canción. Esperando que el dispositivo de %1$s la cargue.</string>
+    <string name="room_notice_last_song_long">Es la última canción. La sesión termina cuando acabe.</string>
+    <string name="life_reacted">%1$s %2$s</string>
+    <string name="life_reacted_many">%1$s %2$s ×%3$d</string>
+    <string name="life_reacted_spoken">%1$s envió %2$s</string>
 </resources>
