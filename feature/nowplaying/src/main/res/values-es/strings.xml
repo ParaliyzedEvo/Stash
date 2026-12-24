@@ -438,7 +438,7 @@
     <string name="radio_sheet_done_adding">Terminé de agregar</string>
     <string name="radio_sheet_remove">Quitar %1$s</string>
     <string name="radio_sheet_engine">Motor de radio</string>
-    <string name="radio_engine_classic">Stash Clásico</string>
+    <string name="radio_engine_classic">Stash Classic</string>
     <string name="radio_engine_youtube_music">YouTube Music</string>
     <string name="radio_engine_connect_first">Conecta YouTube Music en Cuentas para usar esto</string>
     <string name="radio_sheet_new">NUEVO</string>
