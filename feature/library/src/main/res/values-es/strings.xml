@@ -55,4 +55,7 @@
     <string name="mix_seeds_search_hint">Busca tus canciones</string>
     <string name="mix_seeds_search_clear">Borrar la búsqueda</string>
     <string name="mix_seeds_search_none">Ninguna de tus canciones coincide</string>
+    <string name="mix_seeds_picked">Elegidas</string>
+    <string name="mix_seeds_picked_count">%1$d de %2$d</string>
+    <string name="mix_seeds_remove">Quitar %1$s de %2$s</string>
 </resources>
