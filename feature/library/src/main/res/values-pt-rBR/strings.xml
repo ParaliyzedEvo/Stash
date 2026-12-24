@@ -7,7 +7,7 @@
     <string name="library_tab_playlists">Playlists</string>
     <string name="library_sort_genre_hint">O gênero vem do artista (Last.fm). Uma música fica sob o gênero principal do artista dela.</string>
     <string name="playlist_file_links">Este arquivo é uma lista de links. Adicione-os um por um com + › Adicionar de um link.</string>
-    <string name="link_import_retry">Tentar de novo</string>
+    <string name="link_import_retry">Tentar novamente</string>
     <string name="library_tab_songs">Músicas</string>
     <string name="library_tab_artists">Artistas</string>
     <string name="library_tab_albums">Álbuns</string>
