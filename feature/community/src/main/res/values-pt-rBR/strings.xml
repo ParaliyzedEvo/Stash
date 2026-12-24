@@ -83,7 +83,7 @@
         <item quantity="many">há %d horas</item>
         <item quantity="other">há %d horas</item>
     </plurals>
-    <string name="community_vote_try_again">Não foi possível votar agora. Tente de novo.</string>
+    <string name="community_vote_try_again">Não foi possível votar agora. Tente novamente.</string>
     <string name="community_new_empty_title">Nada de novo ainda</string>
     <string name="community_mine_empty_title">Você não tem publicações no ar</string>
     <string name="community_error_body">Verifique sua conexão e tente de novo.</string>
@@ -110,7 +110,7 @@
     <string name="community_mine_empty_body">Uma publicação fica no ar por 90 dias.</string>
     <string name="community_mine_empty_action">Compartilhe algo</string>
     <string name="community_error_title">Não foi possível carregar a Comunidade</string>
-    <string name="community_retry">Tentar de novo</string>
+    <string name="community_retry">Tentar novamente</string>
     <string name="community_post_gone">Esta publicação não está mais disponível</string>
     <string name="community_more_options">Mais opções</string>
     <string name="community_take_down_title">Retirar esta publicação?</string>
@@ -168,7 +168,7 @@
     <string name="community_posted_by">Publicado por %1$s · %2$s</string>
     <string name="community_play">Tocar</string>
     <string name="community_like">Curtir</string>
-    <string name="community_liked">Curtido</string>
+    <string name="community_liked">Curtidas</string>
     <string name="community_as_posted">Como foi publicado. As mudanças posteriores de %s não aparecem aqui.</string>
     <string name="community_length_minutes">%d min</string>
     <string name="community_length_hours_minutes">%1$d h %2$d min</string>
