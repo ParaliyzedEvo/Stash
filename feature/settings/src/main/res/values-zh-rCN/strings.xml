@@ -57,7 +57,7 @@
         <item quantity="other">你 %1$d 的歌曲已在你的电脑上。</item>
     </plurals>
     <string name="settings_qobuz_discovery_subtitle_enabled">首页显示“新发行”“Qobuz 歌单”和“热门专辑”</string>
-    <string name="settings_home_show_liked_title">在首页显示已点赞的歌曲</string>
+    <string name="settings_home_show_liked_title">在首页显示喜欢的歌曲</string>
     <string name="settings_spotify_others_playlists_title">歌单</string>
     <string name="settings_spotify_others_add_subtitle">Stash 会读取它的歌单和已点赞的歌曲。红心仍会发送到 %1$s。</string>
     <string name="settings_search_sync_your_likes">同步已点赞的歌曲</string>
@@ -72,7 +72,7 @@
     <string name="settings_storage_layout_playlist_label">按歌单</string>
     <string name="settings_storage_layout_playlist_desc">每个歌单一个文件夹；没有歌单的曲目使用“艺人 / 专辑”。</string>
     <string name="settings_backup_import_scope_merge_desc">从备份中添加缺少的歌曲和歌单。不会删除或替换任何内容；设置保持不变。</string>
-    <string name="settings_spotify_others_liked_title">已点赞的歌曲</string>
+    <string name="settings_spotify_others_liked_title">喜欢的歌曲</string>
     <string name="settings_spotify_others_liked_subtitle">与你在 Spotify 上其他已点赞的歌曲一起显示</string>
     <plurals name="web_library_import_playlists_updated">
         <item quantity="other">你已有的 %,d 个歌单中有新歌曲</item>
@@ -626,7 +626,7 @@
     <string name="settings_playback_title">播放</string>
     <string name="settings_support_title">支持 Stash</string>
     <string name="settings_support_subtitle">Stash 免费且由志愿者开发。如果它对你有用，欢迎支持这个项目。</string>
-    <string name="settings_support_star">点亮星标</string>
+    <string name="settings_support_star">加星</string>
     <string name="settings_discord_risk_body">Discord 没有为手机应用设置状态提供官方方式，因此 Stash 会以你的身份登录，并使用你账号自身的会话。Discord 的规则把这称为 self-bot，并允许他们处理该账号。\n\n执行处罚时针对的是刷屏，而不是状态更新，因此被封的可能性不大——但这是你的账号，由你决定。\n\n断开连接会清除你的状态，并从这台设备上删除令牌。</string>
     <string name="settings_discord_connect_dialog_title">连接 Discord</string>
     <string name="settings_discord_token_instructions">粘贴你的 Discord 账号令牌（路径：DevTools → Application → Local Storage → discord.com → “token”）。</string>
