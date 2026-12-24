@@ -20,7 +20,7 @@
     <string name="community_posted_by">由 %1$s 发布 · %2$s</string>
     <string name="community_play">播放</string>
     <string name="community_like">喜欢</string>
-    <string name="community_liked">已喜欢</string>
+    <string name="community_liked">喜欢</string>
     <string name="community_as_posted">按发布时的样子。%s 之后的更改不会显示在这里。</string>
     <string name="community_length_minutes">%d 分钟</string>
     <string name="community_length_hours">%d 小时</string>
