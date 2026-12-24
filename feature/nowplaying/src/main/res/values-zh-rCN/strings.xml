@@ -174,7 +174,7 @@
     <string name="radio_sheet_nothing_recent">你播放过的歌曲会显示在这里。</string>
     <string name="room_parting_follow">关注这个电台</string>
     <string name="better_match_restored">已恢复为原始版本</string>
-    <string name="radio_engine_classic">Stash 经典</string>
+    <string name="radio_engine_classic">Stash Classic</string>
     <string name="np_quality_prefer_tidal_aac_subtitle">当 Tidal 有这首歌时，使用更小的串流</string>
     <string name="play_on_computer_not_open">在那台电脑上打开 Stash 以便在那里播放</string>
     <string name="play_on_computers">电脑</string>
