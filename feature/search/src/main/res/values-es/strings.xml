@@ -14,7 +14,7 @@
     <string name="search_genres">Géneros</string>
     <string name="mood_back">Atrás</string>
     <string name="mood_load_failed">No se pudo cargar esta página. Comprueba tu conexión e inténtalo de nuevo.</string>
-    <string name="mood_retry">Inténtalo de nuevo</string>
+    <string name="mood_retry">Reintentar</string>
     <string name="search_hint">Canciones, artistas, álbumes…</string>
     <string name="search_section_artists">Artistas</string>
     <string name="search_section_albums">Álbumes</string>
