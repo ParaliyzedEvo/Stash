@@ -67,7 +67,7 @@
     <string name="settings_search_placeholder">Buscar ajustes</string>
     <string name="settings_search_clear">Borrar búsqueda</string>
     <!-- Settings > Support Banner -->
-    <string name="settings_support_title">Apoyo a Stash</string>
+    <string name="settings_support_title">Apoya a Stash</string>
     <string name="settings_support_subtitle">Stash es gratuito y está hecho por voluntarios. Si te resulta útil, considera apoyar el proyecto.</string>
     <string name="settings_support_donate">Donar</string>
     <string name="settings_donate_sheet_title">Apoya a Stash</string>
@@ -83,7 +83,7 @@
     <!-- Settings > Accounts & Sync -->
     <string name="settings_accounts_connections_section">Conexiones</string>
     <string name="settings_yt_music_error_title">YouTube Music</string>
-    <string name="settings_ok">Aceptar</string>
+    <string name="settings_ok">OK</string>
     <string name="settings_cancel">Cancelar</string>
     <string name="settings_enable">Activar</string>
     <string name="settings_disable">Desactivar</string>
@@ -913,7 +913,7 @@
     <string name="update_sheet_downloading">Descargando…</string>
     <string name="update_sheet_downloading_pct">Descargando… %1$d%%</string>
     <string name="update_sheet_installing">Instalando… Android te pide confirmar.</string>
-    <string name="update_sheet_try_again">Inténtalo de nuevo</string>
+    <string name="update_sheet_try_again">Reintentar</string>
     <string name="update_sheet_github">Obtenerla desde GitHub</string>
     <string name="update_failed_not_an_update">Esta descarga no es una actualización de Stash, así que no se instaló nada.</string>
     <string name="update_failed_already_newer">Ya tienes esta versión o una más reciente.</string>
@@ -985,7 +985,7 @@
         <item quantity="other">Todas tus %1$d canciones están en tu computadora.</item>
     </plurals>
     <string name="settings_send_computer_partly_desc">Se detuvo antes de terminar. Vuelve a conectar el dispositivo («Transferencia de archivos») para continuar, o toca Enviar al computadora otra vez.</string>
-    <string name="settings_search_section">Busca</string>
+    <string name="settings_search_section">Buscar</string>
     <string name="settings_web_link_device_last_used_yesterday">Último uso ayer</string>
     <plurals name="settings_web_link_device_last_used_days">
         <item quantity="one">Último uso hace %d día</item>
@@ -1275,7 +1275,7 @@
     <string name="settings_spotify_disconnect_all_title">¿Desconectar todas las cuentas de Spotify?</string>
     <string name="settings_spotify_already_other_title">Ya está agregada</string>
     <string name="settings_spotify_others_albums_title">Álbumes guardados</string>
-    <string name="settings_support_star_button">Destacar</string>
+    <string name="settings_support_star_button">Marcar con estrella</string>
     <string name="settings_spotify_other_account_title">Otra cuenta de Spotify</string>
     <string name="settings_send_computer_partly">Tu computadora cogió %1$d de %2$d canciones.</string>
     <string name="settings_addons_use_lyrics">Letras</string>
@@ -1362,7 +1362,7 @@
     <string name="update_sheet_permission_step_1">Toca Ajustes.</string>
     <string name="settings_title_button_download">Descargar</string>
     <string name="settings_cloud_time_just_now">ahora mismo</string>
-    <string name="settings_search_record_in_mixes">Usa tu disco en los mixes</string>
+    <string name="settings_search_record_in_mixes">Usar tu disco en los mixes</string>
     <string name="settings_search_sync_your_likes">Sincronizar tus Me gusta</string>
     <string name="settings_discord_signin_title">Iniciar sesión en Discord</string>
     <string name="settings_discord_paste_token_action">Pegar token</string>
@@ -1375,7 +1375,7 @@
     <string name="settings_qr_allow_camera">Permitir cámara</string>
     <string name="settings_qr_close_scanner">Cerrar el escáner</string>
     <string name="diagnostics_title">Diagnósticos</string>
-    <string name="settings_cloud_backup_try_again_title">Intentar de nuevo</string>
+    <string name="settings_cloud_backup_try_again_title">Reintentar</string>
     <string name="settings_cloud_backup_no_space_subtitle">Cuando haya espacio en tu Google Drive.</string>
     <string name="settings_cloud_picker_default_title">Elige tu carpeta de música</string>
     <string name="settings_duplicates_not_merged">No se pudieron combinar estos dos.</string>
@@ -1596,7 +1596,7 @@
     <string name="account_likes_lead">Tu cuenta tiene %1$s canciones que te gustan. Este dispositivo tiene %2$s que todavía no están en ella.</string>
     <string name="account_likes_account_title">Usar los de mi cuenta</string>
     <string name="account_set_password_first_subtitle">Has iniciado sesión con tu código de recuperación</string>
-    <string name="settings_mornye_reset_ok">Aceptar</string>
+    <string name="settings_mornye_reset_ok">OK</string>
     <string name="account_done_title">Ya has entrado, %1$s</string>
     <string name="account_try_again">Reintentar</string>
     <string name="account_problem_full">Tu cuenta tiene 3 celulares. Cierra la sesión de uno primero.</string>
