@@ -17,7 +17,7 @@
     <string name="search_genres">Gêneros</string>
     <string name="mood_back">Voltar</string>
     <string name="mood_load_failed">Não foi possível carregar esta página. Verifique sua conexão e tente de novo.</string>
-    <string name="mood_retry">Tentar de novo</string>
+    <string name="mood_retry">Tentar novamente</string>
     <string name="mood_empty">Nada para tocar aqui por enquanto.</string>
     <string name="mood_offline">O Offline toca só seus downloads. Mude para Online para navegar por climas e gêneros.</string>
     <string name="mood_song_card">%1$s de %2$s</string>
