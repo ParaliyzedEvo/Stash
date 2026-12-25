@@ -25,7 +25,7 @@
     </plurals>
     <string name="web_library_export_failed_title">No se pudo exportar</string>
     <string name="web_library_export_failed_body">No se pudo escribir el archivo. Intenta de nuevo o elige otro lugar para guardarlo.</string>
-    <string name="web_library_export_ok">[\'OK\']</string>
+    <string name="web_library_export_ok">OK</string>
     <string name="web_library_import_button">Importar desde Stash en la web</string>
     <!-- %1$s: the browser's name ("Chrome on Windows"). -->
     <string name="web_library_sent_title">Enviado</string>
@@ -263,7 +263,7 @@
     <string name="settings_streaming_on_wifi_title">Transmisión por Wi-Fi</string>
     <string name="settings_streaming_on_cellular_title">Transmisión con datos móviles</string>
     <string name="settings_streaming_section">Transmisión</string>
-    <string name="settings_on_wifi">En Wi‑Fi</string>
+    <string name="settings_on_wifi">En Wi-Fi</string>
     <string name="settings_on_cellular">En datos móviles</string>
     <string name="settings_prefer_cloud_copies_title">Reproducir primero mis copias en la nube</string>
     <string name="settings_prefer_cloud_copies_subtitle">Tus archivos sin pérdida en el almacenamiento en la nube, antes que Qobuz o Tidal</string>
@@ -362,9 +362,9 @@
     <string name="settings_discovery_section">Descubrimiento</string>
     <string name="settings_backup_section">Copia de seguridad y transferencia</string>
     <string name="settings_download_recommendations_title">Actualización en segundo plano</string>
-    <string name="settings_download_mode_wifi_charging_label">Wi‑Fi y cargando</string>
+    <string name="settings_download_mode_wifi_charging_label">Wi-Fi y cargando</string>
     <string name="settings_download_mode_wifi_charging_desc">Con Wi-Fi mientras se carga. Lo más ligero para la batería y los datos.</string>
-    <string name="settings_download_mode_wifi_any_label">Wi‑Fi en cualquier momento</string>
+    <string name="settings_download_mode_wifi_any_label">Wi-Fi en cualquier momento</string>
     <string name="settings_download_mode_wifi_any_desc">Con Wi-Fi, cargando o no.</string>
     <string name="settings_download_mode_any_network_label">Cualquier red</string>
     <string name="settings_download_mode_any_network_desc">También con datos móviles.</string>
@@ -1876,4 +1876,17 @@
     <string name="settings_qobuz_use_token">Usar un token en su lugar</string>
     <string name="account_problem_has_account">Los de este dispositivo ya pertenecen a una cuenta de Stash. Inicia sesión en ella.</string>
     <string name="account_password_good">Listo</string>
+    <string name="settings_radio_start_at_once_title">Iniciar la radio de inmediato</string>
+    <string name="settings_radio_start_at_once_desc">Omite la hoja de opciones de radio y usa el motor y el alcance guardados. La opción «Opciones de radio» de «Reproducción» sigue abriéndola.</string>
+    <string name="settings_radio_reach_title">Alcance de la radio</string>
+    <string name="settings_radio_reach_desc">Cuánto se aleja una emisora de donde empieza</string>
+    <plurals name="settings_duplicates_merge_all_cant_merge">
+        <item quantity="one">Se deja fuera %1$d par que no se puede fusionar ahora. Su tarjeta explica por qué.</item>
+        <item quantity="many">Se dejan fuera %1$d pares que no se pueden fusionar ahora. Cada tarjeta explica por qué.</item>
+        <item quantity="other">Se dejan fuera %1$d pares que no se pueden fusionar ahora. Cada tarjeta explica por qué.</item>
+    </plurals>
+    <string name="settings_duplicates_merge_all_stopped_some_failed">Detenido. Se fusionaron %1$d. %2$d no se pudieron fusionar.</string>
+    <string name="settings_duplicates_why_backed_up_twice">Ambas copias están respaldadas en Google Drive como archivos separados, así que no se pueden fusionar.</string>
+    <string name="settings_duplicates_why_downloading">Hay una descarga en curso. Vuelve a intentarlo cuando termine.</string>
+    <string name="settings_duplicates_why_changed">Una canción cambió desde que se leyó la lista.</string>
 </resources>
