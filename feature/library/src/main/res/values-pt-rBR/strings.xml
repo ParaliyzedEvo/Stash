@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_playlist_deleted_on_all_devices">Foi excluído em todos os seus dispositivos.</string>
+    <string name="library_sort_genre">Gênero</string>
+    <string name="library_genre_none">Sem gênero ainda</string>
+    <string name="library_tab_liked">Curtidas</string>
+    <string name="library_tab_playlists">Playlists</string>
+    <string name="library_sort_genre_hint">O gênero vem do artista (Last.fm). Uma música fica sob o gênero principal do artista dela.</string>
+    <string name="playlist_file_links">Este arquivo é uma lista de links. Adicione-os um por um com + › Adicionar de um link.</string>
+    <string name="link_import_retry">Tentar novamente</string>
+    <string name="library_tab_songs">Músicas</string>
+    <string name="library_tab_artists">Artistas</string>
+    <string name="library_tab_albums">Álbuns</string>
+    <string name="library_empty_sync">Sincronize suas playlists</string>
+    <string name="library_empty_connect">Conecte um serviço de música</string>
+    <string name="library_playlist_removed_on_all_devices">Foi removido em todos os seus dispositivos.</string>
+    <plurals name="library_genre_header_description">
+        <item quantity="one">%1$s, %2$d música</item>
+        <item quantity="many">%1$s, %2$d músicas</item>
+        <item quantity="other">%1$s, %2$d músicas</item>
+    </plurals>
+    <string name="library_empty_title">Nenhuma música ainda</string>
+    <string name="library_empty_body_connected">As músicas das playlists que você sincroniza aparecem aqui. Você também pode encontrar músicas na Busca ou importar arquivos de áudio deste telefone.</string>
+    <string name="library_empty_body_not_connected">Conecte o Spotify ou o YouTube Music e as músicas das suas playlists aparecem aqui. Você também pode encontrar músicas na Busca ou importar arquivos de áudio deste telefone.</string>
+    <string name="library_empty_search">Encontre músicas na Busca</string>
+    <plurals name="library_genre_looking_up">
+        <item quantity="one">Ainda buscamos o gênero de %1$d artista. Ele se ajeita quando chega.</item>
+        <item quantity="many">Ainda buscamos os gêneros de %1$d artistas. Eles se ajeitam conforme chegam.</item>
+        <item quantity="other">Ainda buscamos os gêneros de %1$d artistas. Eles se ajeitam conforme chegam.</item>
+    </plurals>
+    <string name="library_import_playlist_file">Importar um arquivo de playlist</string>
+    <string name="playlist_file_kind">Playlist</string>
+    <string name="library_empty_import">Importar deste telefone</string>
+    <string name="playlist_file_from">De um arquivo</string>
+    <string name="playlist_file_nothing">Nada neste arquivo que pudéssemos ler</string>
+    <string name="playlist_file_cant_open">Não foi possível abrir este arquivo.</string>
+    <string name="library_genre_none_note">O Last.fm não tem gênero para esses artistas. A maioria são canais que enviam músicas de outras pessoas, não artistas.</string>
+</resources>

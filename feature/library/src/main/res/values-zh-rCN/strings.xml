@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="playlist_file_kind">播放列表</string>
+    <string name="library_playlist_removed_on_all_devices">它已在你的所有设备上移除。</string>
+    <string name="library_tab_artists">艺人</string>
+    <string name="playlist_file_from">从文件</string>
+    <string name="playlist_file_cant_open">无法打开此文件。</string>
+    <string name="library_empty_body_connected">你同步的播放列表中的歌曲会显示在这里。你也可以在搜索中查找歌曲，或从此手机导入音频文件。</string>
+    <string name="library_empty_body_not_connected">连接 Spotify 或 YouTube Music，你播放列表中的歌曲就会显示在这里。你也可以在搜索中查找歌曲，或从此手机导入音频文件。</string>
+    <string name="library_empty_sync">同步你的播放列表</string>
+    <string name="library_sort_genre">流派</string>
+    <string name="library_import_playlist_file">导入播放列表文件</string>
+    <string name="playlist_file_nothing">此文件中没有我们能读取的内容</string>
+    <string name="link_import_retry">重试</string>
+    <string name="playlist_file_links">此文件是一个链接列表。请使用 + › 从链接添加，逐个添加它们。</string>
+    <string name="library_playlist_deleted_on_all_devices">它已在你的所有设备上删除。</string>
+    <string name="library_tab_songs">歌曲</string>
+    <string name="library_tab_liked">喜欢</string>
+    <string name="library_tab_playlists">播放列表</string>
+    <string name="library_empty_search">在搜索中查找歌曲</string>
+    <string name="library_tab_albums">专辑</string>
+    <string name="library_empty_title">还没有歌曲</string>
+    <string name="library_empty_connect">连接音乐服务</string>
+    <string name="library_empty_import">从此手机导入</string>
+    <string name="library_sort_genre_hint">流派来自艺人（Last.fm）。一首歌曲会归入其艺人的主流派下。</string>
+    <string name="library_genre_none">还没有流派</string>
+    <string name="library_genre_none_note">Last.fm 没有这些艺人的流派信息。它们大多是上传他人歌曲的频道，不是艺人。</string>
+    <plurals name="library_genre_looking_up">
+        <item quantity="one">Ainda buscamos o gênero de %1$d artista. Ele se ajeita quando chega.</item>
+        <item quantity="many">Ainda buscamos os gêneros de %1$d artistas. Eles se ajeitam conforme chegam.</item>
+        <item quantity="other">正在查找 %1$d 位艺人的流派。结果到达后会自动归位。</item>
+    </plurals>
+    <plurals name="library_genre_header_description">
+        <item quantity="one">%1$s, %2$d música</item>
+        <item quantity="many">%1$s, %2$d músicas</item>
+        <item quantity="other">%1$s，%2$d 首歌曲</item>
+    </plurals>
+</resources>
