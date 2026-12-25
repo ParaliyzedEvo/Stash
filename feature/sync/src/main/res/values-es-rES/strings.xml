@@ -249,7 +249,7 @@
     <string name="sync_manage_not_in_library">No está en tu biblioteca</string>
     <string name="sync_manage_out_section">No en tu biblioteca · %1$d</string>
     <string name="sync_in_library">En tu biblioteca</string>
-    <string name="sync_in_library_off">No en tu biblioteca</string>
+    <string name="sync_in_library_off">No está en tu biblioteca</string>
     <string name="sync_downloads_row">Descargas</string>
     <string name="sync_downloads_none">Ninguna en curso</string>
     <plurals name="sync_downloads_downloading">
