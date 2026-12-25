@@ -488,4 +488,23 @@
     <string name="life_reacted">%1$s %2$s</string>
     <string name="life_reacted_many">%1$s %2$s ×%3$d</string>
     <string name="life_reacted_spoken">%1$s envió %2$s</string>
+    <string name="room_feed_empty">Todo tranquilo por ahora. Envía una cara o saluda.</string>
+    <string name="room_say_label">DI ALGO</string>
+    <string name="room_song_options">Opciones de la canción</string>
+    <string name="room_full_art">Arte completa</string>
+    <string name="room_standard_art">Arte estándar</string>
+    <string name="room_pause">Pausar en este dispositivo</string>
+    <string name="room_play">Reproducir</string>
+    <string name="room_back_to_live">VOLVER EN DIRECTO</string>
+    <string name="room_rejoin">Volver a la sala</string>
+    <string name="room_notice_reconnecting">Reconectando…</string>
+    <string name="room_notice_paused">En pausa</string>
+    <string name="room_notice_nothing">Nada suena todavía</string>
+    <string name="room_notice_unavailable">Este dispositivo no puede reproducir esta canción</string>
+    <string name="room_notice_waiting">Esperando a %1$s…</string>
+    <string name="room_notice_away">%1$s está ausente</string>
+    <string name="room_notice_reconnecting_long">Reconectando con la sala. La música sigue mientras tanto.</string>
+    <string name="room_notice_nothing_host">Nada suena. Reproduce una canción para iniciar la sesión.</string>
+    <string name="life_reacted_many_spoken">%1$s envió %2$s, %3$d veces</string>
+    <string name="np_radio_options">Opciones de radio</string>
 </resources>
