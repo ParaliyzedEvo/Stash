@@ -24,4 +24,6 @@
         <item quantity="many">%1$s oyentes mensuales</item>
         <item quantity="other">%1$s oyentes mensuales</item>
     </plurals>
+    <string name="search_track_view_album">Ver álbum</string>
+    <string name="search_track_view_artist">Ver artista</string>
 </resources>
