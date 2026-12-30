@@ -20,4 +20,9 @@
     <string name="listen_suggest_to_host">Suggeriscilo all\'host</string>
     <string name="vote_down">Vota contro</string>
     <string name="mode_online_caption">Riproduce in streaming e scarica brani</string>
+    <string name="made_playlist_delete"></string>
+    <string name="made_playlist_delete_title"></string>
+    <string name="made_playlist_delete_text"></string>
+    <string name="made_playlist_delete_everywhere"></string>
+    <string name="made_playlist_delete_confirm"></string>
 </resources>
