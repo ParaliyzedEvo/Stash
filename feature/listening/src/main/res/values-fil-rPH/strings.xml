@@ -1,4 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="listening_title">Ang iyong pakikinig</string>
+    <string name="listening_open"></string>
+    <string name="listening_week_eyebrow"></string>
+    <string name="listening_about"></string>
+    <string name="listening_week_nothing"></string>
+    <string name="listening_week_spoken"></string>
+    <string name="listening_door_top"></string>
+    <string name="listening_door_top_range"></string>
+    <string name="listening_door_top_none"></string>
+    <string name="listening_door_top_spoken"></string>
+    <string name="listening_door_top_none_spoken"></string>
+    <string name="listening_door_history"></string>
+    <string name="listening_history_paused"></string>
+    <string name="listening_history_last_played"></string>
+    <string name="listening_door_history_spoken"></string>
+    <string name="recap_door_title"></string>
+    <string name="recap_door_title_so_far"></string>
+    <string name="recap_door_eyebrow"></string>
+    <string name="recap_door_eyebrow_watch"></string>
+    <string name="recap_door_cd"></string>
+    <string name="listening_recent_album"></string>
+    <string name="listening_recent_stream_playlist"></string>
+    <string name="listening_recent_stream_playlist_plain"></string>
+    <string name="listening_recent_song"></string>
+    <string name="listening_recent_liked"></string>
+    <string name="listening_recent_playing"></string>
 </resources>
