@@ -1,29 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="listening_title">Ang iyong pakikinig</string>
-    <string name="listening_open"></string>
-    <string name="listening_week_eyebrow"></string>
-    <string name="listening_about"></string>
-    <string name="listening_week_nothing"></string>
-    <string name="listening_week_spoken"></string>
-    <string name="listening_door_top"></string>
-    <string name="listening_door_top_range"></string>
-    <string name="listening_door_top_none"></string>
-    <string name="listening_door_top_spoken"></string>
-    <string name="listening_door_top_none_spoken"></string>
-    <string name="listening_door_history"></string>
-    <string name="listening_history_paused"></string>
-    <string name="listening_history_last_played"></string>
-    <string name="listening_door_history_spoken"></string>
-    <string name="recap_door_title"></string>
-    <string name="recap_door_title_so_far"></string>
-    <string name="recap_door_eyebrow"></string>
-    <string name="recap_door_eyebrow_watch"></string>
-    <string name="recap_door_cd"></string>
-    <string name="listening_recent_album"></string>
-    <string name="listening_recent_stream_playlist"></string>
-    <string name="listening_recent_stream_playlist_plain"></string>
-    <string name="listening_recent_song"></string>
-    <string name="listening_recent_liked"></string>
-    <string name="listening_recent_playing"></string>
+    <string name="listening_open">Buksan ang Iyong Pakikinig</string>
+    <string name="listening_week_eyebrow">Huling 7 araw</string>
+    <string name="listening_about">halos</string>
+    <string name="listening_week_nothing">Walang nangyari sa nakalipas na 7 araw</string>
+    <string name="listening_week_spoken">Sa nakalipas na 7 araw, %1$s ang nakinig. %2$s. Binubuksan ang iyong pakikinig.</string>
+    <string name="listening_door_top">Mga nangungunang kanta</string>
+    <string name="listening_door_top_range">30 araw</string>
+    <string name="listening_door_top_none">Walang nangyari sa loob ng 30 araw</string>
+    <string name="listening_door_top_spoken">Mga nangungunang kanta, huling 30 araw. Numero 1: %1$s.</string>
+    <string name="listening_door_top_none_spoken">Mga nangungunang kanta, huling 30 araw. Wala pa.</string>
+    <string name="listening_door_history">Kasaysayan</string>
+    <string name="listening_history_paused">Naka-pause</string>
+    <string name="listening_history_last_played">Huling nilaro %1$s</string>
+    <string name="listening_door_history_spoken">Kasaysayan, %1$s.</string>
+    <string name="recap_door_title">Ang iyong %1$s</string>
+    <string name="recap_door_title_so_far">Ang iyong %1$s sa ngayon</string>
+    <string name="recap_door_eyebrow">Buod</string>
+    <string name="recap_door_eyebrow_watch">Panoorin ang iyong buod</string>
+    <string name="recap_door_cd">%1$s, %2$s. Binubuksan ang iyong buod.</string>
+    <string name="listening_recent_album">Album · %1$s</string>
+    <string name="listening_recent_stream_playlist">Playlist · %1$s</string>
+    <string name="listening_recent_stream_playlist_plain">Playlist</string>
+    <string name="listening_recent_song">Kanta · %1$s</string>
+    <string name="listening_recent_liked">Mga Nagustuhang Kanta</string>
+    <string name="listening_recent_playing">Naglalaro</string>
+    <plurals name="listening_recent_playlist">
+        <item quantity="one">Playlist · %d kanta</item>
+        <item quantity="other">Playlist · %d kanta</item>
+    </plurals>
+    <plurals name="listening_stat_plays">
+        <item quantity="one">pakikinig</item>
+        <item quantity="other">pakikinig</item>
+    </plurals>
+    <plurals name="listening_stat_songs">
+        <item quantity="one">kanta</item>
+        <item quantity="other">mga kanta</item>
+    </plurals>
+    <plurals name="listening_stat_artists">
+        <item quantity="one">artista</item>
+        <item quantity="other">mga artista</item>
+    </plurals>
+    <plurals name="listening_stat_streak">
+        <item quantity="one">sunod-sunod na araw</item>
+        <item quantity="other">sunod-sunod na araw</item>
+    </plurals>
+    <plurals name="listening_week_streak">
+        <item quantity="one">%1$s‑day na sunod-sunod</item>
+        <item quantity="other">%1$s‑day na sunod-sunod</item>
+    </plurals>
+    <plurals name="listening_history_today">
+        <item quantity="one">%d na laro ngayon</item>
+        <item quantity="other">%d na pag-play ngayon</item>
+    </plurals>
 </resources>
