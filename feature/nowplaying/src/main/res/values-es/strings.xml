@@ -433,7 +433,7 @@
     <string name="play_on_browser_volume">Volumen del navegador</string>
     <string name="play_on_queue_phone_only">Solo en este teléfono</string>
     <string name="np_hidden_soundcloud">Esto reproduce la subida exacta de SoundCloud</string>
-    <string name="np_hidden_together">Oculto mientras escuchan juntos</string>
+    <string name="np_hidden_together">Oculto mientras estás en una sesión</string>
     <string name="np_hidden_other">No disponible por ahora</string>
     <string name="np_quality_title">Calidad de transmisión</string>
     <string name="play_on_playing_on">Reproduciendo en %1$s</string>
