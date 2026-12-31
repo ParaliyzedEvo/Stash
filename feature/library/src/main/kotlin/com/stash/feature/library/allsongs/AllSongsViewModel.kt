@@ -42,8 +42,6 @@ class AllSongsViewModel @Inject constructor(
     private val covers: ScannedCoverStore,
     /** "Play my own files first" (null in tests that don't need it). */
     private val ownFiles: com.stash.core.data.prefs.OwnFilesPreference? = null,
-    /** Puts scanned songs in the main library (null in tests that don't need it). */
-    private val librarySync: ScannedLibrarySync? = null,
 ) : ViewModel() {
 
     /** Playlists play these files in place of a stream or a download. The same switch as in Settings › Audio & Quality. */
@@ -153,10 +151,7 @@ class AllSongsViewModel @Inject constructor(
         viewModelScope.launch {
             dao.deleteFolder(folder.id)
             releaseGrant(Uri.parse(folder.treeUri), dao.getFolders())
-            scanMutex.withLock {
-                librarySync?.removeFolder(folder)
-                scanner.sweepArt()
-            }
+            scanMutex.withLock { scanner.sweepArt() }
         }
     }
 
@@ -263,7 +258,6 @@ class AllSongsViewModel @Inject constructor(
                     }
                 }
                 gone.mapNotNull { it.filePath }.chunked(500).forEach { dao.deleteByUrisAnyFolder(it) }
-                syncLibrary()
             }
             player.evictFromQueue(gone.mapTo(HashSet()) { it.id })
             _status.value = if (failed > 0) {
@@ -300,7 +294,6 @@ class AllSongsViewModel @Inject constructor(
                     failed++
                 }
             }
-            syncLibrary()
             scanner.sweepArt()
         } finally {
             _scanning.value = false
@@ -310,17 +303,6 @@ class AllSongsViewModel @Inject constructor(
             incomplete > 0 -> context.getString(R.string.allsongs_scan_incomplete)
             added + updated + removed > 0 -> context.getString(R.string.allsongs_scan_summary, added, updated, removed)
             else -> null
-        }
-    }
-
-    /** A failure here leaves the scan itself intact; the next scan tries again. */
-    private suspend fun syncLibrary() {
-        try {
-            librarySync?.sync()
-        } catch (e: CancellationException) {
-            throw e
-        } catch (e: Exception) {
-            Log.w(TAG, "adding scanned songs to the library failed", e)
         }
     }
 

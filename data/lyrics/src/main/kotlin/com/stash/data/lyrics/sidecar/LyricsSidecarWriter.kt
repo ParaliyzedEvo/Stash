@@ -10,7 +10,6 @@ import com.stash.core.data.db.entity.LyricsEntity
 import com.stash.core.data.db.entity.TrackEntity
 import com.stash.core.data.prefs.LibraryLayout
 import com.stash.core.data.prefs.StoragePreference
-import com.stash.core.model.MusicSource
 import com.stash.data.download.files.LibraryLayoutResolver
 import com.stash.data.lyrics.source.SpicyLyricsSource
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -42,8 +41,6 @@ class LyricsSidecarWriter @Inject constructor(
     private val trackDao: TrackDao,
     @ApplicationContext private val context: Context,
     private val storagePreference: StoragePreference,
-    /** Finds the scanned folder a user's own file sits in (null in tests that don't need it). */
-    private val scannedSongDao: com.stash.core.data.db.dao.ScannedSongDao? = null,
 ) {
 
     /** The track has no audio file to sit beside (it streams): [write] has nothing to do. */
@@ -97,8 +94,6 @@ class LyricsSidecarWriter @Inject constructor(
     suspend fun deleteTtmlSidecar(trackId: Long): Unit = withContext(Dispatchers.IO) {
         val track = trackDao.getById(trackId) ?: return@withContext
         val path = track.filePath ?: return@withContext
-        // Beside the user's own file a .ttml may be theirs: left alone.
-        if (track.source == MusicSource.DEVICE) return@withContext
         runCatching { deleteSidecarFile(track, path, "ttml") }
             .onFailure { e -> Log.w(TAG, "Couldn't delete .ttml sidecar for track $trackId", e) }
     }
@@ -180,12 +175,6 @@ class LyricsSidecarWriter @Inject constructor(
         }
         val filename = "$baseName.$ext"
         val existing = cursor.findFile(filename)
-        // Never write over lyrics the user already keeps beside their own file.
-        if (existing != null && track.source == MusicSource.DEVICE) {
-            val text = context.contentResolver.openInputStream(existing.uri)
-                ?.bufferedReader(Charsets.UTF_8)?.use { it.readText() }
-            if (text == null || STASH_LRC_MARK !in text) return
-        }
         val target = existing ?: cursor.createFile(mime, filename) ?: run {
             Log.w(TAG, "Could not create SAF sidecar '$filename' under ${cursor.uri}")
             throw IOException("Could not create SAF sidecar $filename")
@@ -196,16 +185,7 @@ class LyricsSidecarWriter @Inject constructor(
     }
 
     private suspend fun resolveSafLocation(track: TrackEntity): Triple<DocumentFile, List<String>, String>? {
-        val userFile = track.source == MusicSource.DEVICE
-        val ownFolder = if (userFile) {
-            scannedSongDao?.getFolders()
-                ?.firstOrNull { track.filePath?.startsWith("${it.treeUri}/document/") == true }
-                ?.let { Uri.parse(it.treeUri) }
-                ?: return null
-        } else {
-            null
-        }
-        val treeUri: Uri = ownFolder ?: storagePreference.externalTreeUri.first() ?: run {
+        val treeUri: Uri = storagePreference.externalTreeUri.first() ?: run {
             Log.w(TAG, "Track ${track.id} has SAF filePath but no externalTreeUri persisted; sidecar skipped")
             return null
         }
@@ -214,8 +194,6 @@ class LyricsSidecarWriter @Inject constructor(
             return null
         }
         val beside = safLocationBesideAudio(treeUri, track.filePath)
-        // A user's file has no library layout to fall back on: beside it or not at all.
-        if (beside == null && userFile) return null
         val (segments, baseName) = beside ?: run {
             val layout = runCatching { storagePreference.libraryLayout.first() }.getOrDefault(LibraryLayout.DEFAULT)
             val playlistName = if (layout == LibraryLayout.PLAYLIST) {

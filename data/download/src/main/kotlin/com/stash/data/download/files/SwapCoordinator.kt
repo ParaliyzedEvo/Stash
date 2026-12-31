@@ -337,7 +337,7 @@ class SwapCoordinator @Inject constructor(
             ?: return SwapOutcome.DownloadFailed(trackId, newVideoId, title = "")
         val title = track.title
         // A cloud song is the user's own file: never swapped for a YouTube video.
-        if (track.source == com.stash.core.model.MusicSource.CLOUD || track.source == com.stash.core.model.MusicSource.DEVICE) {
+        if (track.source == com.stash.core.model.MusicSource.CLOUD) {
             return SwapOutcome.DownloadFailed(trackId, newVideoId, title)
         }
 
