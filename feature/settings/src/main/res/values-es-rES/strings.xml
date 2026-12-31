@@ -973,7 +973,7 @@
         <item quantity="many">%1$d mejoras</item>
         <item quantity="other">%1$d mejoras</item>
     </plurals>
-    <string name="settings_open_source_notices_detail">La sintonización se basa en Signalsmith Stretch y Signalsmith Linear (licencia MIT). Los archivos ALAC se reproducen mediante FFmpeg (GPL v3).</string>
+    <string name="settings_open_source_notices_detail">La sintonización se basa en Signalsmith Stretch y Signalsmith Linear (licencia MIT). Los archivos ALAC se reproducen mediante FFmpeg (GPL v3). Las letras se traducen mediante Bergamot de Mozilla (MPL 2.0).</string>
     <string name="settings_tuning_value_hz">A = %1$s Hz</string>
     <string name="settings_tuning_subtitle_lower">Un poco más grave. La misma velocidad.</string>
     <string name="settings_tuning_subtitle_higher">Un poco más agudo. La misma velocidad.</string>
