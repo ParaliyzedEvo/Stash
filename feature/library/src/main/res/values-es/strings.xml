@@ -271,4 +271,6 @@
     <string name="shared_mix_err_follow">No se pudo seguir este mix. Inténtalo de nuevo.</string>
     <string name="shared_mix_err_save">No se pudo guardar este mix. Inténtalo de nuevo.</string>
     <string name="shared_mix_err_unfollow">No se pudo dejar de seguir este mix. Inténtalo de nuevo.</string>
+    <string name="allsongs_action_play_next">Reproducir siguiente</string>
+    <string name="allsongs_action_share">Compartir</string>
 </resources>
