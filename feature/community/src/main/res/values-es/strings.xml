@@ -128,7 +128,7 @@
     <string name="sessions_name_line_bare">Todos en una sesión ven tu nombre.</string>
     <string name="autolive_always">Siempre</string>
     <string name="autolive_off_body">Tu estación sale al aire solo cuando tocas Emitir en vivo.</string>
-    <string name="autolive_always_body">Siempre que reproduzcas música, tu estación está al aire. Nunca en modo Descarga ni en una sala privada de Escuchar juntos.</string>
+    <string name="autolive_always_body">Siempre que reproduzcas música, tu estación está al aire. Nunca en modo Descarga ni durante una sesión privada.</string>
     <string name="station_auto_accept">Aceptar peticiones automáticamente</string>
     <string name="autolive_remove">Quitar</string>
     <string name="autolive_title">EMITIR EN VIVO SOLA</string>
