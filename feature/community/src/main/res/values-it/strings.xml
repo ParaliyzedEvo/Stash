@@ -183,4 +183,9 @@
         <item quantity="many">%d ore fa</item>
         <item quantity="other">%d ore fa</item>
     </plurals>
+    <string name="community_who_made">%1$s ha creato %2$s</string>
+    <string name="community_who_posted">%1$s ha pubblicato %2$s</string>
+    <string name="community_you_made">Hai creato %1$s</string>
+    <string name="community_you_posted">Hai pubblicato %1$s</string>
+    <string name="community_live_playing">%1$s è in diretta e sta trasmettendo%2$s</string>
 </resources>
