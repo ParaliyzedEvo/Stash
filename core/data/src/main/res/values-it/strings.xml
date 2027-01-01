@@ -24,4 +24,8 @@
     <string name="notif_action_resume">Riprendi</string>
     <string name="notif_action_pause">In pausa</string>
     <string name="update_notification_title">Stash %1$s è pronto</string>
+    <string name="auto_backup_channel">Backup automatico</string>
+    <string name="auto_backup_problem_title">Salvataggio del backup non riuscito</string>
+    <string name="auto_backup_folder_gone_text">Stash non riesce ad aprire la cartella di backup. Selezionala nuovamente nelle Impostazioni, nella sezione Libreria e Archiviazione.</string>
+    <string name="auto_backup_not_saved_text">Spazio insufficiente nella cartella di backup. Stash riproverà automaticamente al prossimo backup programmato.</string>
 </resources>
