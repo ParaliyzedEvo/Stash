@@ -20,9 +20,10 @@
     <string name="listen_suggest_to_host">Suggeriscilo all\'host</string>
     <string name="vote_down">Vota contro</string>
     <string name="mode_online_caption">Riproduce in streaming e scarica brani</string>
-    <string name="made_playlist_delete"></string>
-    <string name="made_playlist_delete_title"></string>
-    <string name="made_playlist_delete_text"></string>
-    <string name="made_playlist_delete_everywhere"></string>
-    <string name="made_playlist_delete_confirm"></string>
+    <string name="made_playlist_delete">Elimina playlist</string>
+    <string name="made_playlist_delete_title">Eliminare “%1$s”?</string>
+    <string name="made_playlist_delete_text">I brani che hai scaricato o aggiunto ai preferiti rimarranno disponibili. Se hai condiviso la playlist, il relativo link smetterà di funzionare. Questa operazione non può essere annullata.</string>
+    <string name="made_playlist_delete_everywhere">È stata eliminata da tutti i tuoi dispositivi.</string>
+    <string name="made_playlist_delete_confirm">Elimina</string>
+    <string name="track_options_edit">Modifica dettagli</string>
 </resources>
